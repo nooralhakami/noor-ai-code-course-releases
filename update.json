@@ -1,11 +1,11 @@
 {
   "packageId": "com.nooralhakami.aicodecourse",
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.2.0/noor-ai-code-course-v1.2.0.apk",
-  "sha256": "1a04fcf70ca306a42d47edfeb89c2c05d3e877cccb59bcfc6dd31a9dbbf15c1f",
-  "sizeBytes": 1501270,
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.3.0/noor-ai-code-course-v1.3.0.apk",
+  "sha256": "ae1f7fc1ab7c0fd38d4befe0bdad5ec3cb54c82038a4df3bf109ae5c0909024d",
+  "sizeBytes": 1501275,
   "releasedAt": "2026-12-30",
   "minSdk": 26,
-  "releaseNotesAr": "الإصدار v1.2.0: (1) فيديوهات مونتاج أصلية متكاملة داخل التطبيق تعمل دون إنترنت بالكامل (8 مشاهد متنوعة الستايلات لكل درس، صوت أصلي مولّد، شاشة مصادر بنهاية الفيديو، تنزيل عبر HTTPS مع شريط تقدم وسرعة ووقت متبقٍّ وإلغاء واستئناف HTTP Range 206 وتحقق SHA-256، ملء شاشة، تحكم بالسرعة، حفظ موضع المشاهدة، وحذف الفيديو لتحرير المساحة دون زر يوتيوب خارجي). (2) إعادة تصميم كاملة للواجهات بنظام تصميم عالمي متماسك (فاتح أولًا + وضع داكن متناسق بتباين WCAG AA، لوحة Sapphire وIndigo، خطّي Cairo/Tajawal، 16 أيقونة متجهة موحّدة، بطاقة بطلة بزخرفة هندسية، شريط تقدّم قراءة، شارات إنجاز واحتفال عند إكمال الاختبار، وأهداف لمس ≥48dp)."
+  "releaseNotesAr": "الإصدار v1.3.0: (1) تحديث فيديو الدرس الأول «ما البرمجة؟» إلى نسخة جديدة متكاملة متعددة المصادر (12 مشهدًا متنوع الستايلات، 150 ثانية / 2:30، 4.63 MB، بدقة 720×1280، تجمع أفكار Codezilla وHarvard CS50 وMDN Web Docs وAnthropic Code Review ومثال DocReader Android العملي مع شاشة مصادر كاملة وموسيقى أصلية). (2) كشف تلقائي لتحديثات الفيديو عبر بصمة SHA-256 واستبدال ذري آمن: عند تغيّر فيديو منزّل سابقًا يظهر تنبيه «تحديث فيديو» مع إبقاء النسخة القديمة قابلة للتشغيل أوفلاين حتى تنزيل الجديدة واستبدالها بأمان مع إعادة تحميل المشغّل وتصفير موضع المشاهدة وتنظيف ملفات .part القديمة."
 }

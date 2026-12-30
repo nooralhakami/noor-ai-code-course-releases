@@ -142,23 +142,33 @@
     }
   ],
   "video": {
-    "title": "فيديو الدرس 01: ما البرمجة؟ (مونتاج أصلي بستايلات متعددة)",
+    "title": "فيديو الدرس 01: ما البرمجة؟ (مونتاج متعدد المصادر · 12 مشهدًا)",
     "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
-    "sha256": "9223d1453d1d4572220bd678ec0c9b9176cf983608c853c239cb7edf45b55de9",
-    "sizeBytes": 3234132,
-    "durationSeconds": 88,
+    "sha256": "f9d167c1e3996988d45eda7b41596a0f77d02d00185865f88b4403f85fccfbbf",
+    "sizeBytes": 4859155,
+    "durationSeconds": 150,
     "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
-    "note": "مونتاج أصلي 100% (720×1280 · 8 مشاهد بستايلات مبهجة متنوعة) يجمع خلاصة Codezilla وMDN ومثال DocReader مع موسيقى هادئة مولّدة — يعمل دون إنترنت بعد التنزيل.",
+    "note": "مونتاج أصلي 100% (720×1280 · 150 ثانية · 12 مشهدًا بستايلات مبهجة متنوعة) يدمج خلاصة Codezilla وHarvard CS50 وMDN وAnthropic Code Review ومثال DocReader مع موسيقى هادئة مولّدة — يعمل دون إنترنت بعد التنزيل.",
     "sources": [
       {
         "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
         "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
-        "role": "تعريف البرمجة المبسط (إحالة بلا إعادة رفع)"
+        "role": "تعريف البرمجة المبسط (إحالة فكرية بلا إعادة رفع)"
+      },
+      {
+        "title": "Harvard CS50 — Lecture 6 / Intro",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "مبدأ التجريد وصندوق الخوارزمية (إحالة فكرية بلا إعادة رفع)"
       },
       {
         "title": "MDN Web Docs — How the Web Works",
         "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
-        "role": "رحلة الطلب بين الواجهة والخادم (Client/Server)"
+        "role": "رحلة الطلب والاستجابة بين الواجهة والخادم (Client/Server)"
+      },
+      {
+        "title": "Anthropic — Code Review",
+        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+        "role": "أنماط أخطاء كود AI ومنهجية المراجعة (إحالة فكرية بلا إعادة رفع)"
       },
       {
         "title": "مثال DocReader Android + الرسوم والموسيقى",
