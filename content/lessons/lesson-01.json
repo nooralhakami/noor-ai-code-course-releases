@@ -1887,40 +1887,5 @@
         }
       ]
     }
-  ],
-  "video": {
-    "title": "شرح مرئي HD: ما البرمجة؟",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
-    "sha256": "2fe4621c40762a6aee33e37f8a26b190f978e3f36c74bbcf8761a5aa7a2abe13",
-    "sizeBytes": 917287,
-    "durationSeconds": 46,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
-    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
-    "sources": [
-      {
-        "title": "ما البرمجة؟ تحويل النية البشرية إلى خطوات دقيقة",
-        "channel": "Codezilla",
-        "monogram": "CZ",
-        "color": "#EA580C",
-        "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
-        "role": "فهم تعريف البرمجة العملي والتفكير الخوارزمي المبسط دون حفظ الصياغة"
-      },
-      {
-        "title": "المدخلات ← الخوارزمية ← المخرجات (مبدأ التجريد)",
-        "channel": "Harvard CS50",
-        "monogram": "50",
-        "color": "#A51C30",
-        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
-        "role": "تتبّع نموذج المدخلات والمنطق والمخرجات كصندوق تجريد"
-      },
-      {
-        "title": "منهجية مراجعة كود الذكاء الاصطناعي قبل الدمج",
-        "channel": "Anthropic",
-        "monogram": "AN",
-        "color": "#7C3AED",
-        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
-        "role": "اكتشاف أخطاء كود AI عبر تتبع تدفق البيانات بدل حفظ القواعد"
-      }
-    ]
-  }
+  ]
 }

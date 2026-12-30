@@ -1151,40 +1151,5 @@
         }
       ]
     }
-  ],
-  "video": {
-    "title": "شرح مرئي HD: الحلقات والتكرار (while)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05.mp4",
-    "sha256": "5891d2fb57df8f7210be87c3f0930085fcb51db55c6b958ac1274c5d557e2c77",
-    "sizeBytes": 555363,
-    "durationSeconds": 28,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05-poster.jpg",
-    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
-    "sources": [
-      {
-        "title": "بنية حلقة while وشرط التوقف (Termination Condition)",
-        "channel": "Elzero Web School",
-        "monogram": "EZ",
-        "color": "#0D9488",
-        "url": "https://www.youtube.com/watch?v=9rU2fImqSR4",
-        "role": "فهم كيف تبدأ حلقة while وما السطر الذي يضمن توقفها"
-      },
-      {
-        "title": "تتبّع عدّاد الحلقة ومنع الحلقات اللانهائية",
-        "channel": "Harvard CS50",
-        "monogram": "50",
-        "color": "#A51C30",
-        "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
-        "role": "اكتشاف سبب استمرار الشرط True للأبد وكيفية إصلاحه"
-      },
-      {
-        "title": "سقف المحاولات (max_retries) ومهلة الانتظار في تطبيقات AI",
-        "channel": "Anthropic",
-        "monogram": "AN",
-        "color": "#7C3AED",
-        "url": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
-        "role": "حماية الميزانية والخدمة من الحلقات غير المقيدة في الوكلاء"
-      }
-    ]
-  }
+  ]
 }

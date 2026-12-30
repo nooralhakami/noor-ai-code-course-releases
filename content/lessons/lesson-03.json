@@ -1678,40 +1678,5 @@
         }
       ]
     }
-  ],
-  "video": {
-    "title": "شرح مرئي HD: المتغيرات وأنواع البيانات",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03.mp4",
-    "sha256": "202387587fa97d2cedaca85a9752eea2c74abd5c1cb2474f85b0232417938ed8",
-    "sizeBytes": 702635,
-    "durationSeconds": 36,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03-poster.jpg",
-    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
-    "sources": [
-      {
-        "title": "المتغير كصندوق باسم وقواعد التسمية الواضحة في Python",
-        "channel": "Elzero Web School",
-        "monogram": "EZ",
-        "color": "#0D9488",
-        "url": "https://www.youtube.com/watch?v=hQnZxqp3Q0Y",
-        "role": "فهم المتغير كصندوق يحمل قيمة واسمًا دالًا في الذاكرة"
-      },
-      {
-        "title": "التمييز بين النص (str) والرقم (int/float) والمنطقي (bool)",
-        "channel": "Codezilla",
-        "monogram": "CZ",
-        "color": "#EA580C",
-        "url": "https://www.youtube.com/watch?v=XhQsG1YRvOg",
-        "role": "تجنّب أخطاء خلط النص بالرقم عند حساب الأسعار والكميات"
-      },
-      {
-        "title": "رصد أخطاء الأنواع وNone وأسماء المتغيرات المضللة في كود AI",
-        "channel": "Anthropic",
-        "monogram": "AN",
-        "color": "#7C3AED",
-        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
-        "role": "مراجعة فحوصات None وتحويل المدخلات قبل الحساب"
-      }
-    ]
-  }
+  ]
 }
