@@ -1004,5 +1004,40 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: الدوال والقيمة المرجعة (Functions & Return)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-07.mp4",
+    "sha256": "1fd400d8412d4c9e8fb2c16bd27bd865aa31b37634b94916d60ba9cfc2cfa9a4",
+    "sizeBytes": 476688,
+    "durationSeconds": 24,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-07-poster.jpg",
+    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
+    "sources": [
+      {
+        "title": "تعريف الدالة والفرق الجوهري بين print وreturn",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=Izwd_n-Ufqo",
+        "role": "فهم عقد الدالة ولماذا تعيد None عند نسيان return"
+      },
+      {
+        "title": "بنية الدوال والمعاملات وتنظيم الكود بوضوح في Python",
+        "channel": "Fireship",
+        "monogram": "FS",
+        "color": "#E11D48",
+        "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+        "role": "قراءة توقيع الدالة والمعاملات بسرعة"
+      },
+      {
+        "title": "تفكيك البرامج الكبيرة إلى دوال صغيرة ذات مسؤولية واحدة",
+        "channel": "Harvard CS50",
+        "monogram": "50",
+        "color": "#A51C30",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "اكتشاف الدوال المتضخمة وتقسيمها لتسهيل الاختبار والمراجعة"
+      }
+    ]
+  }
 }

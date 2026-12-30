@@ -1309,5 +1309,40 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: الشروط والقرارات (if / elif / else)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-04.mp4",
+    "sha256": "581ae14dd57a23aea8dad3fafb0a8028b2d8c60529e8ee64b2dbb6dc821e7aaf",
+    "sizeBytes": 612202,
+    "durationSeconds": 31,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-04-poster.jpg",
+    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
+    "sources": [
+      {
+        "title": "قراءة الشروط المتفرعة والمتداخلة (if / elif / else)",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=W6KsrqVvg2E",
+        "role": "فهم تفرع القرارات والفرق بين = و== في Python"
+      },
+      {
+        "title": "منطق القرارات والمقارنات (and / or) والحالات الحدية",
+        "channel": "Harvard CS50",
+        "monogram": "50",
+        "color": "#A51C30",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "اختبار الشروط عند الصفر والأرقام السالبة والقيم الفارغة"
+      },
+      {
+        "title": "اصطياد الشروط المعكوسة وتبسيط التداخل بـ Early Return",
+        "channel": "Anthropic",
+        "monogram": "AN",
+        "color": "#7C3AED",
+        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+        "role": "تحسين قابلية قراءة الشروط ومنع الثغرات المنطقية في كود AI"
+      }
+    ]
+  }
 }

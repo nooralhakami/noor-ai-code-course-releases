@@ -1955,5 +1955,40 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: أول قراءة فعلية لكود Python",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
+    "sha256": "3341f0ba72fe47106f044f7cd945507ea391999059adcf00b919635625d2a82a",
+    "sizeBytes": 939065,
+    "durationSeconds": 47,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg",
+    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
+    "sources": [
+      {
+        "title": "لماذا Python أولًا في قراءة السكربتات والأتمتة؟",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=mvZHDpCHphk",
+        "role": "المدخل العربي لدور لغة Python وبساطة قراءتها"
+      },
+      {
+        "title": "نظرة مركّزة على بنية Python والمسافات البادئة",
+        "channel": "Fireship",
+        "monogram": "FS",
+        "color": "#E11D48",
+        "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+        "role": "فهم المسافات البادئة (Indentation) وبنية السكربت بسرعة"
+      },
+      {
+        "title": "قراءة سكربت Python عملي سطرًا بسطر",
+        "channel": "Harvard CS50",
+        "monogram": "50",
+        "color": "#A51C30",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "تتبّع تنفيذ سطور Python من المدخلات حتى المخرجات"
+      }
+    ]
+  }
 }

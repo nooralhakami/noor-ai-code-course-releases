@@ -952,5 +952,40 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: التحكم في المسار (break / continue / pass)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-06.mp4",
+    "sha256": "8634a46ec1fd1c8709944129f2e899e0fcff3c4dbd269721edab49dba9cd7124",
+    "sizeBytes": 297484,
+    "durationSeconds": 16,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-06-poster.jpg",
+    "note": "فيديو تعليمي أصلي بجودة 720p HD (1280×720) مملوك للمشروع، متاح للبث المباشر أو التحميل والعمل دون إنترنت.",
+    "sources": [
+      {
+        "title": "الفرق العملي بين break وcontinue وpass داخل الحلقات",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=KtjJxOr5sp0",
+        "role": "التمييز الدقيق بين إيقاف الحلقة وتخطّي الدورة والعنصر النائب"
+      },
+      {
+        "title": "تخطّي العناصر غير الصالحة وإيقاف البحث مبكرًا عمليًا",
+        "channel": "Codezilla",
+        "monogram": "CZ",
+        "color": "#EA580C",
+        "url": "https://www.youtube.com/watch?v=YpgOsLl0rsU",
+        "role": "تطبيق break وcontinue في معالجة قوائم المهام والمنتجات"
+      },
+      {
+        "title": "كشف خطر ابتلاع الأخطاء (except: pass) والدوال غير المكتملة",
+        "channel": "Anthropic",
+        "monogram": "AN",
+        "color": "#7C3AED",
+        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+        "role": "رصد الأخطاء الصامتة والـ stubs قبل اعتماد كود AI"
+      }
+    ]
+  }
 }
