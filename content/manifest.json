@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": 8,
+  "contentVersion": 9,
   "updatedAt": "2026-12-30",
   "lessons": [
     {
@@ -12,8 +12,8 @@
       "subtitle": "كيف تفهم الكود كمراجع ذكي لا كناسخ سطور",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-01.json",
-      "sha256": "e5778fb153d062c73e55da04b344f6b70aa88f879897c60a1aaea207877ea62b",
-      "sizeBytes": 51260,
+      "sha256": "2e05792e8e34cf1230adcbd42f874fce29661ac3b454a0fc0a599cc1862d2c68",
+      "sizeBytes": 51209,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 11
@@ -27,8 +27,8 @@
       "subtitle": "كيف تقرأ سكربت Python سطرًا بسطر دون حفظ الصياغة",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-02.json",
-      "sha256": "955ce24bfa415a94319c6384a1427dc2420ebe7db978a24c6a28ff112f73cb57",
-      "sizeBytes": 52851,
+      "sha256": "1823645e823f40e9c20929a26e81929d582ed36ad51799185641062adb4e67cc",
+      "sizeBytes": 52818,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 17
@@ -42,8 +42,8 @@
       "subtitle": "كيف تكتشف خطأ خلط النص بالرقم وNone قبل تشغيل الكود",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-03.json",
-      "sha256": "a989f59a2db395dcc959c65f9090ecceebcb0b8221c739c188032044ffb55cd1",
-      "sizeBytes": 44704,
+      "sha256": "b763c84b668f9d9290ad17a88870d590c0feb21fb2cfbef31acea18412d4f4de",
+      "sizeBytes": 44673,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 14
@@ -57,8 +57,8 @@
       "subtitle": "كيف تصطاد الشروط المعكوسة والحالات الحدية المنسية في كود AI",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-04.json",
-      "sha256": "477767a1ca04bf9604d9d472e3ef8a3c676f812fe754568e9e4d492947190ed3",
-      "sizeBytes": 35091,
+      "sha256": "8ae4b8216759364a4454124f6eb023168ca6dd13ff54fa067407b24cc7b85bea",
+      "sizeBytes": 35074,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 11
@@ -72,8 +72,8 @@
       "subtitle": "كيف تصطاد الحلقة اللانهائية التي تستنزف البطارية أو رصيد API",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-05.json",
-      "sha256": "c1238b21c6c2c45a482cefa82bcb297641516cbae848120d006894c9aadc90af",
-      "sizeBytes": 31896,
+      "sha256": "3e0d38ff5ee7773601815cd1a52e930b46e013ce794ae2ade3b0334aecdceb9e",
+      "sizeBytes": 31881,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 10
@@ -87,8 +87,8 @@
       "subtitle": "كيف تميّز إيقاف الحلقة وتخطّي الدورة والفراغ الخادع في كود AI",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-06.json",
-      "sha256": "d132703d7df63269a3db5bb8a9b4a2ed44fabad1637534357f6c0acfd7077ca1",
-      "sizeBytes": 27223,
+      "sha256": "52212078cd9eaa93187c38c243ceea344744dc6ff109e6538e1cea3c52392120",
+      "sizeBytes": 27222,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 9
@@ -102,8 +102,8 @@
       "subtitle": "كيف تراجع عقد كل دالة وتكتشف الدوال المتضخمة ونسيان return",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-07.json",
-      "sha256": "eddefa7d60ea5a86482442f44193c563e4f0698609ca2758d700785c7357b52a",
-      "sizeBytes": 27823,
+      "sha256": "0933a14423b2224b33390d6c70283276ba2eacfe074fd9118fcd6142f0527ef8",
+      "sizeBytes": 27801,
       "updatedAt": "2026-12-30",
       "clipCount": 3,
       "audioCount": 8
