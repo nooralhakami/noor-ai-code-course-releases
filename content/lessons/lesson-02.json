@@ -129,9 +129,40 @@
     }
   ],
   "video": {
-    "title": "Elzero Web School — Python #001 Intro",
-    "url": "https://www.youtube.com/watch?v=mvZHDpCHphk",
-    "note": "المدة: لم أتحقق من مدته الدقيقة · أسلوب عربي منظّم وواضح لتكوين أول انطباع عن Python واستخداماتها."
+    "title": "فيديو الدرس 02: أول قراءة فعلية لكود Python (مونتاج أصلي بستايلات متعددة)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
+    "sha256": "794cb47932268d410d73bd1fde24b1ba700beac1a0912b2c1f54a981ff25917f",
+    "sizeBytes": 2968888,
+    "durationSeconds": 90,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg",
+    "note": "مونتاج أصلي 100% (720×1280 · 8 مشاهد بستايلات مبهجة متنوعة) يجمع خلاصة Elzero وFireship وPython Docs وPython Tutor مع تتبّع حيّ لسكربت Python وموسيقى هادئة مولّدة.",
+    "sources": [
+      {
+        "title": "Elzero Web School — Python #001 Intro",
+        "url": "https://www.youtube.com/watch?v=mvZHDpCHphk",
+        "role": "المدخل العربي لدور Python (إحالة بلا إعادة رفع)"
+      },
+      {
+        "title": "Fireship — Python in 100 Seconds",
+        "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+        "role": "خلاصة أهمية Python والبساطة (إحالة بلا إعادة رفع)"
+      },
+      {
+        "title": "Python Official Tutorial + Python Tutor",
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "role": "مرجع المسافات البادئة وأسلوب التتبّع سطرًا بسطر"
+      },
+      {
+        "title": "سكربت الدرس 02 + الرسوم والموسيقى",
+        "url": "",
+        "role": "إنتاج وتصميم وصوت أصلي 100% للمشروع"
+      },
+      {
+        "title": "خطوط Cairo وTajawal",
+        "url": "https://fonts.google.com/specimen/Cairo",
+        "role": "رخصة مفتوحة SIL Open Font License 1.1"
+      }
+    ]
   },
   "reading": {
     "title": "Python Official Tutorial — Index",

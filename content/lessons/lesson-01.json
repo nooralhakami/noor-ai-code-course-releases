@@ -142,9 +142,35 @@
     }
   ],
   "video": {
-    "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
-    "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
-    "note": "شاهد أول 20 دقيقة فقط · المدة الكلية الدقيقة: لم أتحقق من مدته الدقيقة · مدخل عربي مبسّط يبني الصورة الذهنية بعيدًا عن التعقيد."
+    "title": "فيديو الدرس 01: ما البرمجة؟ (مونتاج أصلي بستايلات متعددة)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
+    "sha256": "9223d1453d1d4572220bd678ec0c9b9176cf983608c853c239cb7edf45b55de9",
+    "sizeBytes": 3234132,
+    "durationSeconds": 88,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
+    "note": "مونتاج أصلي 100% (720×1280 · 8 مشاهد بستايلات مبهجة متنوعة) يجمع خلاصة Codezilla وMDN ومثال DocReader مع موسيقى هادئة مولّدة — يعمل دون إنترنت بعد التنزيل.",
+    "sources": [
+      {
+        "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
+        "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
+        "role": "تعريف البرمجة المبسط (إحالة بلا إعادة رفع)"
+      },
+      {
+        "title": "MDN Web Docs — How the Web Works",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+        "role": "رحلة الطلب بين الواجهة والخادم (Client/Server)"
+      },
+      {
+        "title": "مثال DocReader Android + الرسوم والموسيقى",
+        "url": "",
+        "role": "مثال وتصميم وصوت أصلي 100% للمشروع"
+      },
+      {
+        "title": "خطوط Cairo وTajawal",
+        "url": "https://fonts.google.com/specimen/Cairo",
+        "role": "رخصة مفتوحة SIL Open Font License 1.1"
+      }
+    ]
   },
   "reading": {
     "title": "MDN Web Docs — How the Web Works",

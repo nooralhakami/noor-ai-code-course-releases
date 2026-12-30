@@ -1,11 +1,11 @@
 {
   "packageId": "com.nooralhakami.aicodecourse",
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.1.0/noor-ai-code-course-v1.1.0.apk",
-  "sha256": "addefff55a065cc1c8e8c244d4fb41792bb7e9b8f4e5a1a389f8aa55d7796aec",
-  "sizeBytes": 1435732,
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.2.0/noor-ai-code-course-v1.2.0.apk",
+  "sha256": "1a04fcf70ca306a42d47edfeb89c2c05d3e877cccb59bcfc6dd31a9dbbf15c1f",
+  "sizeBytes": 1501270,
   "releasedAt": "2026-12-30",
   "minSdk": 26,
-  "releaseNotesAr": "الإصدار v1.1.0: دعم الدروس القادمة من الخادم والعمل الكامل دون إنترنت بعد أول تنزيل! يتضمّن مزامنة آمنة عبر HTTPS فقط مع التحقق من SHA-256 والكتابة الذرية، قائمة دروس مرتبة بالمراحل مع شارة «جديد» وإشعار وصول دروس جديدة، حفظ التقدّم وموضع التمرير لكل درس، بطاقة قراءة الكود سطرًا بسطر، تحذير لطيف عند غياب الإنترنت للروابط الخارجية، ونشر الدرس الثاني «أول قراءة فعلية لكود Python» من الخادم فقط دون دمجه داخل APK."
+  "releaseNotesAr": "الإصدار v1.2.0: (1) فيديوهات مونتاج أصلية متكاملة داخل التطبيق تعمل دون إنترنت بالكامل (8 مشاهد متنوعة الستايلات لكل درس، صوت أصلي مولّد، شاشة مصادر بنهاية الفيديو، تنزيل عبر HTTPS مع شريط تقدم وسرعة ووقت متبقٍّ وإلغاء واستئناف HTTP Range 206 وتحقق SHA-256، ملء شاشة، تحكم بالسرعة، حفظ موضع المشاهدة، وحذف الفيديو لتحرير المساحة دون زر يوتيوب خارجي). (2) إعادة تصميم كاملة للواجهات بنظام تصميم عالمي متماسك (فاتح أولًا + وضع داكن متناسق بتباين WCAG AA، لوحة Sapphire وIndigo، خطّي Cairo/Tajawal، 16 أيقونة متجهة موحّدة، بطاقة بطلة بزخرفة هندسية، شريط تقدّم قراءة، شارات إنجاز واحتفال عند إكمال الاختبار، وأهداف لمس ≥48dp)."
 }

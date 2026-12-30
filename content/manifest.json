@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "updatedAt": "2026-12-30",
   "lessons": [
     {
@@ -12,9 +12,40 @@
       "subtitle": "كيف تفهم الكود كمراجع ذكي لا كناسخ سطور",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-01.json",
-      "sha256": "e32efafe528ed4deab4169cd757358877edfbc3cc1dfd06a94f657d99c01583d",
-      "sizeBytes": 9525,
-      "updatedAt": "2026-12-30"
+      "sha256": "dc7966ea2c6651a998fab7c3d88d9025c117c639a2816e9d3e2b7c10e1f0c7e1",
+      "sizeBytes": 10878,
+      "updatedAt": "2026-12-30",
+      "video": {
+        "title": "فيديو الدرس 01: ما البرمجة؟ (مونتاج أصلي بستايلات متعددة)",
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
+        "sha256": "9223d1453d1d4572220bd678ec0c9b9176cf983608c853c239cb7edf45b55de9",
+        "sizeBytes": 3234132,
+        "durationSeconds": 88,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
+        "note": "مونتاج أصلي 100% (720×1280 · 8 مشاهد بستايلات مبهجة متنوعة) يجمع خلاصة Codezilla وMDN ومثال DocReader مع موسيقى هادئة مولّدة — يعمل دون إنترنت بعد التنزيل.",
+        "sources": [
+          {
+            "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
+            "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
+            "role": "تعريف البرمجة المبسط (إحالة بلا إعادة رفع)"
+          },
+          {
+            "title": "MDN Web Docs — How the Web Works",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+            "role": "رحلة الطلب بين الواجهة والخادم (Client/Server)"
+          },
+          {
+            "title": "مثال DocReader Android + الرسوم والموسيقى",
+            "url": "",
+            "role": "مثال وتصميم وصوت أصلي 100% للمشروع"
+          },
+          {
+            "title": "خطوط Cairo وTajawal",
+            "url": "https://fonts.google.com/specimen/Cairo",
+            "role": "رخصة مفتوحة SIL Open Font License 1.1"
+          }
+        ]
+      }
     },
     {
       "id": "lesson-02",
@@ -25,9 +56,45 @@
       "subtitle": "كيف تقرأ سكربت Python سطرًا بسطر دون حفظ الصياغة",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-02.json",
-      "sha256": "6799399dcff37ec8a45892aa518ff8b089d3155a20d08fa7761c26f1a2198338",
-      "sizeBytes": 8519,
-      "updatedAt": "2026-12-30"
+      "sha256": "004ea8dcf8755fbe4c066f2a635e378f169f8e1073ce90cab7bc6f5692726209",
+      "sizeBytes": 10140,
+      "updatedAt": "2026-12-30",
+      "video": {
+        "title": "فيديو الدرس 02: أول قراءة فعلية لكود Python (مونتاج أصلي بستايلات متعددة)",
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
+        "sha256": "794cb47932268d410d73bd1fde24b1ba700beac1a0912b2c1f54a981ff25917f",
+        "sizeBytes": 2968888,
+        "durationSeconds": 90,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg",
+        "note": "مونتاج أصلي 100% (720×1280 · 8 مشاهد بستايلات مبهجة متنوعة) يجمع خلاصة Elzero وFireship وPython Docs وPython Tutor مع تتبّع حيّ لسكربت Python وموسيقى هادئة مولّدة.",
+        "sources": [
+          {
+            "title": "Elzero Web School — Python #001 Intro",
+            "url": "https://www.youtube.com/watch?v=mvZHDpCHphk",
+            "role": "المدخل العربي لدور Python (إحالة بلا إعادة رفع)"
+          },
+          {
+            "title": "Fireship — Python in 100 Seconds",
+            "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+            "role": "خلاصة أهمية Python والبساطة (إحالة بلا إعادة رفع)"
+          },
+          {
+            "title": "Python Official Tutorial + Python Tutor",
+            "url": "https://docs.python.org/3/tutorial/index.html",
+            "role": "مرجع المسافات البادئة وأسلوب التتبّع سطرًا بسطر"
+          },
+          {
+            "title": "سكربت الدرس 02 + الرسوم والموسيقى",
+            "url": "",
+            "role": "إنتاج وتصميم وصوت أصلي 100% للمشروع"
+          },
+          {
+            "title": "خطوط Cairo وTajawal",
+            "url": "https://fonts.google.com/specimen/Cairo",
+            "role": "رخصة مفتوحة SIL Open Font License 1.1"
+          }
+        ]
+      }
     }
   ]
 }
