@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lesson-01",
   "order": 1,
   "stageNumber": 1,
@@ -55,28 +55,28 @@
     },
     {
       "type": "steps",
-      "title": "مثال حيّ: فتح ملف PDF في DocReader Android",
-      "illustration": "docreader",
+      "title": "مثال حيّ: فتح ملاحظة في تطبيق ملاحظات عام (Notes App)",
+      "illustration": "app_flow",
       "steps": [
         {
           "number": 1,
           "stageName": "المدخل (Input)",
-          "description": "المستخدم يختار ملف PDF من جهازه أو يضغط على «فتح مستند»."
+          "description": "المستخدم يختار ملاحظة محفوظة من قائمته أو يضغط على «فتح ملاحظة»."
         },
         {
           "number": 2,
           "stageName": "المنطق (Logic)",
-          "description": "التطبيق يتحقق أن الملف موجود، امتداده وصيغته صالحان، وأنه غير تالف، ثم يجهّز فك بنية الصفحات."
+          "description": "التطبيق يتحقق أن الملاحظة موجودة، وصيغتها صالحة، وغير تالفة، ثم يجهّز تنسيقها للعرض."
         },
         {
           "number": 3,
           "stageName": "البيانات (Data)",
-          "description": "تُحمَّل صفحات الملف، الفهرس، وآخر صفحة توقفت عندها من التخزين المحلي."
+          "description": "يُحمَّل نص الملاحظة، الوسوم (Tags)، وآخر وقت تعديل من التخزين المحلي."
         },
         {
           "number": 4,
           "stageName": "المخرج (Output)",
-          "description": "تُعرض الصفحة واضحة وسلسة على شاشة الهاتف مع شريط التنقل."
+          "description": "تُعرض الملاحظة واضحة وسلسة على شاشة الهاتف مع أدوات التحرير والبحث."
         }
       ],
       "note": "حتى لو لم تقرأ سطر Kotlin واحدًا، أنت الآن تفهم أين تبحث لو تعطّل فتح ملف معيّن!"
@@ -95,8 +95,8 @@
     "title": "تمرين تفاعلي قصير (3 دقائق من الهاتف)",
     "prompt": "اختر إحدى العمليتين واملأ المراحل الأربع:",
     "options": [
-      "البحث عن كلمة داخل ملف PDF في تطبيق DocReader Android",
-      "تسجيل طلب صابون أصالة الجبل (سدر / باباي / لبان / كركم)"
+      "البحث عن كلمة داخل ملاحظة في تطبيق ملاحظات عام (Notes App)",
+      "تسجيل طلب منتج في متجر إلكتروني عام (إضافة للسلة + حساب الإجمالي)"
     ],
     "fields": [
       "المدخل (Input)",
@@ -104,7 +104,7 @@
       "البيانات (Data)",
       "المخرج (Output)"
     ],
-    "githubTask": "افتح تطبيق GitHub على الهاتف وادخل إلى nooralhakami/noor-ai-central أو nooralhakami/doc-reader-android واكتب أسماء 3 مجلدات رئيسية ودور كل مجلد في سطر واحد."
+    "githubTask": "افتح أي مستودع مشروع برمجي عام على GitHub (مثل تطبيق إدارة مهام أو مستودع الكورس) واكتب أسماء 3 مجلدات رئيسية ودور كل مجلد في سطر واحد."
   },
   "quiz": [
     {
@@ -148,7 +148,7 @@
     "sizeBytes": 4887740,
     "durationSeconds": 150,
     "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
-    "note": "مونتاج أصلي 100% (720×1280 · 150 ثانية · 12 مشهدًا) يدمج خلاصة Codezilla وHarvard CS50 وMDN وAnthropic Code Review ومثال DocReader، وعلى كل مشهد شارة ثابتة باسم القناة ولونها — مع موسيقى هادئة مولّدة، ويعمل دون إنترنت بعد التنزيل.",
+    "note": "مونتاج أصلي 100% (720×1280 · 150 ثانية · 12 مشهدًا) يدمج خلاصة Codezilla وHarvard CS50 وMDN وAnthropic Code Review ومثال تطبيق الملاحظات العام، وعلى كل مشهد شارة ثابتة باسم القناة ولونها — مع موسيقى هادئة مولّدة، ويعمل دون إنترنت بعد التنزيل.",
     "sources": [
       {
         "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
@@ -183,12 +183,12 @@
         "monogram": "AN"
       },
       {
-        "title": "مثال DocReader Android + الرسوم والموسيقى",
+        "title": "مثال تطبيق ملاحظات عام + الرسوم والموسيقى",
         "url": "",
         "role": "مثال وتصميم وصوت أصلي 100% للمشروع",
-        "channel": "DocReader مثال أصلي",
-        "color": "#0284C7",
-        "monogram": "DR"
+        "channel": "إنتاج الكورس الأصلي",
+        "color": "#059669",
+        "monogram": "AI"
       },
       {
         "title": "خطوط Cairo وTajawal",
@@ -198,11 +198,53 @@
         "color": "#64748B",
         "monogram": "OF"
       }
-    ]
+    ],
+    "channelName": "Codezilla"
   },
   "reading": {
     "title": "MDN Web Docs — How the Web Works",
     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
     "note": "قراءة قصيرة (5 دقائق): اقرأ قسم Client / Server فقط."
-  }
+  },
+  "clips": [
+    {
+      "id": "l01-clip-1",
+      "title": "ما البرمجة؟ تحويل النية البشرية إلى خطوات دقيقة",
+      "channelName": "Codezilla",
+      "channelColor": "#EA580C",
+      "monogram": "CZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=8QQdIieD4tw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8QQdIieD4tw?start=60&end=240&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 60,
+      "endSeconds": 240,
+      "objective": "فهم تعريف البرمجة العملي والتفكير الخوارزمي المبسط دون حفظ الصياغة",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l01-clip-2",
+      "title": "المدخلات ← الخوارزمية ← المخرجات (مبدأ التجريد)",
+      "channelName": "Harvard CS50",
+      "channelColor": "#A51C30",
+      "monogram": "50",
+      "sourceUrl": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0eNc5lJfZFM?start=90&end=240&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 90,
+      "endSeconds": 240,
+      "objective": "تتبّع نموذج المدخلات والمنطق والمخرجات كصندوق تجريد",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
+    },
+    {
+      "id": "l01-clip-3",
+      "title": "منهجية مراجعة كود الذكاء الاصطناعي قبل الدمج",
+      "channelName": "Anthropic",
+      "channelColor": "#7C3AED",
+      "monogram": "AN",
+      "sourceUrl": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?start=30&end=180&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 30,
+      "endSeconds": 180,
+      "objective": "اكتشاف أخطاء كود AI عبر تتبع تدفق البيانات بدل حفظ القواعد",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    }
+  ]
 }

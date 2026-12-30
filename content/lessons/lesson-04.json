@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 2,
+  "id": "lesson-04",
+  "order": 4,
+  "stageNumber": 1,
+  "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+  "badge": "الدرس 04 · المرحلة 1",
+  "title": "الشروط والقرارات (if / elif / else)",
+  "subtitle": "كيف تصطاد الشروط المعكوسة والحالات الحدية المنسية في كود AI",
+  "goal": "قراءة الشروط المتفرعة والمتداخلة بثقة، التمييز بين = و== وبين and وor، وتحديد ثغرة واحدة على الأقل في أي شرط.",
+  "updatedAt": "2026-12-30",
+  "durationMinutes": 25,
+  "sections": [
+    {
+      "type": "text",
+      "title": "أين يعيش منطق العمل (Business Logic)؟",
+      "paragraphs": [
+        "الشروط (if / elif / else) هي المكان الذي يقرر فيه البرنامج: هل يُسمح بالطلب؟ هل الملف صالح؟ وهل انتهت المهلة؟",
+        "أغلب الثغرات المنطقية في كود الذكاء الاصطناعي تأتي من حالة حدية نسيها النموذج (مثل الصفر أو الرقم السالب) أو من شروط متداخلة يصعب تتبعها."
+      ]
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "مثال حيّ: فحص طلب قبل اعتماده",
+      "language": "python",
+      "intro": "تتبّع الشرط واسأل: ما القيمة التي قد تمرّ بالخطأ؟",
+      "lines": [
+        {
+          "code": "if price > 0 and stock >= qty:",
+          "explanation": "يتحقق أن السعر موجب وأن المخزون يكفي الكمية."
+        },
+        {
+          "code": "    approve_order()",
+          "explanation": "ينفّذ اعتماد الطلب إذا تحقق الشرطان معًا."
+        },
+        {
+          "code": "else:",
+          "explanation": "وإلا يُرفض الطلب."
+        },
+        {
+          "code": "    reject_order()",
+          "explanation": "ثغرة مخفية: ماذا لو أدخل المستخدم qty = -2؟ سيمر الشرط لأن stock >= -2 صحيح!"
+        }
+      ],
+      "note": "الإصلاح الصحيح: إضافة الشرط المفقود qty > 0، وتجنّب تداخل 4–5 مستويات من if."
+    },
+    {
+      "type": "bullets",
+      "title": "3 قواعد سريعة لمراجع كود AI",
+      "items": [
+        "= للإسناد (حفظ قيمة)، أما == فللمقارنة (هل يتساويان؟).",
+        "A and B يتطلب تحقق الشرطين معًا، بينما A or B يكفي تحقق أحدهما.",
+        "إذا وجدت 4 مستويات if داخل بعضها، اطلب من الوكيل تبسيطها بـ Early Return."
+      ]
+    }
+  ],
+  "exercise": {
+    "title": "تمرين تفاعلي قصير (3 دقائق من الهاتف)",
+    "prompt": "تتبّع الشرط if price > 0 and stock >= qty: ذهنيًا وأجب:",
+    "options": [
+      "اختبار الحالة price = 0 والحالة qty = -1 ذهنيًا",
+      "استخراج دالة فيها شرط if من تطبيق الملاحظات العام أو تطبيق إدارة المهام وسؤال Antigravity عن الحالة غير المغطّاة"
+    ],
+    "fields": [
+      "ما الحالة الحدية التي اكتشفتها؟",
+      "ما الشرط الإضافي الذي يمنعها؟"
+    ],
+    "githubTask": "ابحث عن شرط if داخل مشروعك وتحقق بعينيك مما يحدث عند الصفر أو القيمة الفارغة أو السالبة."
+  },
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما الفرق بين = و == في Python؟",
+      "options": [
+        "= للمقارنة و == للحفظ.",
+        "= لإسناد قيمة إلى متغير، و == لمقارنة تساوي قيمتين.",
+        "كلاهما يفعل نفس الشيء."
+      ],
+      "correctIndex": 1,
+      "explanation": "price = 10 يحفظ 10 داخل price، بينما price == 10 يسأل: هل قيمة price تساوي 10؟"
+    },
+    {
+      "id": 2,
+      "question": "متى يتحقق الشرط A and B؟",
+      "options": [
+        "إذا تحقق A فقط.",
+        "إذا تحقق B فقط.",
+        "إذا تحقق A و B معًا في الوقت نفسه."
+      ],
+      "correctIndex": 2,
+      "explanation": "الرابط and يتطلب صحة الطرفين، بينما or يكتفي بصحة أحدهما."
+    },
+    {
+      "id": 3,
+      "question": "لماذا نكره الشروط المتداخلة جدًا (4–5 مستويات if داخل بعضها)؟",
+      "options": [
+        "لأنها تخفي الحالات الحدية وتجعل تتبع المسارات والمراجعة عرضة للأخطاء.",
+        "لأن Python لا تدعم أكثر من مستويين.",
+        "لأنها تزيد حجم ملف PDF."
+      ],
+      "correctIndex": 0,
+      "explanation": "التداخل العميق يربك القارئ ويضاعف احتمال نسيان فرع فشل أو صلاحية."
+    }
+  ],
+  "reading": {
+    "title": "Python Official Tutorial — if Statements",
+    "url": "https://docs.python.org/3/tutorial/index.html",
+    "note": "قسم More Control Flow Tools — if Statements."
+  },
+  "clips": [
+    {
+      "id": "l04-clip-1",
+      "title": "قراءة الشروط المتفرعة والمتداخلة (if / elif / else)",
+      "channelName": "Elzero Web School",
+      "channelColor": "#0D9488",
+      "monogram": "EZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=W6KsrqVvg2E",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/W6KsrqVvg2E?start=30&end=180&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 30,
+      "endSeconds": 180,
+      "objective": "فهم تفرع القرارات والفرق بين = و== في Python",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l04-clip-2",
+      "title": "منطق القرارات والمقارنات (and / or) والحالات الحدية",
+      "channelName": "Harvard CS50",
+      "channelColor": "#A51C30",
+      "monogram": "50",
+      "sourceUrl": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0eNc5lJfZFM?start=720&end=870&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 720,
+      "endSeconds": 870,
+      "objective": "اختبار الشروط عند الصفر والأرقام السالبة والقيم الفارغة",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
+    },
+    {
+      "id": "l04-clip-3",
+      "title": "اصطياد الشروط المعكوسة وتبسيط التداخل بـ Early Return",
+      "channelName": "Anthropic",
+      "channelColor": "#7C3AED",
+      "monogram": "AN",
+      "sourceUrl": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?start=300&end=420&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 300,
+      "endSeconds": 420,
+      "objective": "تحسين قابلية قراءة الشروط ومنع الثغرات المنطقية في كود AI",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    }
+  ]
+}

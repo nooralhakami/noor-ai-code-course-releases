@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lesson-02",
   "order": 2,
   "stageNumber": 1,
@@ -83,7 +83,7 @@
     "prompt": "اختر إحدى المهام وسجّل ملاحظاتك بالعربية:",
     "options": [
       "ترجمة سكربت Python من 10 أسطر يفحص وجود كلمة داخل ملف مع Muse أو Instinct قبل أن يشرحه",
-      "البحث عن ملف .py في noor-ai-central أو طلب شرح أول 15 سطرًا من سكربت أتمتة من Antigravity"
+      "البحث عن ملف .py في مستودع مشروع عام (مثل تطبيق إدارة مهام) أو طلب شرح أول 15 سطرًا من سكربت أتمتة"
     ],
     "fields": [
       "ما المدخل (ملف/متغير)؟",
@@ -91,7 +91,7 @@
       "ما السطر الذي يحوي مسافة بادئة؟",
       "ما الحالة الناقصة أو الخطرة؟"
     ],
-    "githubTask": "افتح مجلد ملحقات/ في nooralhakami/noor-ai-central (أو اطلب من Antigravity عرض سكربت .py صغير) وتأكد من فهمك لدور أول 10 أسطر."
+    "githubTask": "افتح مجلد tools/ في مستودع مشروع برمجي عام (أو اطلب عرض سكربت .py صغير) وتأكد من فهمك لدور أول 10 أسطر."
   },
   "quiz": [
     {
@@ -201,11 +201,53 @@
         "color": "#64748B",
         "monogram": "OF"
       }
-    ]
+    ],
+    "channelName": "Elzero Web School"
   },
   "reading": {
     "title": "Python Official Tutorial — Index",
     "url": "https://docs.python.org/3/tutorial/index.html",
     "note": "اطّلع على الفهرس والعناوين الكبرى فقط لتعرف أين تعود عند الحاجة."
-  }
+  },
+  "clips": [
+    {
+      "id": "l02-clip-1",
+      "title": "لماذا Python أولًا في قراءة السكربتات والأتمتة؟",
+      "channelName": "Elzero Web School",
+      "channelColor": "#0D9488",
+      "monogram": "EZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=mvZHDpCHphk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/mvZHDpCHphk?start=45&end=195&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 45,
+      "endSeconds": 195,
+      "objective": "المدخل العربي لدور لغة Python وبساطة قراءتها",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l02-clip-2",
+      "title": "نظرة مركّزة على بنية Python والمسافات البادئة",
+      "channelName": "Fireship",
+      "channelColor": "#E11D48",
+      "monogram": "FS",
+      "sourceUrl": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/x7X9w_GIm1s?start=0&end=100&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 0,
+      "endSeconds": 100,
+      "objective": "فهم المسافات البادئة (Indentation) وبنية السكربت بسرعة",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l02-clip-3",
+      "title": "قراءة سكربت Python عملي سطرًا بسطر",
+      "channelName": "Harvard CS50",
+      "channelColor": "#A51C30",
+      "monogram": "50",
+      "sourceUrl": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0eNc5lJfZFM?start=300&end=450&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 300,
+      "endSeconds": 450,
+      "objective": "تتبّع تنفيذ سطور Python من المدخلات حتى المخرجات",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
+    }
+  ]
 }

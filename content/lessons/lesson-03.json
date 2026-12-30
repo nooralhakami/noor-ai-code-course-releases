@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "id": "lesson-03",
+  "order": 3,
+  "stageNumber": 1,
+  "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+  "badge": "الدرس 03 · المرحلة 1",
+  "title": "المتغيرات وأنواع البيانات",
+  "subtitle": "كيف تكتشف خطأ خلط النص بالرقم وNone قبل تشغيل الكود",
+  "goal": "فهم المتغير كصندوق باسم، وتمييز الأنواع الأساسية (str, int/float, bool, None) واكتشاف أسماء المتغيرات المضلّلة عند مراجعة كود AI.",
+  "updatedAt": "2026-12-30",
+  "durationMinutes": 25,
+  "sections": [
+    {
+      "type": "text",
+      "title": "المتغير: صندوق يحمل اسمًا ونوعًا",
+      "paragraphs": [
+        "المتغير في Python هو اسم واضح تشير به إلى قيمة محفوظة في الذاكرة؛ مثل price = 45 أو product_name = \"سماعة لاسلكية\".",
+        "معظم أخطاء Vibe Coding الصامتة تبدأ عندما يخلط الكود بين رقم حقيقي (10) ونص شكله رقم (\"10\")، أو ينسى احتمال وصول قيمة فارغة (None)."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "الأنواع الأربعة التي تكفيك في المراجعة",
+      "items": [
+        "str (نص): بين علامتي تنصيص مثل \"تطبيق الملاحظات العام\" أو \"10\" — لا يُجمع حسابيًا مباشرة مع الأرقام.",
+        "int / float (رقم صحيح أو عشري): مثل 45 أو 12.5 — يُستخدم للأسعار والكميات والعدّادات.",
+        "bool (منطقي): True أو False فقط — يقود شروط القرار مثل is_paid = True.",
+        "None (لا شيء): يعني غياب القيمة؛ إذا حاول الكود قراءة خاصية منه دون فحص توقف التطبيق."
+      ]
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "مثال حيّ: طلب منتج في متجر إلكتروني عام",
+      "language": "python",
+      "intro": "تتبّع أنواع القيم واكتشف الفخ في السطر الأخير:",
+      "lines": [
+        {
+          "code": "product = \"كتاب برمجة\"",
+          "explanation": "متغير نصي (str) باسم واضح يصف اسم المنتج."
+        },
+        {
+          "code": "price = 45",
+          "explanation": "متغير رقمي صحيح (int) — مناسب للحساب والضرب."
+        },
+        {
+          "code": "is_available = True",
+          "explanation": "متغير منطقي (bool) لتحديد توفر المنتج."
+        },
+        {
+          "code": "discount = None",
+          "explanation": "قيمة فارغة (None) تعني لا يوجد خصم حاليًا."
+        },
+        {
+          "code": "qty_input = \"2\"",
+          "explanation": "انتبه! وصلت الكمية كنص (str) من حقل إدخال المستخدم."
+        },
+        {
+          "code": "total = price * qty_input",
+          "explanation": "فخ صامت: في Python ضرب 45 في \"2\" يعيد \"2222...\" بدل 90!"
+        }
+      ],
+      "note": "نظرة مراجع AI: تأكد دائمًا من تحويل مدخلات المستخدم (int/float) والتحقق من None قبل أي عملية حسابية."
+    }
+  ],
+  "exercise": {
+    "title": "تمرين تفاعلي قصير (3 دقائق من الهاتف)",
+    "prompt": "افتح Python Tutor من هاتفك وشغّل 4 أسطر (نص، رقم، bool، وجمع نص مع رقم):",
+    "options": [
+      "تجربة \"10\" + 5 على Python Tutor وملاحظة رسالة TypeError",
+      "فحص ملف إعدادات أو بيانات في ecommerce-store-demo أو متجر إلكتروني عام: هل الأسعار أرقام أم نصوص؟"
+    ],
+    "fields": [
+      "اكتب مثالًا لمتغير نصي وآخر رقمي",
+      "ماذا حدث عند جمع نص مع رقم؟",
+      "ما اسم متغير سيئ تجده ويجب إعادة تسميته؟"
+    ],
+    "githubTask": "افتح ملف بيانات/إعدادات من مشاريعك وتأكد أن الأسعار والكميات أرقام لا نصوص، وأن الأسماء تشرح معناها."
+  },
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما الفرق بين \"5\" و5 في Python؟",
+      "options": [
+        "لا فرق؛ Python تعاملهما دائمًا كرقم واحد.",
+        "\"5\" نص (str) و5 رقم (int)، وخلطهما يسبب خطأً أو نتيجة حسابية مضلّلة.",
+        "\"5\" نوع منطقي (bool)."
+      ],
+      "correctIndex": 1,
+      "explanation": "النص بين علامتي تنصيص يُعامل كسلسلة حروف وليس رقمًا، لذا قد يؤدي جمعه مع رقم إلى TypeError أو ضربه إلى تكرار النص بدل الحساب."
+    },
+    {
+      "id": 2,
+      "question": "ماذا تعني القيمة None أو null في الكود؟",
+      "options": [
+        "تعني الرقم صفر دائمًا.",
+        "تعني غياب القيمة أو عدم توفرها بعد، ويجب فحصها قبل استخدامها.",
+        "تعني أن البرنامج يعمل بلا إنترنت."
+      ],
+      "correctIndex": 1,
+      "explanation": "None لا تساوي صفرًا ولا نصًا فارغًا؛ هي تمثيل لغياب القيمة، وإهمال فحصها من أشهر أسباب توقف التطبيقات."
+    },
+    {
+      "id": 3,
+      "question": "لماذا يُعد اسم المتغير السيئ (مثل x أو data2) علامة تحذير عند مراجعة كود AI؟",
+      "options": [
+        "لأنه يبطئ المعالج بشكل ملحوظ.",
+        "لأنه يخفي معنى البيانات ونوعها فيصعّب اكتشاف الأخطاء المنطقية.",
+        "لأن Python ترفض تشغيله."
+      ],
+      "correctIndex": 1,
+      "explanation": "الأسماء الواضحة مثل product_price_sar تجعل المراجعة السريعة دقيقة وتكشف فورًا إن كانت القيمة في المكان الخطأ."
+    }
+  ],
+  "reading": {
+    "title": "Python Official Tutorial — An Informal Introduction",
+    "url": "https://docs.python.org/3/tutorial/index.html",
+    "note": "اطّلع على قسم الأرقام والنصوص فقط (5 دقائق)."
+  },
+  "clips": [
+    {
+      "id": "l03-clip-1",
+      "title": "المتغير كصندوق باسم وقواعد التسمية الواضحة في Python",
+      "channelName": "Elzero Web School",
+      "channelColor": "#0D9488",
+      "monogram": "EZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=hQnZxqp3Q0Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hQnZxqp3Q0Y?start=35&end=185&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 35,
+      "endSeconds": 185,
+      "objective": "فهم المتغير كصندوق يحمل قيمة واسمًا دالًا في الذاكرة",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l03-clip-2",
+      "title": "التمييز بين النص (str) والرقم (int/float) والمنطقي (bool)",
+      "channelName": "Codezilla",
+      "channelColor": "#EA580C",
+      "monogram": "CZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=XhQsG1YRvOg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/XhQsG1YRvOg?start=240&end=390&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 240,
+      "endSeconds": 390,
+      "objective": "تجنّب أخطاء خلط النص بالرقم عند حساب الأسعار والكميات",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l03-clip-3",
+      "title": "رصد أخطاء الأنواع وNone وأسماء المتغيرات المضللة في كود AI",
+      "channelName": "Anthropic",
+      "channelColor": "#7C3AED",
+      "monogram": "AN",
+      "sourceUrl": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?start=180&end=300&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 180,
+      "endSeconds": 300,
+      "objective": "مراجعة فحوصات None وتحويل المدخلات قبل الحساب",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    }
+  ]
+}

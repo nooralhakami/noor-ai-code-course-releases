@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "id": "lesson-05",
+  "order": 5,
+  "stageNumber": 1,
+  "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+  "badge": "الدرس 05 · المرحلة 1",
+  "title": "الحلقات والتكرار (while)",
+  "subtitle": "كيف تصطاد الحلقة اللانهائية التي تستنزف البطارية أو رصيد API",
+  "goal": "فهم آلية عمل حلقات while وشرط التوقف (Termination Condition)، والتحقق من وجود سقف max_retries ومهلة انتظار backoff في كل إعادة محاولة.",
+  "updatedAt": "2026-12-30",
+  "durationMinutes": 25,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما خطورة حلقة لا تتوقف؟",
+      "paragraphs": [
+        "الحلقة تكرر نفس العملية عشرات أو آلاف المرات طالما الشرط صحيح. في البرامج العادية قد تجمّد الجهاز، لكن مع استدعاءات نماذج الذكاء الاصطناعي المدفوعة قد تستنزف رصيدك خلال دقائق.",
+        "عند مراجعة أي حلقة while اسأل فورًا سؤالين: (1) ما السطر الذي يجعل الشرط False في النهاية؟ (2) ما الحدّ الأقصى للمحاولات (max_retries)؟"
+      ]
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "مثال حيّ: إعادة محاولة آمنة عند فشل الشبكة",
+      "language": "python",
+      "intro": "لاحظ كيف نحمي التطبيق من التكرار الأبدي:",
+      "lines": [
+        {
+          "code": "attempts = 0",
+          "explanation": "نبدأ العدّاد من صفر."
+        },
+        {
+          "code": "max_retries = 3",
+          "explanation": "نضع سقفًا واضحًا لا يتجاوز 3 محاولات."
+        },
+        {
+          "code": "while attempts < max_retries:",
+          "explanation": "شرط التكرار مرتبط مباشرة بالسقف."
+        },
+        {
+          "code": "    attempts += 1",
+          "explanation": "السطر الأهم! نزيد العدّاد كل دورة وإلا أصبحت حلقة لانهائية."
+        },
+        {
+          "code": "    if fetch_ok(): break",
+          "explanation": "إذا نجح الطلب نخرج من الحلقة فورًا."
+        },
+        {
+          "code": "    time.sleep(2 ** attempts)",
+          "explanation": "مهلة انتظار متزايدة (backoff) تحمي الخادم."
+        }
+      ],
+      "note": "نظرة مراجع AI: أي while True بلا break مضمون أو سقف محاولات هي خطر مالي وتشغيلي مباشر."
+    }
+  ],
+  "exercise": {
+    "title": "تمرين تفاعلي قصير (3 دقائق من الهاتف)",
+    "prompt": "فكّر في كود يعيد محاولة الاتصال بـ API عند الفشل:",
+    "options": [
+      "تتبع الحلقة أعلاه على Python Tutor ورؤية قيمة attempts في كل خطوة",
+      "البحث عن كلمة while أو retry في سكربت وكيل أو تطبيق إدارة المهام للتحقق من وجود max_retries"
+    ],
+    "fields": [
+      "ما الشرط الذي يمنع استنزاف الرصيد للأبد؟",
+      "كم ثانية تنتظر في المحاولة الأولى والثانية؟"
+    ],
+    "githubTask": "تأكد أن كل حلقة retry في مشاريعك تملك سقف محاولات واضح ومهلة انتظار."
+  },
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما الذي يحوّل حلقة while عادية إلى حلقة لانهائية؟",
+      "options": [
+        "استخدام متغير اسمه count.",
+        "بقاء شرط الحلقة صحيحًا (True) للأبد دون تحديث القيمة أو وجود خروج مضمون.",
+        "كتابة تعليق عربي فوقها."
+      ],
+      "correctIndex": 1,
+      "explanation": "إذا نسي الكود زيادة attempts أو لم يتحقق شرط التوقف أبدًا فلن تخرج الحلقة."
+    },
+    {
+      "id": 2,
+      "question": "ما خطر وجود استدعاء نموذج AI مدفوع داخل حلقة بدون حدّ أقصى؟",
+      "options": [
+        "استنزاف سريع للتوكنز والميزانية وتعليق الخدمة أو بلوغ حد Rate Limit.",
+        "تحسّن جودة الإجابة تلقائيًا بلا تكلفة.",
+        "لا خطر لأن النماذج تتوقف من نفسها."
+      ],
+      "correctIndex": 0,
+      "explanation": "الحلقة غير المحدودة تضرب واجهة النموذج باستمرار وقد تستهلك الميزانية في دقائق."
+    },
+    {
+      "id": 3,
+      "question": "لماذا نضيف مهلة انتظار (sleep / backoff) عند إعادة المحاولة؟",
+      "options": [
+        "لتبطيء المستخدم عمدًا.",
+        "لمنح الخادم وقتًا للتعافي وتجنّب إغراقه بطلبات متتالية.",
+        "لأن Python تفرضها كشرط نحوي."
+      ],
+      "correctIndex": 1,
+      "explanation": "الانتظار المتدرج يقلل الضغط على الشبكة والخادم ويرفع فرصة نجاح المحاولة التالية."
+    }
+  ],
+  "reading": {
+    "title": "Python Tutor — Live Loop Visualizer",
+    "url": "https://pythontutor.com/",
+    "note": "شغّل حلقة while من 5 أسطر وتابع تغيّر العداد بصريًا."
+  },
+  "clips": [
+    {
+      "id": "l05-clip-1",
+      "title": "بنية حلقة while وشرط التوقف (Termination Condition)",
+      "channelName": "Elzero Web School",
+      "channelColor": "#0D9488",
+      "monogram": "EZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=9rU2fImqSR4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9rU2fImqSR4?start=40&end=190&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 40,
+      "endSeconds": 190,
+      "objective": "فهم كيف تبدأ حلقة while وما السطر الذي يضمن توقفها",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l05-clip-2",
+      "title": "تتبّع عدّاد الحلقة ومنع الحلقات اللانهائية",
+      "channelName": "Harvard CS50",
+      "channelColor": "#A51C30",
+      "monogram": "50",
+      "sourceUrl": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/nLRL_NcnK-4?start=480&end=630&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 480,
+      "endSeconds": 630,
+      "objective": "اكتشاف سبب استمرار الشرط True للأبد وكيفية إصلاحه",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
+    },
+    {
+      "id": "l05-clip-3",
+      "title": "سقف المحاولات (max_retries) ومهلة الانتظار في تطبيقات AI",
+      "channelName": "Anthropic",
+      "channelColor": "#7C3AED",
+      "monogram": "AN",
+      "sourceUrl": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uhJJgc-0iTQ?start=120&end=240&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 120,
+      "endSeconds": 240,
+      "objective": "حماية الميزانية والخدمة من الحلقات غير المقيدة في الوكلاء",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    }
+  ]
+}

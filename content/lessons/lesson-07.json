@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "id": "lesson-07",
+  "order": 7,
+  "stageNumber": 2,
+  "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+  "badge": "الدرس 07 · المرحلة 2",
+  "title": "الدوال والقيمة المرجعة (Functions & Return)",
+  "subtitle": "كيف تراجع عقد كل دالة وتكتشف الدوال المتضخمة ونسيان return",
+  "goal": "فهم الدالة كعقد (مدخلات ← منطق ← return)، والتمييز بين print وreturn، واكتشاف الدوال التي تفعل أكثر من مهمة واحدة.",
+  "updatedAt": "2026-12-30",
+  "durationMinutes": 25,
+  "sections": [
+    {
+      "type": "text",
+      "title": "الدالة = عقد مصغّر قابل للاختبار",
+      "paragraphs": [
+        "بدل قراءة 200 سطر متلاصق، يقسّم المبرمج الجيد العمل إلى دوال صغيرة: كل دالة تأخذ مدخلات (Parameters) وتعيد نتيجة واضحة (return).",
+        "الدالة التي لا تحتوي على return تعيد القيمة None تلقائيًا في Python — وهو فخ شائع جدًا عندما يطبع النموذج النتيجة بدل إرجاعها!"
+      ]
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "فخ شهير: print بدل return",
+      "language": "python",
+      "intro": "تتبّع ما يُحفظ داخل متغير total:",
+      "lines": [
+        {
+          "code": "def calc_total(price, qty):",
+          "explanation": "تعريف دالة تأخذ مدخلين: السعر والكمية."
+        },
+        {
+          "code": "    print(price * qty)",
+          "explanation": "خطأ! يطبع النتيجة للشاشة فقط ولا يُرجعها للبرنامج."
+        },
+        {
+          "code": "total = calc_total(45, 2)",
+          "explanation": "القيمة المحفوظة داخل total الآن هي None وليست 90!"
+        },
+        {
+          "code": "# الحل: return price * qty",
+          "explanation": "باستخدام return تستلم بقية البرنامج القيمة 90 بأمان."
+        }
+      ],
+      "note": "نظرة مراجع AI: إذا تجاوزت دالة 40–60 سطرًا أو فعلت 5 مهام مختلفة، اطلب تقسيمها قبل الدمج."
+    }
+  ],
+  "exercise": {
+    "title": "تمرين تفاعلي قصير (3 دقائق من الهاتف)",
+    "prompt": "دالة طويلة من 120 سطرًا تفعل 5 أشياء معًا — لماذا يصعب اختبارها؟",
+    "options": [
+      "قارن بين دالة 120 سطرًا و3 دوال صغيرة ذات مسؤولية واحدة",
+      "اطلب من Muse أو Antigravity عرض أكبر دالة في أحد مشاريعك وفحص هل تعيد ما تعد به"
+    ],
+    "fields": [
+      "كم مهمة تفعلها الدالة التي فحصتها؟",
+      "هل تملك قيمة إرجاع (return) واضحة؟"
+    ],
+    "githubTask": "راجع دالة واحدة في مشاريعك وتأكد أنها واضحة المسؤولية وتعيد نتيجة متوقعة."
+  },
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما الفرق بين print(x) و return x؟",
+      "options": [
+        "لا فرق؛ كلاهما يُرسل القيمة للمتغير المستدعي.",
+        "print يعرض النص للمستخدم فقط، بينما return يُسلّم القيمة للكود الذي استدعى الدالة.",
+        "return يعمل فقط مع النصوص."
+      ],
+      "correctIndex": 1,
+      "explanation": "دون return لا تستطيع بقية الدوال استخدام النتيجة المحسوبة."
+    },
+    {
+      "id": 2,
+      "question": "ماذا يعيد استدعاء دالة في Python لا تحتوي على return؟",
+      "options": [
+        "يعيد الرقم 0.",
+        "يعيد القيمة None.",
+        "يعيد آخر نص طُبع."
+      ],
+      "correctIndex": 1,
+      "explanation": "في Python أي دالة تصل لنهايتها دون return تعيد None تلقائيًا."
+    },
+    {
+      "id": 3,
+      "question": "ما أول علامة تدل أن دالة ما «أكبر من اللازم» ويجب تقسيمها؟",
+      "options": [
+        "أن اسمها باللغة الإنجليزية.",
+        "أنها تقوم بعدة مهام متفرقة (قراءة + حساب + حفظ + عرض) وتصعب قراءتها في شاشة واحدة.",
+        "أنها تأخذ معاملين فقط."
+      ],
+      "correctIndex": 1,
+      "explanation": "الدالة ذات المسؤولية الواحدة أسهل في الفهم والاختبار ومراجعة كود AI."
+    }
+  ],
+  "reading": {
+    "title": "Python Official Tutorial — Defining Functions",
+    "url": "https://docs.python.org/3/tutorial/index.html",
+    "note": "قسم Defining Functions."
+  },
+  "clips": [
+    {
+      "id": "l07-clip-1",
+      "title": "تعريف الدالة والفرق الجوهري بين print وreturn",
+      "channelName": "Elzero Web School",
+      "channelColor": "#0D9488",
+      "monogram": "EZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=Izwd_n-Ufqo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Izwd_n-Ufqo?start=30&end=180&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 30,
+      "endSeconds": 180,
+      "objective": "فهم عقد الدالة ولماذا تعيد None عند نسيان return",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l07-clip-2",
+      "title": "بنية الدوال والمعاملات وتنظيم الكود بوضوح في Python",
+      "channelName": "Fireship",
+      "channelColor": "#E11D48",
+      "monogram": "FS",
+      "sourceUrl": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/x7X9w_GIm1s?start=70&end=125&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 70,
+      "endSeconds": 125,
+      "objective": "قراءة توقيع الدالة والمعاملات بسرعة",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l07-clip-3",
+      "title": "تفكيك البرامج الكبيرة إلى دوال صغيرة ذات مسؤولية واحدة",
+      "channelName": "Harvard CS50",
+      "channelColor": "#A51C30",
+      "monogram": "50",
+      "sourceUrl": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0eNc5lJfZFM?start=1080&end=1230&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 1080,
+      "endSeconds": 1230,
+      "objective": "اكتشاف الدوال المتضخمة وتقسيمها لتسهيل الاختبار والمراجعة",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
+    }
+  ]
+}

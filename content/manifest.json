@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "contentVersion": 5,
+  "schemaVersion": 2,
+  "contentVersion": 6,
   "updatedAt": "2026-12-30",
   "lessons": [
     {
@@ -12,9 +12,10 @@
       "subtitle": "كيف تفهم الكود كمراجع ذكي لا كناسخ سطور",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-01.json",
-      "sha256": "cef58ff8fc0f462c4e1d17b4f239bb9614b2eb03339df200e4e1f6b932daed2d",
-      "sizeBytes": 12108,
+      "sha256": "8fd96f0de210d6e0f371d712f5de306381a3193339c84b30abad971f338a7ec5",
+      "sizeBytes": 14799,
       "updatedAt": "2026-12-30",
+      "clipCount": 3,
       "video": {
         "title": "فيديو الدرس 01: ما البرمجة؟ (مونتاج متعدد المصادر · 12 مشهدًا · شارات المصدر)",
         "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
@@ -22,7 +23,7 @@
         "sizeBytes": 4887740,
         "durationSeconds": 150,
         "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
-        "note": "مونتاج أصلي 100% (720×1280 · 150 ثانية · 12 مشهدًا) يدمج خلاصة Codezilla وHarvard CS50 وMDN وAnthropic Code Review ومثال DocReader، وعلى كل مشهد شارة ثابتة باسم القناة ولونها — مع موسيقى هادئة مولّدة، ويعمل دون إنترنت بعد التنزيل.",
+        "note": "مونتاج أصلي 100% (720×1280 · 150 ثانية · 12 مشهدًا) يدمج خلاصة Codezilla وHarvard CS50 وMDN وAnthropic Code Review ومثال تطبيق الملاحظات العام، وعلى كل مشهد شارة ثابتة باسم القناة ولونها — مع موسيقى هادئة مولّدة، ويعمل دون إنترنت بعد التنزيل.",
         "sources": [
           {
             "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
@@ -57,12 +58,12 @@
             "monogram": "AN"
           },
           {
-            "title": "مثال DocReader Android + الرسوم والموسيقى",
+            "title": "مثال تطبيق ملاحظات عام + الرسوم والموسيقى",
             "url": "",
             "role": "مثال وتصميم وصوت أصلي 100% للمشروع",
-            "channel": "DocReader مثال أصلي",
-            "color": "#0284C7",
-            "monogram": "DR"
+            "channel": "إنتاج الكورس الأصلي",
+            "color": "#059669",
+            "monogram": "AI"
           },
           {
             "title": "خطوط Cairo وTajawal",
@@ -72,7 +73,8 @@
             "color": "#64748B",
             "monogram": "OF"
           }
-        ]
+        ],
+        "channelName": "Codezilla"
       }
     },
     {
@@ -84,9 +86,10 @@
       "subtitle": "كيف تقرأ سكربت Python سطرًا بسطر دون حفظ الصياغة",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-02.json",
-      "sha256": "342be956b48411dc2b701ab4b3aa7f7abdb2eb284c542494aad58d9e0906dff7",
-      "sizeBytes": 11657,
+      "sha256": "212cc4b864d9e6636345cb41ad1447b587d7486c930946bc9b577440de08b2e6",
+      "sizeBytes": 14123,
       "updatedAt": "2026-12-30",
+      "clipCount": 3,
       "video": {
         "title": "فيديو الدرس 02: أول قراءة فعلية لكود Python (مونتاج متعدد القنوات · 10 مشاهد · شارات المصدر)",
         "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
@@ -160,8 +163,79 @@
             "color": "#64748B",
             "monogram": "OF"
           }
-        ]
+        ],
+        "channelName": "Elzero Web School"
       }
+    },
+    {
+      "id": "lesson-03",
+      "order": 3,
+      "stageNumber": 1,
+      "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+      "title": "المتغيرات وأنواع البيانات",
+      "subtitle": "كيف تكتشف خطأ خلط النص بالرقم وNone قبل تشغيل الكود",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-03.json",
+      "sha256": "0fda5feca32129e94a507a27f2b3656db6ac90d38bc267496c74677e2ab62a64",
+      "sizeBytes": 9103,
+      "updatedAt": "2026-12-30",
+      "clipCount": 3
+    },
+    {
+      "id": "lesson-04",
+      "order": 4,
+      "stageNumber": 1,
+      "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+      "title": "الشروط والقرارات (if / elif / else)",
+      "subtitle": "كيف تصطاد الشروط المعكوسة والحالات الحدية المنسية في كود AI",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-04.json",
+      "sha256": "eb4a738e25996f1fc59868abd841b31718da3a6b0c1c9313b05cf3e79478fad1",
+      "sizeBytes": 7850,
+      "updatedAt": "2026-12-30",
+      "clipCount": 3
+    },
+    {
+      "id": "lesson-05",
+      "order": 5,
+      "stageNumber": 1,
+      "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+      "title": "الحلقات والتكرار (while)",
+      "subtitle": "كيف تصطاد الحلقة اللانهائية التي تستنزف البطارية أو رصيد API",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-05.json",
+      "sha256": "64a8a35d11ad879fd8e6fc6f93b68dff4705f1e6a0ed82b11da5c169fff064cf",
+      "sizeBytes": 8105,
+      "updatedAt": "2026-12-30",
+      "clipCount": 3
+    },
+    {
+      "id": "lesson-06",
+      "order": 6,
+      "stageNumber": 1,
+      "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+      "title": "التحكم في المسار (break / continue / pass)",
+      "subtitle": "كيف تميّز إيقاف الحلقة وتخطّي الدورة والفراغ الخادع في كود AI",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-06.json",
+      "sha256": "596e8086b2bb54450a13ef4a8fe9d3ac48b51c33cf830ef752cb7328c15c8107",
+      "sizeBytes": 7932,
+      "updatedAt": "2026-12-30",
+      "clipCount": 3
+    },
+    {
+      "id": "lesson-07",
+      "order": 7,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "الدوال والقيمة المرجعة (Functions & Return)",
+      "subtitle": "كيف تراجع عقد كل دالة وتكتشف الدوال المتضخمة ونسيان return",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-07.json",
+      "sha256": "82e95b9e33b8566cc44f143935680e32315f5047cd0ad8d202591ecc23712248",
+      "sizeBytes": 7455,
+      "updatedAt": "2026-12-30",
+      "clipCount": 3
     }
   ]
 }

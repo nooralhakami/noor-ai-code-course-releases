@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 2,
+  "id": "lesson-06",
+  "order": 6,
+  "stageNumber": 1,
+  "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+  "badge": "الدرس 06 · ختام المرحلة 1",
+  "title": "التحكم في المسار (break / continue / pass)",
+  "subtitle": "كيف تميّز إيقاف الحلقة وتخطّي الدورة والفراغ الخادع في كود AI",
+  "goal": "التفريق الدقيق بين break وcontinue وpass، ورصد خطر except: pass أو الدوال غير المكتملة (stub) عند المراجعة.",
+  "updatedAt": "2026-12-30",
+  "durationMinutes": 25,
+  "sections": [
+    {
+      "type": "bullets",
+      "title": "أدوات القفز الثلاث في Python",
+      "items": [
+        "break: يُنهي الحلقة فورًا ويخرج منها إلى السطر التالي بعدها.",
+        "continue: يتخطّى بقية الدورة الحالية فقط ويعود لفحص الشرط في الدورة التالية.",
+        "pass: لا يفعل شيئًا إطلاقًا (عنصر نائب مؤقت Placeholder) — لكنه قد يخفي كودًا ناقصًا أو خطأً مبتلعًا!"
+      ]
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "الفخ الأشهر: ابتلاع الأخطاء بـ pass",
+      "language": "python",
+      "intro": "قارن بين هذا السطر الخطير وبين المراجعة السليمة:",
+      "lines": [
+        {
+          "code": "try:",
+          "explanation": "يبدأ قسم محاولة قد يفشل (قراءة ملف أو اتصال شبكة)."
+        },
+        {
+          "code": "    save_report(data)",
+          "explanation": "عملية حفظ مهمة جدًا للمستخدم."
+        },
+        {
+          "code": "except Exception:",
+          "explanation": "يلتقط أي خطأ مهما كان نوعه."
+        },
+        {
+          "code": "    pass",
+          "explanation": "خطر! يبتلع الخطأ بصمت، فتبدو الشاشة سليمة بينما لم يُحفظ شيء."
+        }
+      ],
+      "note": "الإصلاح الصحيح: سجل الخطأ بوضوح (log) وأخبر المستخدم أن الحفظ فشل بدل الصمت المضلّل."
+    }
+  ],
+  "exercise": {
+    "title": "تمرين ختام الأسبوع الأول (3 دقائق من الهاتف)",
+    "prompt": "وجدت في مراجعة كود AI عبارة except Exception: pass — ما الخطر الحقيقي؟ ثم اختم الأسبوع الأول:",
+    "options": [
+      "شرح خطر except Exception: pass بجملة واحدة للمطور",
+      "تلخيص خريطة بنية مستودع تطبيق إدارة مهام عام في 5 أسطر دون تعديل أي ملف"
+    ],
+    "fields": [
+      "ما الخطر الحقيقي لـ pass داخل except؟",
+      "ما 3 أشياء تفحصها أولًا عند فتح ملف كود جديد من الهاتف؟"
+    ],
+    "githubTask": "تصفّح الجذر في مستودع تطبيق إدارة مهام عام وحدّد أين تقيم القواعد، المهارات، المشاريع، وملفات التعلّم."
+  },
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما الفرق العملي بين break وcontinue؟",
+      "options": [
+        "break يتخطّى دورة واحدة وcontinue يوقف الحلقة كاملة.",
+        "break يوقف الحلقة كاملة فورًا، بينما continue يتخطّى الدورة الحالية ويكمل التي بعدها.",
+        "كلاهما ينهي البرنامج بالكامل."
+      ],
+      "correctIndex": 1,
+      "explanation": "استخدم break عند العثور على المطلوب وإنهاء البحث، وcontinue لتجاهل عنصر غير صالح ومتابعة البقية."
+    },
+    {
+      "id": 2,
+      "question": "متى تكون pass علامة تحذير في كود مولّد بالذكاء الاصطناعي؟",
+      "options": [
+        "عندما تُترك داخل except لإخفاء الأخطاء أو داخل دالة مهمة لم تُنفَّذ بعد (stub).",
+        "عندما تكون داخل تعليق نصي.",
+        "لا مشكلة في pass أبدًا."
+      ],
+      "correctIndex": 0,
+      "explanation": "قد يكتب AI دالة أو معالج خطأ شكليًا يحتوي pass ليبدو الكود خاليًا من أخطاء الصياغة بينما لا يعمل فعليًا."
+    },
+    {
+      "id": 3,
+      "question": "(مراجعة الأسبوع 1) ما أول ما تفحصه عند فتح ملف كود جديد من الهاتف؟",
+      "options": [
+        "حفظ كل كلمة مفتاحية بالترتيب.",
+        "المدخلات، الشروط الرئيسية والحدّية، المسافات البادئة/نطاق التعديل، والمخرجات الصادقة.",
+        "ألوان محرر الكود فقط."
+      ],
+      "correctIndex": 1,
+      "explanation": "هذه النظرة السريعة تكشف معظم أخطاء Vibe Coding خلال دقيقتين من الهاتف."
+    }
+  ],
+  "reading": {
+    "title": "Python Official Tutorial — break and continue",
+    "url": "https://docs.python.org/3/tutorial/index.html",
+    "note": "قسم break and continue Statements."
+  },
+  "clips": [
+    {
+      "id": "l06-clip-1",
+      "title": "الفرق العملي بين break وcontinue وpass داخل الحلقات",
+      "channelName": "Elzero Web School",
+      "channelColor": "#0D9488",
+      "monogram": "EZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=KtjJxOr5sp0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/KtjJxOr5sp0?start=30&end=180&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 30,
+      "endSeconds": 180,
+      "objective": "التمييز الدقيق بين إيقاف الحلقة وتخطّي الدورة والعنصر النائب",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l06-clip-2",
+      "title": "تخطّي العناصر غير الصالحة وإيقاف البحث مبكرًا عمليًا",
+      "channelName": "Codezilla",
+      "channelColor": "#EA580C",
+      "monogram": "CZ",
+      "sourceUrl": "https://www.youtube.com/watch?v=YpgOsLl0rsU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YpgOsLl0rsU?start=180&end=315&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 180,
+      "endSeconds": 315,
+      "objective": "تطبيق break وcontinue في معالجة قوائم المهام والمنتجات",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    },
+    {
+      "id": "l06-clip-3",
+      "title": "كشف خطر ابتلاع الأخطاء (except: pass) والدوال غير المكتملة",
+      "channelName": "Anthropic",
+      "channelColor": "#7C3AED",
+      "monogram": "AN",
+      "sourceUrl": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?start=420&end=540&rel=0&modestbranding=1&enablejsapi=1",
+      "startSeconds": 420,
+      "endSeconds": 540,
+      "objective": "رصد الأخطاء الصامتة والـ stubs قبل اعتماد كود AI",
+      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
+    }
+  ]
+}
