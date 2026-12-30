@@ -1,11 +1,11 @@
 {
   "packageId": "com.nooralhakami.aicodecourse",
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.3.0/noor-ai-code-course-v1.3.0.apk",
-  "sha256": "ae1f7fc1ab7c0fd38d4befe0bdad5ec3cb54c82038a4df3bf109ae5c0909024d",
-  "sizeBytes": 1501275,
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.4.0/noor-ai-code-course-v1.4.0.apk",
+  "sha256": "7fa3d8f2d947b2b1a7f2124e43b43ce76074850058e5102d0df275b155880b2b",
+  "sizeBytes": 1501267,
   "releasedAt": "2026-12-30",
   "minSdk": 26,
-  "releaseNotesAr": "الإصدار v1.3.0: (1) تحديث فيديو الدرس الأول «ما البرمجة؟» إلى نسخة جديدة متكاملة متعددة المصادر (12 مشهدًا متنوع الستايلات، 150 ثانية / 2:30، 4.63 MB، بدقة 720×1280، تجمع أفكار Codezilla وHarvard CS50 وMDN Web Docs وAnthropic Code Review ومثال DocReader Android العملي مع شاشة مصادر كاملة وموسيقى أصلية). (2) كشف تلقائي لتحديثات الفيديو عبر بصمة SHA-256 واستبدال ذري آمن: عند تغيّر فيديو منزّل سابقًا يظهر تنبيه «تحديث فيديو» مع إبقاء النسخة القديمة قابلة للتشغيل أوفلاين حتى تنزيل الجديدة واستبدالها بأمان مع إعادة تحميل المشغّل وتصفير موضع المشاهدة وتنظيف ملفات .part القديمة."
+  "releaseNotesAr": "الإصدار v1.4.0: (1) شارات مصدر بارزة وثابتة على كل مشهد في فيديوهي الدرسين 01 و02 (اسم القناة + شعار حرفي + لون ثابت لكل قناة). (2) فيديو الدرس 01 (12 مشهدًا، 150 ثانية، 4.66 MB) وفيديو الدرس 02 الموسّع (10 مشاهد، 120 ثانية، 3.64 MB) من عدة قنوات: Elzero وFireship وPython Docs وHarvard CS50 وPython Tutor وAnthropic. (3) تحت المشغّل في التطبيق شارات ملوّنة بأسماء القنوات وروابط المصادر الكاملة بلا زر يوتيوب خارجي. (4) كشف تحديث الفيديو بـ SHA-256 يلتقط الفيديوين معًا فيظهر «تحديث فيديو» ويبقى القديم يعمل أوفلاين حتى اكتمال الجديد."
 }

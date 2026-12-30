@@ -2,16 +2,16 @@
 
 مستودع **عام** مخصّص فقط لنشر ملفات APK الموقّعة وبيان التحديث التلقائي (`update.json`) و`SHA256SUMS` وفهرس الدروس والفيديوهات الخادمي (`content/`) لتطبيق `com.nooralhakami.aicodecourse` (لا يحتوي أي كود مصدري أو محتوى خاص).
 
-## أحدث إصدار: `v1.3.0` (`versionCode: 4`)
+## أحدث إصدار: `v1.4.0` (`versionCode: 5`)
 
-- **التنزيل المباشر:** [noor-ai-code-course-v1.3.0.apk](https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.3.0/noor-ai-code-course-v1.3.0.apk)
+- **التنزيل المباشر:** [noor-ai-code-course-v1.4.0.apk](https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.4.0/noor-ai-code-course-v1.4.0.apk)
 - **بيان التحديث التلقائي (`update.json`):** https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/update.json
-- **صفحة الإصدار:** https://github.com/nooralhakami/noor-ai-code-course-releases/releases/tag/v1.3.0
-- **الحجم:** `1,501,275` بايت (`~1.43 MB`) · **أندرويد:** 8.0+ (`minSdk 26`, `targetSdk 35`)
-- **APK `SHA-256`:** `ae1f7fc1ab7c0fd38d4befe0bdad5ec3cb54c82038a4df3bf109ae5c0909024d`
+- **صفحة الإصدار:** https://github.com/nooralhakami/noor-ai-code-course-releases/releases/tag/v1.4.0
+- **الحجم:** `1,501,267` بايت (`~1.43 MB`) · **أندرويد:** 8.0+ (`minSdk 26`, `targetSdk 35`)
+- **APK `SHA-256`:** `7fa3d8f2d947b2b1a7f2124e43b43ce76074850058e5102d0df275b155880b2b`
 - **بصمة شهادة التوقيع (`SHA-256` — مطابقة لـ `v1.0.0` و`v1.1.0` و`v1.2.0`):** `8B:A7:B5:98:56:BA:BA:71:77:14:D6:2C:55:93:2C:8D:5C:C3:F4:3A:40:47:55:26:E3:A3:4B:B0:D9:99:6E:FC`
 
-## خادم المحتوى والفيديوهات (`content/` — `contentVersion: 4`)
+## خادم المحتوى والفيديوهات (`content/` — `contentVersion: 5`)
 
 - **فهرس الدروس (`manifest.json`):** https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/manifest.json
 - **الدرس 01 (`lesson-01.json`):** https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-01.json

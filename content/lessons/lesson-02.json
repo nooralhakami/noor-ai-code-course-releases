@@ -129,38 +129,77 @@
     }
   ],
   "video": {
-    "title": "فيديو الدرس 02: أول قراءة فعلية لكود Python (مونتاج أصلي بستايلات متعددة)",
+    "title": "فيديو الدرس 02: أول قراءة فعلية لكود Python (مونتاج متعدد القنوات · 10 مشاهد · شارات المصدر)",
     "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
-    "sha256": "794cb47932268d410d73bd1fde24b1ba700beac1a0912b2c1f54a981ff25917f",
-    "sizeBytes": 2968888,
-    "durationSeconds": 90,
+    "sha256": "d21ebd8e8ffe2603c4e71c805837edde655e7bc10b9c3430f905de04497443ea",
+    "sizeBytes": 3820120,
+    "durationSeconds": 120,
     "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg",
-    "note": "مونتاج أصلي 100% (720×1280 · 8 مشاهد بستايلات مبهجة متنوعة) يجمع خلاصة Elzero وFireship وPython Docs وPython Tutor مع تتبّع حيّ لسكربت Python وموسيقى هادئة مولّدة.",
+    "note": "مونتاج أصلي 100% (720×1280 · 120 ثانية · 10 مشاهد) يجمع خلاصة Elzero وFireship وPython Docs وHarvard CS50 وPython Tutor وAnthropic مع تتبّع حيّ لسكربت Python، وشارة ثابتة باسم القناة ولونها على كل مشهد وموسيقى هادئة مولّدة.",
     "sources": [
       {
         "title": "Elzero Web School — Python #001 Intro",
         "url": "https://www.youtube.com/watch?v=mvZHDpCHphk",
-        "role": "المدخل العربي لدور Python (إحالة بلا إعادة رفع)"
+        "role": "المدخل العربي لدور Python (إحالة بلا إعادة رفع)",
+        "channel": "Elzero Web School",
+        "color": "#0D9488",
+        "monogram": "EZ"
       },
       {
         "title": "Fireship — Python in 100 Seconds",
         "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
-        "role": "خلاصة أهمية Python والبساطة (إحالة بلا إعادة رفع)"
+        "role": "خلاصة أهمية Python والبساطة (إحالة بلا إعادة رفع)",
+        "channel": "Fireship",
+        "color": "#E11D48",
+        "monogram": "FS"
       },
       {
-        "title": "Python Official Tutorial + Python Tutor",
+        "title": "Python Official Tutorial",
         "url": "https://docs.python.org/3/tutorial/index.html",
-        "role": "مرجع المسافات البادئة وأسلوب التتبّع سطرًا بسطر"
+        "role": "مرجع المسافات البادئة وقراءة السكربت",
+        "channel": "Python Docs",
+        "color": "#2B5B84",
+        "monogram": "PY"
+      },
+      {
+        "title": "Harvard CS50 — Lecture 6 / Intro",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "فكرة المدخلات والمنطق والمخرجات (إحالة فكرية بلا إعادة رفع)",
+        "channel": "Harvard CS50",
+        "color": "#A51C30",
+        "monogram": "50"
+      },
+      {
+        "title": "Python Tutor — Visualize code execution",
+        "url": "https://pythontutor.com/",
+        "role": "أسلوب التتبّع سطرًا بسطر",
+        "channel": "Python Tutor",
+        "color": "#4F46E5",
+        "monogram": "PT"
+      },
+      {
+        "title": "Anthropic — Code Review",
+        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+        "role": "نظرة مراجع AI على الحالات الناقصة (إحالة فكرية بلا إعادة رفع)",
+        "channel": "Anthropic",
+        "color": "#7C3AED",
+        "monogram": "AN"
       },
       {
         "title": "سكربت الدرس 02 + الرسوم والموسيقى",
         "url": "",
-        "role": "إنتاج وتصميم وصوت أصلي 100% للمشروع"
+        "role": "إنتاج وتصميم وصوت أصلي 100% للمشروع",
+        "channel": "إنتاج الكورس الأصلي",
+        "color": "#059669",
+        "monogram": "AI"
       },
       {
         "title": "خطوط Cairo وTajawal",
         "url": "https://fonts.google.com/specimen/Cairo",
-        "role": "رخصة مفتوحة SIL Open Font License 1.1"
+        "role": "رخصة مفتوحة SIL Open Font License 1.1",
+        "channel": "Cairo & Tajawal",
+        "color": "#64748B",
+        "monogram": "OF"
       }
     ]
   },
