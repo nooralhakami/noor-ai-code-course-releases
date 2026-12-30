@@ -2,7 +2,7 @@
   "packageId": "com.nooralhakami.aicodecourse",
   "versionCode": 1,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/nooralhakami/noor-ai-code-course-releases/releases/download/v1.0.0/noor-ai-code-course-v1.0.0.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.0.0/noor-ai-code-course-v1.0.0.apk",
   "sha256": "685653c8deb1663674a1710afdf6e8cfe0600287837e62938a34512dd0b8bfa0",
   "sizeBytes": 1402937,
   "releasedAt": "2026-12-30",
