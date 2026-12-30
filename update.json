@@ -1,11 +1,11 @@
 {
   "packageId": "com.nooralhakami.aicodecourse",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.0.0/noor-ai-code-course-v1.0.0.apk",
-  "sha256": "685653c8deb1663674a1710afdf6e8cfe0600287837e62938a34512dd0b8bfa0",
-  "sizeBytes": 1402937,
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/releases/v1.1.0/noor-ai-code-course-v1.1.0.apk",
+  "sha256": "addefff55a065cc1c8e8c244d4fb41792bb7e9b8f4e5a1a389f8aa55d7796aec",
+  "sizeBytes": 1435732,
   "releasedAt": "2026-12-30",
   "minSdk": 26,
-  "releaseNotesAr": "الإصدار الأول v1.0.0: الدرس الأول «ما البرمجة؟» كاملًا مع المخطط التفاعلي ومثال DocReader، تمرين 3 دقائق، اختبار فهم 3 أسئلة بتصحيح فوري وشرح، خريطة خطة الكورس (10 مراحل / 16 أسبوعًا)، حفظ التقدّم محليًا، ونظام التحديث التلقائي الموقّع بالتحقق من SHA-256."
+  "releaseNotesAr": "الإصدار v1.1.0: دعم الدروس القادمة من الخادم والعمل الكامل دون إنترنت بعد أول تنزيل! يتضمّن مزامنة آمنة عبر HTTPS فقط مع التحقق من SHA-256 والكتابة الذرية، قائمة دروس مرتبة بالمراحل مع شارة «جديد» وإشعار وصول دروس جديدة، حفظ التقدّم وموضع التمرير لكل درس، بطاقة قراءة الكود سطرًا بسطر، تحذير لطيف عند غياب الإنترنت للروابط الخارجية، ونشر الدرس الثاني «أول قراءة فعلية لكود Python» من الخادم فقط دون دمجه داخل APK."
 }

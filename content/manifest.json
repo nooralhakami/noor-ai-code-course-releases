@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 2,
+  "updatedAt": "2026-12-30",
+  "lessons": [
+    {
+      "id": "lesson-01",
+      "order": 1,
+      "stageNumber": 1,
+      "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+      "title": "ما البرمجة؟",
+      "subtitle": "كيف تفهم الكود كمراجع ذكي لا كناسخ سطور",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-01.json",
+      "sha256": "e32efafe528ed4deab4169cd757358877edfbc3cc1dfd06a94f657d99c01583d",
+      "sizeBytes": 9525,
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "lesson-02",
+      "order": 2,
+      "stageNumber": 1,
+      "stageTitle": "قراءة الكود وفهم بنية المشاريع",
+      "title": "أول قراءة فعلية لكود Python",
+      "subtitle": "كيف تقرأ سكربت Python سطرًا بسطر دون حفظ الصياغة",
+      "durationMinutes": 25,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-02.json",
+      "sha256": "6799399dcff37ec8a45892aa518ff8b089d3155a20d08fa7761c26f1a2198338",
+      "sizeBytes": 8519,
+      "updatedAt": "2026-12-30"
+    }
+  ]
+}
