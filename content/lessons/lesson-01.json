@@ -141,66 +141,6 @@
       "explanation": "النص الثابت لا يتغير، أما المدخلات القادمة من المستخدم أو الخارج (ملف فارغ، نص ناقص، رقم سالب) فهي مصدر أغلب الأعطال والثغرات عند إهمال فحصها."
     }
   ],
-  "video": {
-    "title": "فيديو الدرس 01: ما البرمجة؟ (مونتاج متعدد المصادر · 12 مشهدًا · شارات المصدر)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
-    "sha256": "110c26009ceaee49ecfaf7ac85ce6ed52f40cdc72ca816be021723cf754af6cc",
-    "sizeBytes": 4887740,
-    "durationSeconds": 150,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
-    "note": "مونتاج أصلي 100% (720×1280 · 150 ثانية · 12 مشهدًا) يدمج خلاصة Codezilla وHarvard CS50 وMDN وAnthropic Code Review ومثال تطبيق الملاحظات العام، وعلى كل مشهد شارة ثابتة باسم القناة ولونها — مع موسيقى هادئة مولّدة، ويعمل دون إنترنت بعد التنزيل.",
-    "sources": [
-      {
-        "title": "Codezilla — أساسيات البرمجة من الصفر (2025)",
-        "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
-        "role": "تعريف البرمجة المبسط (إحالة فكرية بلا إعادة رفع)",
-        "channel": "Codezilla",
-        "color": "#EA580C",
-        "monogram": "CZ"
-      },
-      {
-        "title": "Harvard CS50 — Lecture 6 / Intro",
-        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
-        "role": "مبدأ التجريد وصندوق الخوارزمية (إحالة فكرية بلا إعادة رفع)",
-        "channel": "Harvard CS50",
-        "color": "#A51C30",
-        "monogram": "50"
-      },
-      {
-        "title": "MDN Web Docs — How the Web Works",
-        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
-        "role": "رحلة الطلب والاستجابة بين الواجهة والخادم (Client/Server)",
-        "channel": "MDN Web Docs",
-        "color": "#2563EB",
-        "monogram": "MD"
-      },
-      {
-        "title": "Anthropic — Code Review",
-        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
-        "role": "أنماط أخطاء كود AI ومنهجية المراجعة (إحالة فكرية بلا إعادة رفع)",
-        "channel": "Anthropic",
-        "color": "#7C3AED",
-        "monogram": "AN"
-      },
-      {
-        "title": "مثال تطبيق ملاحظات عام + الرسوم والموسيقى",
-        "url": "",
-        "role": "مثال وتصميم وصوت أصلي 100% للمشروع",
-        "channel": "إنتاج الكورس الأصلي",
-        "color": "#059669",
-        "monogram": "AI"
-      },
-      {
-        "title": "خطوط Cairo وTajawal",
-        "url": "https://fonts.google.com/specimen/Cairo",
-        "role": "رخصة مفتوحة SIL Open Font License 1.1",
-        "channel": "Cairo & Tajawal",
-        "color": "#64748B",
-        "monogram": "OF"
-      }
-    ],
-    "channelName": "Codezilla"
-  },
   "reading": {
     "title": "MDN Web Docs — How the Web Works",
     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",

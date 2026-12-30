@@ -11,20 +11,17 @@
 - **APK `SHA-256`:** `7fa3d8f2d947b2b1a7f2124e43b43ce76074850058e5102d0df275b155880b2b`
 - **بصمة شهادة التوقيع (`SHA-256` — مطابقة لـ `v1.0.0` و`v1.1.0` و`v1.2.0`):** `8B:A7:B5:98:56:BA:BA:71:77:14:D6:2C:55:93:2C:8D:5C:C3:F4:3A:40:47:55:26:E3:A3:4B:B0:D9:99:6E:FC`
 
-## خادم المحتوى والفيديوهات (`content/` — `schemaVersion: 2` · `contentVersion: 6`)
+## خادم المحتوى والفيديوهات (`content/` — `schemaVersion: 2` · `contentVersion: 7`)
 
 - **فهرس الدروس (`manifest.json`):** https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/manifest.json
-- **الدروس المنشورة (`01–07` — تحديث دون APK):**
-  - `lesson-01.json` — ما البرمجة؟ (3 مقاطع مقتطعة + فيديو أوفلاين MP4)
-  - `lesson-02.json` — أول قراءة فعلية لكود Python (3 مقاطع مقتطعة + فيديو أوفلاين MP4)
-  - `lesson-03.json` — المتغيرات وأنواع البيانات (3 مقاطع مقتطعة)
-  - `lesson-04.json` — الشروط والقرارات `if / elif / else` (3 مقاطع مقتطعة)
-  - `lesson-05.json` — الحلقات والتكرار `while` (3 مقاطع مقتطعة)
-  - `lesson-06.json` — التحكم في المسار `break / continue / pass` (3 مقاطع مقتطعة)
-  - `lesson-07.json` — الدوال والقيمة المرجعة `Functions & Return` (3 مقاطع مقتطعة)
-- **ملفات الفيديو الأوفلاين للدرسين 01 و02:**
-  - `content/videos/lesson-01.mp4` + `lesson-01-poster.jpg`
-  - `content/videos/lesson-02.mp4` + `lesson-02-poster.jpg`
+- **الدروس المنشورة (`01–07` — مقاطع مقتطعة من المصدر فقط، تحديث دون APK):**
+  - `lesson-01.json` — ما البرمجة؟ (3 مقاطع مقتطعة: Codezilla · Harvard CS50 · Anthropic)
+  - `lesson-02.json` — أول قراءة فعلية لكود Python (3 مقاطع مقتطعة: Elzero Web School · Fireship · Harvard CS50)
+  - `lesson-03.json` — المتغيرات وأنواع البيانات (3 مقاطع مقتطعة: Elzero Web School · Codezilla · Anthropic)
+  - `lesson-04.json` — الشروط والقرارات `if / elif / else` (3 مقاطع مقتطعة: Elzero Web School · Harvard CS50 · Anthropic)
+  - `lesson-05.json` — الحلقات والتكرار `while` (3 مقاطع مقتطعة: Elzero Web School · Harvard CS50 · Anthropic)
+  - `lesson-06.json` — التحكم في المسار `break / continue / pass` (3 مقاطع مقتطعة: Elzero Web School · Codezilla · Anthropic)
+  - `lesson-07.json` — الدوال والقيمة المرجعة `Functions & Return` (3 مقاطع مقتطعة: Elzero Web School · Fireship · Harvard CS50)
 
 > لإضافة درس أو تعديل مقطع مستقبلًا: عدّل/أضف `content/lessons/lesson-XX.json` ثم حدّث بصمة `sha256` و`sizeBytes` وارفع `contentVersion` في `content/manifest.json` — دون الحاجة لتحديث APK (بعد تثبيت إصدار التطبيق الداعم `v1.5.0` لمرة واحدة).
 
