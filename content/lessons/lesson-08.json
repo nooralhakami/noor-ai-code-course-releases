@@ -4169,12 +4169,12 @@
   "video": {
     "title": "شرح مرئي HD: القوائم والقواميس (List & Dict)",
     "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-08.mp4",
-    "sha256": "cd789b1f708307349ca74bac67cc9929a8cfbe8956c23b18d9ad7a6e9b37c3ea",
-    "sizeBytes": 2614382,
-    "durationSeconds": 101,
+    "sha256": "25fbb4bdaa0eb98e7d8068423fb6fe49e1ddf49b4d4e9a00211def4588832ecb",
+    "sizeBytes": 2018488,
+    "durationSeconds": 64,
     "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-08-poster.jpg",
     "channelName": "Elzero Web School · Codezilla · Harvard CS50",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) للدرس 08 مع علامة اسم القناة المدمجة (Elzero Web School · Codezilla · Harvard CS50)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع تنفيذ كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة اسم القناة المحروقة.",
     "sources": [
       {
         "title": "Python Official Tutorial — Data Structures",

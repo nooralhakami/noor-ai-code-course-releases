@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": 13,
+  "contentVersion": 14,
   "updatedAt": "2026-12-30",
   "lessons": [
     {
@@ -124,9 +124,9 @@
       "subtitle": "كيف تقرأ هياكل البيانات في كود الذكاء الاصطناعي وتصطاد أخطاء KeyError وIndexError والتعديل المشترك",
       "updatedAt": "2026-12-31",
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-08.json",
-      "sha256": "d033c254503cea6b2639aacc6d922e03435d44ac1e2a708973605abb18ec3275",
-      "sizeBytes": 108909,
-      "videoSizeBytes": 2614382
+      "sha256": "8bb1d086a07690d41f96fe24dddb75dbdb4e3a85b4aacef92ef4c3bf1d530607",
+      "sizeBytes": 108957,
+      "videoSizeBytes": 2018488
     }
   ]
 }
