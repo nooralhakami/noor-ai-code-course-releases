@@ -1272,12 +1272,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: الشروط والقرارات (if / elif / else)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-04.mp4",
-    "sha256": "22e5114727617189d8788aa1a49283ae0245210974397ecf82934b3bf5acd1e4",
-    "sizeBytes": 749852,
-    "durationSeconds": 31,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-04-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Harvard CS50 · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-04.mp4",
+    "sha256": "cf4766ef1e0dc6c9c879c2ce997a1cad343847b23c570433b49be1d82be599bc",
+    "sizeBytes": 5038202,
+    "durationSeconds": 225,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-04-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (225 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "قراءة الشروط المتفرعة والمتداخلة (if / elif / else)",

@@ -1918,12 +1918,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: أول قراءة فعلية لكود Python",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
-    "sha256": "64abd6f17e90eb0e98a51b0c362639d05224a905321bce2a586cc4407403cd29",
-    "sizeBytes": 1099531,
-    "durationSeconds": 47,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Fireship · Harvard CS50)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-02.mp4",
+    "sha256": "5e16256c4e6db668dc54d81e5583990d5b89bf3a671b4712259fc1e9bbfc4a2f",
+    "sizeBytes": 19804481,
+    "durationSeconds": 225,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-02-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (225 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "لماذا Python أولًا في قراءة السكربتات والأتمتة؟",

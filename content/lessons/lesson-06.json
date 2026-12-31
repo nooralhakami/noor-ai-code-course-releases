@@ -915,12 +915,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: التحكم في المسار (break / continue / pass)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-06.mp4",
-    "sha256": "aa3f66ae4a714c48989aaa23fc3e3a3241e295fe524b5725485f57d9640bc399",
-    "sizeBytes": 328692,
-    "durationSeconds": 16,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-06-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Codezilla · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-06.mp4",
+    "sha256": "af46adb768be3fe1c229e6eac15b23f7d3ee479c0c6a215e6ba540d8c0fc12d6",
+    "sizeBytes": 6675305,
+    "durationSeconds": 225,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-06-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (225 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "الفرق العملي بين break وcontinue وpass داخل الحلقات",

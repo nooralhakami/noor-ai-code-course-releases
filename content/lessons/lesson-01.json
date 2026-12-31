@@ -1850,12 +1850,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: ما البرمجة؟",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
-    "sha256": "e9a21f1487d0f3458f03273996d5f204df0ad2b7009b82b6a51955d0d36b9fb3",
-    "sizeBytes": 1065634,
-    "durationSeconds": 46,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Codezilla · Harvard CS50 · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-01.mp4",
+    "sha256": "92896212876f729090befe77d5aa091b3b14b03455b3569f0be7aa4bac780fa2",
+    "sizeBytes": 40584755,
+    "durationSeconds": 395,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-01-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (395 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "ما البرمجة؟ تحويل النية البشرية إلى خطوات دقيقة",

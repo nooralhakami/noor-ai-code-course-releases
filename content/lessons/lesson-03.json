@@ -1641,12 +1641,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: المتغيرات وأنواع البيانات",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03.mp4",
-    "sha256": "173b627ef23149f0d39ee2711d09433e82bab16d76e90eff9bc3f1d4e6ae5fcf",
-    "sizeBytes": 806521,
-    "durationSeconds": 36,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Codezilla · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-03.mp4",
+    "sha256": "1b20b6dedfa79aa7eba0ac41d97d3d43c57e12a9feef51363b4ef3e54c5f10d5",
+    "sizeBytes": 6328694,
+    "durationSeconds": 225,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-03-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (225 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "المتغير كصندوق باسم وقواعد التسمية الواضحة في Python",

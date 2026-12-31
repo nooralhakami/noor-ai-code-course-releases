@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": 14,
+  "contentVersion": 15,
   "updatedAt": "2026-12-30",
   "lessons": [
     {
@@ -12,12 +12,12 @@
       "subtitle": "كيف تفهم الكود كمراجع ذكي لا كناسخ سطور",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-01.json",
-      "sha256": "9bc1d41e7908ec131b461855031b038aa32963ad48df6209ae8b7b3f37c1ea70",
-      "sizeBytes": 50719,
+      "sha256": "719e3c8e33a93f739d2d7906ab7222e289684c79c72dee2ddc5189d1a3dc23dc",
+      "sizeBytes": 50718,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 11,
-      "videoSizeBytes": 1065634
+      "videoSizeBytes": 40584755
     },
     {
       "id": "lesson-02",
@@ -28,12 +28,12 @@
       "subtitle": "كيف تقرأ سكربت Python سطرًا بسطر دون حفظ الصياغة",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-02.json",
-      "sha256": "48d975ce5b80ea9e47a54ee5c9b3e0147d6e815036cff38895c42c37becf7102",
-      "sizeBytes": 52365,
+      "sha256": "5a3f05feb815501616308b41bbb4332381b19dbd34c6e4b3336e0593910008e9",
+      "sizeBytes": 52357,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 17,
-      "videoSizeBytes": 1099531
+      "videoSizeBytes": 19804481
     },
     {
       "id": "lesson-03",
@@ -44,12 +44,12 @@
       "subtitle": "كيف تكتشف خطأ خلط النص بالرقم وNone قبل تشغيل الكود",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-03.json",
-      "sha256": "58b03161007dfc095415abfcb9807d3c08a5ef81992e05c79e67c2a729dae865",
-      "sizeBytes": 44193,
+      "sha256": "80190343e73fa894299c79e1dfe7c7c2758e64cef212655a229c93057d648f4f",
+      "sizeBytes": 44187,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 14,
-      "videoSizeBytes": 806521
+      "videoSizeBytes": 6328694
     },
     {
       "id": "lesson-04",
@@ -60,12 +60,12 @@
       "subtitle": "كيف تصطاد الشروط المعكوسة والحالات الحدية المنسية في كود AI",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-04.json",
-      "sha256": "0f24eb1fad71c44bf26db8ededd2f5c424d65c34f6122652e1bd422071118e97",
-      "sizeBytes": 34624,
+      "sha256": "2a177c141d840d4515d72d6f402d3ff4b006ff986322619a740b145c3d388723",
+      "sizeBytes": 34615,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 11,
-      "videoSizeBytes": 749852
+      "videoSizeBytes": 5038202
     },
     {
       "id": "lesson-05",
@@ -76,12 +76,12 @@
       "subtitle": "كيف تصطاد الحلقة اللانهائية التي تستنزف البطارية أو رصيد API",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-05.json",
-      "sha256": "5ae159414327b796e9f2c66a180b82e94400269bbe836d2632e64691d90a6af5",
-      "sizeBytes": 31420,
+      "sha256": "11f7959987b3cac8e60c32892656e8117e84561028e1cd34b16cd8b0415a9231",
+      "sizeBytes": 31411,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 10,
-      "videoSizeBytes": 654186
+      "videoSizeBytes": 9415663
     },
     {
       "id": "lesson-06",
@@ -92,12 +92,12 @@
       "subtitle": "كيف تميّز إيقاف الحلقة وتخطّي الدورة والفراغ الخادع في كود AI",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-06.json",
-      "sha256": "23a1fbd596f2591f20e471cc7b777e332e2566a2f2012bf214f749178a6860a5",
-      "sizeBytes": 26750,
+      "sha256": "834ef3e6eb052363629726effca54161677e67d8f3d237db5680e1775e11916d",
+      "sizeBytes": 26744,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 9,
-      "videoSizeBytes": 328692
+      "videoSizeBytes": 6675305
     },
     {
       "id": "lesson-07",
@@ -108,12 +108,12 @@
       "subtitle": "كيف تراجع عقد كل دالة وتكتشف الدوال المتضخمة ونسيان return",
       "durationMinutes": 25,
       "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-07.json",
-      "sha256": "c5a7cdb28501ebd52ac545fbe12b210182ec87c6f0bd3c9a64ef7c3e3da2a189",
-      "sizeBytes": 27360,
+      "sha256": "13fe9d574bec7b0ced38e81674602dbcea056e23e2ce790187fc795a52ede454",
+      "sizeBytes": 27353,
       "updatedAt": "2026-12-31",
       "clipCount": 3,
       "audioCount": 8,
-      "videoSizeBytes": 536070
+      "videoSizeBytes": 13282515
     },
     {
       "id": "lesson-08",
@@ -127,6 +127,136 @@
       "sha256": "8bb1d086a07690d41f96fe24dddb75dbdb4e3a85b4aacef92ef4c3bf1d530607",
       "sizeBytes": 108957,
       "videoSizeBytes": 2018488
+    },
+    {
+      "id": "lesson-09",
+      "order": 9,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "الحزم الخارجية (pip) والملفات والبيئة الافتراضية",
+      "subtitle": "كيف تراجع مكتبات المشروع وملفات requirements.txt وتمنع هلوسة الحزم (Slopsquatting) وقراءة الملفات غير الآمنة",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-09.json",
+      "sha256": "bcac86bf4e87b47cf5b14af5e28ba9b3fb88872532803a8abd122b350f4a8799",
+      "sizeBytes": 86628,
+      "videoSizeBytes": 1696517
+    },
+    {
+      "id": "lesson-10",
+      "order": 10,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "الأخطاء والاستثناءات (try / except / finally)",
+      "subtitle": "كيف تكتشف ابتلاع الأخطاء الصامت وتتعامل مع الاستثناءات المحددة برسائل واضحة دون كسر التطبيق",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-10.json",
+      "sha256": "b9c58b452d5134f70a7ff8b40fe2b5cbd223a68681b43c147ddbca1722bac0b6",
+      "sizeBytes": 87771,
+      "videoSizeBytes": 1439588
+    },
+    {
+      "id": "lesson-11",
+      "order": 11,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "صيغة JSON والفرق بينها وبين JavaScript Object",
+      "subtitle": "كيف تقرأ ردود API والنماذج اللغوية وتصطاد أخطاء JSON.parse والفواصل الزائدة وعلامات الاقتباس",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-11.json",
+      "sha256": "3797a03aafe7ab7095d6beba15f13a28540a23c8814a0ce31e30247183c14616",
+      "sizeBytes": 86191,
+      "videoSizeBytes": 1732484
+    },
+    {
+      "id": "lesson-12",
+      "order": 12,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "Fetch API وAsync/Await ومعالجة أخطاء الشبكة",
+      "subtitle": "كيف تقرأ طلبات الشبكة غير المتزامنة وتصطاد فخ نسيان res.ok ونسيان await وغياب المهلة",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-12.json",
+      "sha256": "8b07abd609d27f19d65bea4a496f0ad99ec4c25985ee7e6d73bd922f67f9b514",
+      "sizeBytes": 89071,
+      "videoSizeBytes": 1640299
+    },
+    {
+      "id": "lesson-13",
+      "order": 13,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "TypeScript ولماذا نحذر من النوع any",
+      "subtitle": "كيف يكشف TypeScript أخطاء الحقول والأنواع قبل التشغيل، ولماذا يُبطل النوع any هذه الحماية",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-13.json",
+      "sha256": "b2ab56a4ec93f09de8fed324a5e2bb024362b26ed6538358859786d8da155c3c",
+      "sizeBytes": 88799,
+      "videoSizeBytes": 1675122
+    },
+    {
+      "id": "lesson-14",
+      "order": 14,
+      "stageNumber": 2,
+      "stageTitle": "أساسيات Python وJS/TS للمراجعة",
+      "title": "عقود البيانات عبر Interface ومراجعة المرحلة 2",
+      "subtitle": "كيف تصمّم وتراجع عقود الكائنات والخصائص الاختيارية (?) والقراءة فقط (readonly) قبل الانتقال إلى Git",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-14.json",
+      "sha256": "8c2a3549cb13f208a8b56a3e726fcd08900746f8bf8fb176b06f9dc81bc11545",
+      "sizeBytes": 83931,
+      "videoSizeBytes": 1926873
+    },
+    {
+      "id": "lesson-15",
+      "order": 15,
+      "stageNumber": 3,
+      "stageTitle": "Git وGitHub ومراجعة الفروق",
+      "title": "فلسفة Git وGitHub وسجل التغييرات",
+      "subtitle": "كيف يعمل نظام التحكم بالإصدارات كآلة زمن لمشاريعك والفرق الجوهري بين Git المحلي وGitHub السحابي",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-15.json",
+      "sha256": "ff79c1df3e7ddad9bb0f42395fce31ac8a20d79c8e4dba9430a587cadb4d554f",
+      "sizeBytes": 82160,
+      "videoSizeBytes": 1550653
+    },
+    {
+      "id": "lesson-16",
+      "order": 16,
+      "stageNumber": 3,
+      "stageTitle": "Git وGitHub ومراجعة الفروق",
+      "title": "دورة العمل الأساسية (Clone / Add / Reset / Commit)",
+      "subtitle": "كيف تنسخ مستودعًا وتجهّز التغييرات في منطقة التجهيز Staging وتصنع Commit نظيفًا أو تتراجع عن تجهيز ملف",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-16.json",
+      "sha256": "32b7e4fc52e08a555b4acbe7f85dc8f2cd2f4f40a5fd5235138efb9d9eb806c9",
+      "sizeBytes": 83984,
+      "videoSizeBytes": 1631446
+    },
+    {
+      "id": "lesson-17",
+      "order": 17,
+      "stageNumber": 3,
+      "stageTitle": "Git وGitHub ومراجعة الفروق",
+      "title": "المزامنة الآمنة (Fetch / Pull / Push) وتجنّب الكتابة فوق العمل",
+      "subtitle": "كيف تزامن عملك بين جهازك وGitHub بأمان، والفرق بين Fetch وPull، ولماذا نحذر من git push --force",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-17.json",
+      "sha256": "e38142dbf6eccf5fb2c3493e4cd7fc663af20e411097dfae743de2d50a810052",
+      "sizeBytes": 80945,
+      "videoSizeBytes": 1524932
+    },
+    {
+      "id": "lesson-18",
+      "order": 18,
+      "stageNumber": 3,
+      "stageTitle": "Git وGitHub ومراجعة الفروق",
+      "title": "الفروع والدمج (Branching & Merging) وحماية main",
+      "subtitle": "كيف تعزل كل ميزة أو تجربة AI في فرع مستقل ثم تراجعها وتدمجها بأمان وتحل تعارضات الدمج دون خوف",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-18.json",
+      "sha256": "8842f11dc95a82a03435c338ab1f97a9cd40852ebd4ad8694c6e541c6a05add0",
+      "sizeBytes": 86315,
+      "videoSizeBytes": 1606383
     }
   ]
 }

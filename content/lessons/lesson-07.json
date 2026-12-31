@@ -967,12 +967,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: الدوال والقيمة المرجعة (Functions & Return)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-07.mp4",
-    "sha256": "67e4edfaf356c914c35d57c90ab49a148cb97622db6136085ac9462060a87a61",
-    "sizeBytes": 536070,
-    "durationSeconds": 24,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-07-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Fireship · Harvard CS50)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-07.mp4",
+    "sha256": "19cae4e8ea90d84337e6133e8ad545d0c5ac0e72699fc636ed5f541ea37db10e",
+    "sizeBytes": 13282515,
+    "durationSeconds": 225,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-07-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (225 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "تعريف الدالة والفرق الجوهري بين print وreturn",

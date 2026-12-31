@@ -1114,12 +1114,12 @@
   ],
   "video": {
     "title": "شرح مرئي HD: الحلقات والتكرار (while)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05.mp4",
-    "sha256": "be826ce52055a0aaa37d9b9427a5844b075631c97b89c21753788f19475b0b0e",
-    "sizeBytes": 654186,
-    "durationSeconds": 28,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05-poster.jpg",
-    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Harvard CS50 · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-05.mp4",
+    "sha256": "c448e3d5faafebd48cc5352f9a7106c7b63388b0b28d70ae96a417bb3b4e10ec",
+    "sizeBytes": 9415663,
+    "durationSeconds": 225,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-05-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المقصوص والمجمّع (225 ثانية) مستضاف مباشرة على خادم الدورة، يعمل بالبث المباشر أو التحميل دون إنترنت.",
     "sources": [
       {
         "title": "بنية حلقة while وشرط التوقف (Termination Condition)",
