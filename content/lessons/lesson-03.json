@@ -8,7 +8,7 @@
   "title": "المتغيرات وأنواع البيانات",
   "subtitle": "كيف تكتشف خطأ خلط النص بالرقم وNone قبل تشغيل الكود",
   "goal": "فهم المتغير كصندوق باسم، وتمييز الأنواع الأساسية (str, int/float, bool, None) واكتشاف أسماء المتغيرات المضلّلة عند مراجعة كود AI.",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "durationMinutes": 25,
   "sections": [
     {
@@ -117,47 +117,7 @@
     "url": "https://docs.python.org/3/tutorial/index.html",
     "note": "اطّلع على قسم الأرقام والنصوص فقط (5 دقائق)."
   },
-  "clips": [
-    {
-      "id": "l03-clip-1",
-      "title": "المتغير كصندوق باسم وقواعد التسمية الواضحة في Python",
-      "channelName": "Elzero Web School",
-      "channelColor": "#0D9488",
-      "monogram": "EZ",
-      "sourceUrl": "https://www.youtube.com/watch?v=hQnZxqp3Q0Y",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/hQnZxqp3Q0Y?start=35&end=185&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 35,
-      "endSeconds": 185,
-      "objective": "فهم المتغير كصندوق يحمل قيمة واسمًا دالًا في الذاكرة",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    },
-    {
-      "id": "l03-clip-2",
-      "title": "التمييز بين النص (str) والرقم (int/float) والمنطقي (bool)",
-      "channelName": "Codezilla",
-      "channelColor": "#EA580C",
-      "monogram": "CZ",
-      "sourceUrl": "https://www.youtube.com/watch?v=XhQsG1YRvOg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/XhQsG1YRvOg?start=240&end=390&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 240,
-      "endSeconds": 390,
-      "objective": "تجنّب أخطاء خلط النص بالرقم عند حساب الأسعار والكميات",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    },
-    {
-      "id": "l03-clip-3",
-      "title": "رصد أخطاء الأنواع وNone وأسماء المتغيرات المضللة في كود AI",
-      "channelName": "Anthropic",
-      "channelColor": "#7C3AED",
-      "monogram": "AN",
-      "sourceUrl": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?start=180&end=300&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 180,
-      "endSeconds": 300,
-      "objective": "مراجعة فحوصات None وتحويل المدخلات قبل الحساب",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    }
-  ],
+  "clips": [],
   "audioCards": [
     {
       "cardId": "goal",
@@ -1678,5 +1638,41 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: المتغيرات وأنواع البيانات",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03.mp4",
+    "sha256": "173b627ef23149f0d39ee2711d09433e82bab16d76e90eff9bc3f1d4e6ae5fcf",
+    "sizeBytes": 806521,
+    "durationSeconds": 36,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03-poster.jpg",
+    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Codezilla · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "sources": [
+      {
+        "title": "المتغير كصندوق باسم وقواعد التسمية الواضحة في Python",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=hQnZxqp3Q0Y",
+        "role": "فهم المتغير كصندوق يحمل قيمة واسمًا دالًا في الذاكرة"
+      },
+      {
+        "title": "التمييز بين النص (str) والرقم (int/float) والمنطقي (bool)",
+        "channel": "Codezilla",
+        "monogram": "CZ",
+        "color": "#EA580C",
+        "url": "https://www.youtube.com/watch?v=XhQsG1YRvOg",
+        "role": "تجنّب أخطاء خلط النص بالرقم عند حساب الأسعار والكميات"
+      },
+      {
+        "title": "رصد أخطاء الأنواع وNone وأسماء المتغيرات المضللة في كود AI",
+        "channel": "Anthropic",
+        "monogram": "AN",
+        "color": "#7C3AED",
+        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+        "role": "مراجعة فحوصات None وتحويل المدخلات قبل الحساب"
+      }
+    ],
+    "channelName": "Elzero Web School · Codezilla · Anthropic"
+  }
 }

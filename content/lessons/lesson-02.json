@@ -8,7 +8,7 @@
   "title": "أول قراءة فعلية لكود Python",
   "subtitle": "كيف تقرأ سكربت Python سطرًا بسطر دون حفظ الصياغة",
   "goal": "كسر رهبة ملفات .py: قراءة سكربت Python قصير (8–10 أسطر)، تتبّع فكرته بالعربية، وفهم دور المسافات البادئة (Indentation).",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "durationMinutes": 25,
   "sections": [
     {
@@ -133,47 +133,7 @@
     "url": "https://docs.python.org/3/tutorial/index.html",
     "note": "اطّلع على الفهرس والعناوين الكبرى فقط لتعرف أين تعود عند الحاجة."
   },
-  "clips": [
-    {
-      "id": "l02-clip-1",
-      "title": "لماذا Python أولًا في قراءة السكربتات والأتمتة؟",
-      "channelName": "Elzero Web School",
-      "channelColor": "#0D9488",
-      "monogram": "EZ",
-      "sourceUrl": "https://www.youtube.com/watch?v=mvZHDpCHphk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/mvZHDpCHphk?start=45&end=195&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 45,
-      "endSeconds": 195,
-      "objective": "المدخل العربي لدور لغة Python وبساطة قراءتها",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    },
-    {
-      "id": "l02-clip-2",
-      "title": "نظرة مركّزة على بنية Python والمسافات البادئة",
-      "channelName": "Fireship",
-      "channelColor": "#E11D48",
-      "monogram": "FS",
-      "sourceUrl": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/x7X9w_GIm1s?start=0&end=100&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 0,
-      "endSeconds": 100,
-      "objective": "فهم المسافات البادئة (Indentation) وبنية السكربت بسرعة",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    },
-    {
-      "id": "l02-clip-3",
-      "title": "قراءة سكربت Python عملي سطرًا بسطر",
-      "channelName": "Harvard CS50",
-      "channelColor": "#A51C30",
-      "monogram": "50",
-      "sourceUrl": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/0eNc5lJfZFM?start=300&end=450&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 300,
-      "endSeconds": 450,
-      "objective": "تتبّع تنفيذ سطور Python من المدخلات حتى المخرجات",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
-    }
-  ],
+  "clips": [],
   "audioCards": [
     {
       "cardId": "goal",
@@ -1955,5 +1915,41 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: أول قراءة فعلية لكود Python",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
+    "sha256": "64abd6f17e90eb0e98a51b0c362639d05224a905321bce2a586cc4407403cd29",
+    "sizeBytes": 1099531,
+    "durationSeconds": 47,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg",
+    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Fireship · Harvard CS50)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "sources": [
+      {
+        "title": "لماذا Python أولًا في قراءة السكربتات والأتمتة؟",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=mvZHDpCHphk",
+        "role": "المدخل العربي لدور لغة Python وبساطة قراءتها"
+      },
+      {
+        "title": "نظرة مركّزة على بنية Python والمسافات البادئة",
+        "channel": "Fireship",
+        "monogram": "FS",
+        "color": "#E11D48",
+        "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+        "role": "فهم المسافات البادئة (Indentation) وبنية السكربت بسرعة"
+      },
+      {
+        "title": "قراءة سكربت Python عملي سطرًا بسطر",
+        "channel": "Harvard CS50",
+        "monogram": "50",
+        "color": "#A51C30",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "تتبّع تنفيذ سطور Python من المدخلات حتى المخرجات"
+      }
+    ],
+    "channelName": "Elzero Web School · Fireship · Harvard CS50"
+  }
 }

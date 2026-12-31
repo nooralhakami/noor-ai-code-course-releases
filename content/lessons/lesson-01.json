@@ -8,7 +8,7 @@
   "title": "ما البرمجة؟",
   "subtitle": "كيف تفهم الكود كمراجع ذكي لا كناسخ سطور",
   "goal": "فهم أن أي برنامج يتكون من أربع محطات مترابطة: المدخلات ← المنطق ← البيانات ← المخرجات، وكيف يكشف ذلك أخطاء كود الذكاء الاصطناعي.",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "durationMinutes": 25,
   "sections": [
     {
@@ -146,47 +146,7 @@
     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
     "note": "قراءة قصيرة (5 دقائق): اقرأ قسم Client / Server فقط."
   },
-  "clips": [
-    {
-      "id": "l01-clip-1",
-      "title": "ما البرمجة؟ تحويل النية البشرية إلى خطوات دقيقة",
-      "channelName": "Codezilla",
-      "channelColor": "#EA580C",
-      "monogram": "CZ",
-      "sourceUrl": "https://www.youtube.com/watch?v=8QQdIieD4tw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/8QQdIieD4tw?start=60&end=240&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 60,
-      "endSeconds": 240,
-      "objective": "فهم تعريف البرمجة العملي والتفكير الخوارزمي المبسط دون حفظ الصياغة",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    },
-    {
-      "id": "l01-clip-2",
-      "title": "المدخلات ← الخوارزمية ← المخرجات (مبدأ التجريد)",
-      "channelName": "Harvard CS50",
-      "channelColor": "#A51C30",
-      "monogram": "50",
-      "sourceUrl": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/0eNc5lJfZFM?start=90&end=240&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 90,
-      "endSeconds": 240,
-      "objective": "تتبّع نموذج المدخلات والمنطق والمخرجات كصندوق تجريد",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
-    },
-    {
-      "id": "l01-clip-3",
-      "title": "منهجية مراجعة كود الذكاء الاصطناعي قبل الدمج",
-      "channelName": "Anthropic",
-      "channelColor": "#7C3AED",
-      "monogram": "AN",
-      "sourceUrl": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?start=30&end=180&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 30,
-      "endSeconds": 180,
-      "objective": "اكتشاف أخطاء كود AI عبر تتبع تدفق البيانات بدل حفظ القواعد",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    }
-  ],
+  "clips": [],
   "audioCards": [
     {
       "cardId": "goal",
@@ -1887,5 +1847,41 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: ما البرمجة؟",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
+    "sha256": "e9a21f1487d0f3458f03273996d5f204df0ad2b7009b82b6a51955d0d36b9fb3",
+    "sizeBytes": 1065634,
+    "durationSeconds": 46,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg",
+    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Codezilla · Harvard CS50 · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "sources": [
+      {
+        "title": "ما البرمجة؟ تحويل النية البشرية إلى خطوات دقيقة",
+        "channel": "Codezilla",
+        "monogram": "CZ",
+        "color": "#EA580C",
+        "url": "https://www.youtube.com/watch?v=8QQdIieD4tw",
+        "role": "فهم تعريف البرمجة العملي والتفكير الخوارزمي المبسط دون حفظ الصياغة"
+      },
+      {
+        "title": "المدخلات ← الخوارزمية ← المخرجات (مبدأ التجريد)",
+        "channel": "Harvard CS50",
+        "monogram": "50",
+        "color": "#A51C30",
+        "url": "https://www.youtube.com/watch?v=0eNc5lJfZFM",
+        "role": "تتبّع نموذج المدخلات والمنطق والمخرجات كصندوق تجريد"
+      },
+      {
+        "title": "منهجية مراجعة كود الذكاء الاصطناعي قبل الدمج",
+        "channel": "Anthropic",
+        "monogram": "AN",
+        "color": "#7C3AED",
+        "url": "https://www.youtube.com/watch?v=RKsADl0ZC3Y",
+        "role": "اكتشاف أخطاء كود AI عبر تتبع تدفق البيانات بدل حفظ القواعد"
+      }
+    ],
+    "channelName": "Codezilla · Harvard CS50 · Anthropic"
+  }
 }

@@ -8,7 +8,7 @@
   "title": "الحلقات والتكرار (while)",
   "subtitle": "كيف تصطاد الحلقة اللانهائية التي تستنزف البطارية أو رصيد API",
   "goal": "فهم آلية عمل حلقات while وشرط التوقف (Termination Condition)، والتحقق من وجود سقف max_retries ومهلة انتظار backoff في كل إعادة محاولة.",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "durationMinutes": 25,
   "sections": [
     {
@@ -106,47 +106,7 @@
     "url": "https://pythontutor.com/",
     "note": "شغّل حلقة while من 5 أسطر وتابع تغيّر العداد بصريًا."
   },
-  "clips": [
-    {
-      "id": "l05-clip-1",
-      "title": "بنية حلقة while وشرط التوقف (Termination Condition)",
-      "channelName": "Elzero Web School",
-      "channelColor": "#0D9488",
-      "monogram": "EZ",
-      "sourceUrl": "https://www.youtube.com/watch?v=9rU2fImqSR4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/9rU2fImqSR4?start=40&end=190&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 40,
-      "endSeconds": 190,
-      "objective": "فهم كيف تبدأ حلقة while وما السطر الذي يضمن توقفها",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    },
-    {
-      "id": "l05-clip-2",
-      "title": "تتبّع عدّاد الحلقة ومنع الحلقات اللانهائية",
-      "channelName": "Harvard CS50",
-      "channelColor": "#A51C30",
-      "monogram": "50",
-      "sourceUrl": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/nLRL_NcnK-4?start=480&end=630&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 480,
-      "endSeconds": 630,
-      "objective": "اكتشاف سبب استمرار الشرط True للأبد وكيفية إصلاحه",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed · Harvard CS50 CC BY-NC-SA 4.0) مع توقيت بداية ونهاية دقيق وإسناد كامل."
-    },
-    {
-      "id": "l05-clip-3",
-      "title": "سقف المحاولات (max_retries) ومهلة الانتظار في تطبيقات AI",
-      "channelName": "Anthropic",
-      "channelColor": "#7C3AED",
-      "monogram": "AN",
-      "sourceUrl": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/uhJJgc-0iTQ?start=120&end=240&rel=0&modestbranding=1&enablejsapi=1",
-      "startSeconds": 120,
-      "endSeconds": 240,
-      "objective": "حماية الميزانية والخدمة من الحلقات غير المقيدة في الوكلاء",
-      "licenseBasis": "تضمين مباشر من المصدر الرسمي (YouTube Standard Embed) مع توقيت بداية ونهاية دقيق وإسناد كامل للقناة دون تنزيل أو إعادة رفع."
-    }
-  ],
+  "clips": [],
   "audioCards": [
     {
       "cardId": "goal",
@@ -1151,5 +1111,41 @@
         }
       ]
     }
-  ]
+  ],
+  "video": {
+    "title": "شرح مرئي HD: الحلقات والتكرار (while)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05.mp4",
+    "sha256": "be826ce52055a0aaa37d9b9427a5844b075631c97b89c21753788f19475b0b0e",
+    "sizeBytes": 654186,
+    "durationSeconds": 28,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05-poster.jpg",
+    "note": "فيديو تعليمي متصل بجودة 720p HD (1280×720) مع علامة اسم القناة المدمجة (Elzero Web School · Harvard CS50 · Anthropic)، يعمل بالبث المباشر أو التحميل دون إنترنت.",
+    "sources": [
+      {
+        "title": "بنية حلقة while وشرط التوقف (Termination Condition)",
+        "channel": "Elzero Web School",
+        "monogram": "EZ",
+        "color": "#0D9488",
+        "url": "https://www.youtube.com/watch?v=9rU2fImqSR4",
+        "role": "فهم كيف تبدأ حلقة while وما السطر الذي يضمن توقفها"
+      },
+      {
+        "title": "تتبّع عدّاد الحلقة ومنع الحلقات اللانهائية",
+        "channel": "Harvard CS50",
+        "monogram": "50",
+        "color": "#A51C30",
+        "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+        "role": "اكتشاف سبب استمرار الشرط True للأبد وكيفية إصلاحه"
+      },
+      {
+        "title": "سقف المحاولات (max_retries) ومهلة الانتظار في تطبيقات AI",
+        "channel": "Anthropic",
+        "monogram": "AN",
+        "color": "#7C3AED",
+        "url": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
+        "role": "حماية الميزانية والخدمة من الحلقات غير المقيدة في الوكلاء"
+      }
+    ],
+    "channelName": "Elzero Web School · Harvard CS50 · Anthropic"
+  }
 }
