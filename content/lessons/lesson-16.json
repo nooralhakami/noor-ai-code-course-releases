@@ -3257,13 +3257,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: دورة العمل الأساسية (Clone / Add / Reset / Commit)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-16.mp4",
-    "sha256": "4d19542f439b9624b034723025158af5d0cc23e599bee9c9c51a875e19a02b04",
-    "sizeBytes": 1631446,
-    "durationSeconds": 50,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-16-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-16.mp4",
+    "sha256": "aefb48bccc3cf53092747a8273a67ffe0ca16b87b264097d5cebc8941d0dc0f6",
+    "sizeBytes": 5348694,
+    "durationSeconds": 219,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-16-poster.jpg",
     "channelName": "Pro Git · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (Pro Git · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (219 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Pro Git — Recording Changes",
@@ -3282,5 +3282,13 @@
         "role": "شرح Staging وCommit بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: دورة العمل الأساسية (Clone / Add / Reset / Commit)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-16.mp4",
+    "sha256": "4d19542f439b9624b034723025158af5d0cc23e599bee9c9c51a875e19a02b04",
+    "sizeBytes": 1631446,
+    "durationSeconds": 50,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-16-poster.jpg"
   }
 }

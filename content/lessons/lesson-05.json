@@ -1147,5 +1147,13 @@
       }
     ],
     "channelName": "Elzero Web School · Harvard CS50 · Anthropic"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: الحلقات والتكرار (while)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05.mp4",
+    "sha256": "be826ce52055a0aaa37d9b9427a5844b075631c97b89c21753788f19475b0b0e",
+    "sizeBytes": 654186,
+    "durationSeconds": 28,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-05-poster.jpg"
   }
 }

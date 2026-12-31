@@ -1883,5 +1883,13 @@
       }
     ],
     "channelName": "Codezilla · Harvard CS50 · Anthropic"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: ما البرمجة؟",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01.mp4",
+    "sha256": "e9a21f1487d0f3458f03273996d5f204df0ad2b7009b82b6a51955d0d36b9fb3",
+    "sizeBytes": 1065634,
+    "durationSeconds": 46,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-01-poster.jpg"
   }
 }

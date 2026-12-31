@@ -1305,5 +1305,13 @@
       }
     ],
     "channelName": "Elzero Web School · Harvard CS50 · Anthropic"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: الشروط والقرارات (if / elif / else)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-04.mp4",
+    "sha256": "22e5114727617189d8788aa1a49283ae0245210974397ecf82934b3bf5acd1e4",
+    "sizeBytes": 749852,
+    "durationSeconds": 31,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-04-poster.jpg"
   }
 }

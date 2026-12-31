@@ -948,5 +948,13 @@
       }
     ],
     "channelName": "Elzero Web School · Codezilla · Anthropic"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: التحكم في المسار (break / continue / pass)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-06.mp4",
+    "sha256": "aa3f66ae4a714c48989aaa23fc3e3a3241e295fe524b5725485f57d9640bc399",
+    "sizeBytes": 328692,
+    "durationSeconds": 16,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-06-poster.jpg"
   }
 }

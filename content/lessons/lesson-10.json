@@ -3369,13 +3369,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: الأخطاء والاستثناءات (try / except / finally)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-10.mp4",
-    "sha256": "36755d8c7e16dd69c50804d8a46b53a1027d74f2daf386d1ff15a2391fbce31a",
-    "sizeBytes": 1439588,
-    "durationSeconds": 44,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-10-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-10.mp4",
+    "sha256": "75a8554f3612fb4a5da04e898915c6097f7664b6cbce79523de40921a2932fbf",
+    "sizeBytes": 5447271,
+    "durationSeconds": 224,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-10-poster.jpg",
     "channelName": "Python Docs · Harvard CS50 · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (Python Docs · Harvard CS50 · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (224 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Python Official Docs — Errors & Exceptions",
@@ -3402,5 +3402,13 @@
         "role": "شرح الاستثناءات بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: الأخطاء والاستثناءات (try / except / finally)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-10.mp4",
+    "sha256": "36755d8c7e16dd69c50804d8a46b53a1027d74f2daf386d1ff15a2391fbce31a",
+    "sizeBytes": 1439588,
+    "durationSeconds": 44,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-10-poster.jpg"
   }
 }

@@ -3404,13 +3404,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: TypeScript ولماذا نحذر من النوع any",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-13.mp4",
-    "sha256": "6a18e0e6c0f24260aa144fa4545f20470128b8bf591e2f74260b5faeccf1c64e",
-    "sizeBytes": 1675122,
-    "durationSeconds": 53,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-13-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-13.mp4",
+    "sha256": "cb652c1518e51e7fdc6930caf43861082d3133e26a9a055a4c17588ab9c576e6",
+    "sizeBytes": 5642126,
+    "durationSeconds": 230,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-13-poster.jpg",
     "channelName": "TypeScript Docs · Fireship · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (TypeScript Docs · Fireship · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (230 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "TypeScript Handbook — Everyday Types",
@@ -3437,5 +3437,13 @@
         "role": "شرح الأنواع بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: TypeScript ولماذا نحذر من النوع any",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-13.mp4",
+    "sha256": "6a18e0e6c0f24260aa144fa4545f20470128b8bf591e2f74260b5faeccf1c64e",
+    "sizeBytes": 1675122,
+    "durationSeconds": 53,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-13-poster.jpg"
   }
 }

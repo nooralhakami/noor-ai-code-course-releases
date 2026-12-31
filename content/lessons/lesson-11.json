@@ -3313,13 +3313,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: صيغة JSON والفرق بينها وبين JavaScript Object",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-11.mp4",
-    "sha256": "10e68cef63029e7b7aa5ed49569d572f23a6affefaf2f133a14741010c696763",
-    "sizeBytes": 1732484,
-    "durationSeconds": 56,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-11-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-11.mp4",
+    "sha256": "19dbf4788c1af8af93dd00fc9723d007b5d70c17b1aba164da4d00439c99bdd9",
+    "sizeBytes": 6056770,
+    "durationSeconds": 248,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-11-poster.jpg",
     "channelName": "MDN Web Docs · Elzero Web School · Anthropic",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (MDN Web Docs · Elzero Web School · Anthropic).",
+    "note": "فيديو الدرس الاحترافي المجمّع (248 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "MDN Web Docs — Working with JSON",
@@ -3338,5 +3338,13 @@
         "role": "شرح JSON بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: صيغة JSON والفرق بينها وبين JavaScript Object",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-11.mp4",
+    "sha256": "10e68cef63029e7b7aa5ed49569d572f23a6affefaf2f133a14741010c696763",
+    "sizeBytes": 1732484,
+    "durationSeconds": 56,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-11-poster.jpg"
   }
 }

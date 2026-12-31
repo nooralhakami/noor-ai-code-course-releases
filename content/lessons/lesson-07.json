@@ -1000,5 +1000,13 @@
       }
     ],
     "channelName": "Elzero Web School · Fireship · Harvard CS50"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: الدوال والقيمة المرجعة (Functions & Return)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-07.mp4",
+    "sha256": "67e4edfaf356c914c35d57c90ab49a148cb97622db6136085ac9462060a87a61",
+    "sizeBytes": 536070,
+    "durationSeconds": 24,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-07-poster.jpg"
   }
 }

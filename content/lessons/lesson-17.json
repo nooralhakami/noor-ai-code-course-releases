@@ -3131,13 +3131,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: المزامنة الآمنة (Fetch / Pull / Push) وتجنّب الكتابة فوق العمل",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-17.mp4",
-    "sha256": "80b109961ae0f9994ba20deadaa86ae21101b8f291b833b2a6aa7da72a5ca48e",
-    "sizeBytes": 1524932,
-    "durationSeconds": 47,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-17-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-17.mp4",
+    "sha256": "019fb1669ab16f0a73ae120e833c15173ee938248af2ff22c393106be64bce87",
+    "sizeBytes": 5176182,
+    "durationSeconds": 212,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-17-poster.jpg",
     "channelName": "Pro Git · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (Pro Git · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (212 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Pro Git — Working with Remotes",
@@ -3156,5 +3156,13 @@
         "role": "شرح Push وPull بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: المزامنة الآمنة (Fetch / Pull / Push) وتجنّب الكتابة فوق العمل",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-17.mp4",
+    "sha256": "80b109961ae0f9994ba20deadaa86ae21101b8f291b833b2a6aa7da72a5ca48e",
+    "sizeBytes": 1524932,
+    "durationSeconds": 47,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-17-poster.jpg"
   }
 }

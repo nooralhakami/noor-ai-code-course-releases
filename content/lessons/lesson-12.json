@@ -3418,13 +3418,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: Fetch API وAsync/Await ومعالجة أخطاء الشبكة",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-12.mp4",
-    "sha256": "18fa8688481307b25e3413494ffb048abfea51288c8cf60920f164938c7f09eb",
-    "sizeBytes": 1640299,
-    "durationSeconds": 51,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-12-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-12.mp4",
+    "sha256": "9d36a998571ab6889e0ceb423487183035cff7a68524d5545478b8fa87802a47",
+    "sizeBytes": 5946435,
+    "durationSeconds": 242,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-12-poster.jpg",
     "channelName": "MDN Web Docs · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (MDN Web Docs · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (242 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "MDN Web Docs — Using Fetch",
@@ -3443,5 +3443,13 @@
         "role": "شرح Async/Await بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: Fetch API وAsync/Await ومعالجة أخطاء الشبكة",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-12.mp4",
+    "sha256": "18fa8688481307b25e3413494ffb048abfea51288c8cf60920f164938c7f09eb",
+    "sizeBytes": 1640299,
+    "durationSeconds": 51,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-12-poster.jpg"
   }
 }

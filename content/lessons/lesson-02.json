@@ -1951,5 +1951,13 @@
       }
     ],
     "channelName": "Elzero Web School · Fireship · Harvard CS50"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: أول قراءة فعلية لكود Python",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02.mp4",
+    "sha256": "64abd6f17e90eb0e98a51b0c362639d05224a905321bce2a586cc4407403cd29",
+    "sizeBytes": 1099531,
+    "durationSeconds": 47,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-02-poster.jpg"
   }
 }

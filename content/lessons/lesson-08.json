@@ -4168,13 +4168,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: القوائم والقواميس (List & Dict)",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-08.mp4",
-    "sha256": "25fbb4bdaa0eb98e7d8068423fb6fe49e1ddf49b4d4e9a00211def4588832ecb",
-    "sizeBytes": 2018488,
-    "durationSeconds": 64,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-08-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-08.mp4",
+    "sha256": "0891ab078701c9e672c61da958e2f2fcc77d4cd82d881be6de358313a5bc615d",
+    "sizeBytes": 6289062,
+    "durationSeconds": 253,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-08-poster.jpg",
     "channelName": "Elzero Web School · Codezilla · Harvard CS50",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع تنفيذ كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة اسم القناة المحروقة.",
+    "note": "فيديو الدرس الاحترافي المجمّع (253 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Python Official Tutorial — Data Structures",
@@ -4209,5 +4209,13 @@
         "role": "مرجع أكاديمي للقوائم والقواميس"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: القوائم والقواميس (List & Dict)",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-08.mp4",
+    "sha256": "25fbb4bdaa0eb98e7d8068423fb6fe49e1ddf49b4d4e9a00211def4588832ecb",
+    "sizeBytes": 2018488,
+    "durationSeconds": 64,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-08-poster.jpg"
   }
 }

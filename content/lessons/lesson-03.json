@@ -1674,5 +1674,13 @@
       }
     ],
     "channelName": "Elzero Web School · Codezilla · Anthropic"
+  },
+  "motion_video": {
+    "title": "ملخص موشن: المتغيرات وأنواع البيانات",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03.mp4",
+    "sha256": "173b627ef23149f0d39ee2711d09433e82bab16d76e90eff9bc3f1d4e6ae5fcf",
+    "sizeBytes": 806521,
+    "durationSeconds": 36,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-03-poster.jpg"
   }
 }

@@ -3306,13 +3306,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: الحزم الخارجية (pip) والملفات والبيئة الافتراضية",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-09.mp4",
-    "sha256": "e5eb586846c9df82eb68f7075ca2650c03c88599e59cea8c30f8310061bbd33d",
-    "sizeBytes": 1696517,
-    "durationSeconds": 55,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-09-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-09.mp4",
+    "sha256": "5d7c50f726430da5c7dbee78a5739080022934e7cf64842357773819157f12aa",
+    "sizeBytes": 5926983,
+    "durationSeconds": 241,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-09-poster.jpg",
     "channelName": "Python Docs · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (Python Docs · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (241 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Python Official Docs — venv & pip",
@@ -3331,5 +3331,13 @@
         "role": "شرح التعامل مع الملفات بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: الحزم الخارجية (pip) والملفات والبيئة الافتراضية",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-09.mp4",
+    "sha256": "e5eb586846c9df82eb68f7075ca2650c03c88599e59cea8c30f8310061bbd33d",
+    "sizeBytes": 1696517,
+    "durationSeconds": 55,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-09-poster.jpg"
   }
 }

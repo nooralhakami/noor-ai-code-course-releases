@@ -3166,13 +3166,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: فلسفة Git وGitHub وسجل التغييرات",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-15.mp4",
-    "sha256": "c4ed9994682c60816a474a1e6cf54252dfd520477e83ec4ad83cfffe2cf576c1",
-    "sizeBytes": 1550653,
-    "durationSeconds": 51,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-15-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-15.mp4",
+    "sha256": "18ac0e12fa99a357aa5300da9787a064ff8f1792211b2380e9419164ee1bfdd7",
+    "sizeBytes": 5168306,
+    "durationSeconds": 209,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-15-poster.jpg",
     "channelName": "Pro Git · Harvard CS50 · Fireship · Elzero",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (Pro Git · Harvard CS50 · Fireship · Elzero).",
+    "note": "فيديو الدرس الاحترافي المجمّع (209 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Pro Git Book — What is Git?",
@@ -3199,5 +3199,13 @@
         "role": "ملخص سريع لـ Git"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: فلسفة Git وGitHub وسجل التغييرات",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-15.mp4",
+    "sha256": "c4ed9994682c60816a474a1e6cf54252dfd520477e83ec4ad83cfffe2cf576c1",
+    "sizeBytes": 1550653,
+    "durationSeconds": 51,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-15-poster.jpg"
   }
 }

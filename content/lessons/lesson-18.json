@@ -3292,13 +3292,13 @@
   ],
   "video": {
     "title": "شرح مرئي HD: الفروع والدمج (Branching & Merging) وحماية main",
-    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-18.mp4",
-    "sha256": "7c21208f99bd12ccd142fb0983b063975f49b9fae9c21fa1cfbe85db0662c9b1",
-    "sizeBytes": 1606383,
-    "durationSeconds": 49,
-    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-18-poster.jpg",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-18.mp4",
+    "sha256": "10ee3687c018435de8a81b1ed125fab29f8e70cf7340becb9a213c36cf5557ec",
+    "sizeBytes": 5530366,
+    "durationSeconds": 226,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-18-poster.jpg",
     "channelName": "Pro Git · GitHub Docs · Elzero Web School",
-    "note": "فيديو تعليمي متصل بدقة 720p HD (1280×720) مصيّر بقالب HyperFrames مع مقاطع كود متحركة، بطاقات مصطلحات، شارات مصدر لـ 3 ثوانٍ، ترجمة عربية متزامنة، وعلامة القناة (Pro Git · GitHub Docs · Elzero Web School).",
+    "note": "فيديو الدرس الاحترافي المجمّع (226 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، 5 مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video.",
     "sources": [
       {
         "title": "Pro Git — Branching & Merging",
@@ -3325,5 +3325,13 @@
         "role": "شرح الفروع بالعربية"
       }
     ]
+  },
+  "motion_video": {
+    "title": "ملخص موشن: الفروع والدمج (Branching & Merging) وحماية main",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-18.mp4",
+    "sha256": "7c21208f99bd12ccd142fb0983b063975f49b9fae9c21fa1cfbe85db0662c9b1",
+    "sizeBytes": 1606383,
+    "durationSeconds": 49,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-18-poster.jpg"
   }
 }
