@@ -10,10 +10,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 if (ROOT / "content").is_dir():
     REPO = ROOT
+elif (ROOT.parent / "content").is_dir():
+    REPO = ROOT.parent
 elif (ROOT / "repo" / "content").is_dir():
     REPO = ROOT / "repo"
 else:
-    REPO = ROOT
+    REPO = ROOT.parent
 CONTENT = REPO / "content"
 BASE = "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content"
 LESSONS = list(range(19, 29))
