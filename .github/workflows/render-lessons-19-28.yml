@@ -1,0 +1,59 @@
+name: render-lessons-19-28
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/render_lessons.py"
+      - "scripts/motion_v2.py"
+      - "scripts/motion_heroes.py"
+      - "content/lessons/lesson-19.json"
+      - "content/lessons/lesson-20.json"
+      - "content/lessons/lesson-21.json"
+      - "content/lessons/lesson-22.json"
+      - "content/lessons/lesson-23.json"
+      - "content/lessons/lesson-24.json"
+      - "content/lessons/lesson-25.json"
+      - "content/lessons/lesson-26.json"
+      - "content/lessons/lesson-27.json"
+      - "content/lessons/lesson-28.json"
+      - ".github/workflows/render-lessons-19-28.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-lessons-19-28
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-cairo fonts-dejavu-core > /dev/null
+          fc-list | grep -i cairo | head -3
+          ffmpeg -version | head -1
+      - name: Install Python deps
+        run: pip install --quiet pillow edge-tts
+      - name: Render lessons 19-28 and update manifest
+        run: python scripts/render_lessons.py
+      - name: Commit rendered media and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "content(v17): add lessons 19-28 with pro+motion HD videos and neural audio"
+            git push
+          fi
