@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": 16,
+  "contentVersion": 17,
   "updatedAt": "2026-12-31",
   "lessons": [
     {
@@ -508,6 +508,276 @@
         "sizeBytes": 1606383,
         "durationSeconds": 49,
         "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-18-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-19",
+      "order": 19,
+      "stageNumber": 3,
+      "stageTitle": "Git وGitHub ومراجعة الفروق",
+      "title": "مراجعة Pull Request وقراءة Diff قبل الدمج",
+      "subtitle": "كيف تراجع طلب دمج كاملًا على GitHub: الوصف والملفات المتغيرة والتعليقات وفحص CI قبل أن يصل أي تغيير إلى main",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-19.json",
+      "sha256": "c232a3f0dfdbb86472e252705b75ec489cd5a96f47260dad164db990ee0bb619",
+      "sizeBytes": 147856,
+      "videoSizeBytes": 5911422,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-19.mp4",
+        "sha256": "bbb72382651391cbf0956bc8482808d867b469d8fe604aa93b039fcd72e04474",
+        "sizeBytes": 5911422,
+        "durationSeconds": 246,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-19-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-19.mp4",
+        "sha256": "6992f06642f58f8e12eafe1ab982bf061e77a380ff5f006ed40d424dfb523c4a",
+        "sizeBytes": 3023435,
+        "durationSeconds": 49,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-19-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-20",
+      "order": 20,
+      "stageNumber": 3,
+      "stageTitle": "Git وGitHub ومراجعة الفروق",
+      "title": "GitHub Actions والتكامل المستمر (CI) ومراجعة المرحلة 3",
+      "subtitle": "كيف يشغّل GitHub اختباراتك تلقائيًا عند كل دفع أو Pull Request، وكيف تقرأ سجل الفشل وتدير الأسرار بأمان",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-20.json",
+      "sha256": "10bf982e685d7eb7fc28400d3566703b2268b03512d0a0f37b5041f0cf10be29",
+      "sizeBytes": 141706,
+      "videoSizeBytes": 5462659,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-20.mp4",
+        "sha256": "0a119e08361de2ca5c9bb7a3e1075b75830c61b580c853e2431ff033ffdd991c",
+        "sizeBytes": 5462659,
+        "durationSeconds": 227,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-20-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-20.mp4",
+        "sha256": "f91a1f55caa00699ff9953db5e7a134916bf7a86053d2ca2aec64e2208369c6e",
+        "sizeBytes": 2801155,
+        "durationSeconds": 49,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-20-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-21",
+      "order": 21,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "تشريح أي تطبيق: الواجهة والخادم وقاعدة البيانات",
+      "subtitle": "كيف تتوزع المسؤوليات بين Frontend وBackend وقاعدة البيانات، وأين تعيش البيانات والصلاحيات فعلًا",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-21.json",
+      "sha256": "a375ad1c981de121d98aa7057d2b07f1399c96d6b08f1aa55f9142991b197888",
+      "sizeBytes": 133097,
+      "videoSizeBytes": 5543687,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-21.mp4",
+        "sha256": "2af6893032ef743dc19b272442f99ebe314b39ffb312d85ae94423fb69c2114e",
+        "sizeBytes": 5543687,
+        "durationSeconds": 231,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-21-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-21.mp4",
+        "sha256": "6f67bc13b293eaa5634d75f453b752ea19dc864b5c7b9be7b015153edde15daa",
+        "sizeBytes": 3400471,
+        "durationSeconds": 55,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-21-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-22",
+      "order": 22,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "HTML وهيكل الصفحة الدلالي (Semantic HTML)",
+      "subtitle": "كيف تبني صفحة تفهمها المتصفحات وقارئات الشاشة ومحركات البحث، لا العين وحدها",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-22.json",
+      "sha256": "b2a6eab33e06eb9809e1977a73bf6bedc60a1c61ba3c78a879007a7f8b3d6a87",
+      "sizeBytes": 131299,
+      "videoSizeBytes": 5243262,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-22.mp4",
+        "sha256": "1438d4300de13e1f42863ab6d4f4f49c742d2eeae1fb1bc9a4e323cf85cde29a",
+        "sizeBytes": 5243262,
+        "durationSeconds": 219,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-22-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-22.mp4",
+        "sha256": "61b6ee8d68039248a1636c9178badf61e1271b543d4a5fbb2242a529a9d8b8aa",
+        "sizeBytes": 2837219,
+        "durationSeconds": 46,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-22-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-23",
+      "order": 23,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "CSS والتخطيط والاستجابة للجوال (Responsive Design)",
+      "subtitle": "كيف ترتب الصفحة بـBox Model وFlexbox وGrid وتجعلها تعمل على الجوال والحاسوب دون تجاوز أفقي",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-23.json",
+      "sha256": "3b95671b3a3bfc119af4d641cb6b5662355ca1797f0e2943ee3770212aba6fd8",
+      "sizeBytes": 128219,
+      "videoSizeBytes": 5163527,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-23.mp4",
+        "sha256": "0bedc99dd6a6bf2801b236dd8e96db630ac3cc0ca3ba7e4cbe171d6b931fcb37",
+        "sizeBytes": 5163527,
+        "durationSeconds": 216,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-23-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-23.mp4",
+        "sha256": "89f3096d220ee8316cfa7ac7b11ee840ee5df7599355422531964d5f24e2b384",
+        "sizeBytes": 2841282,
+        "durationSeconds": 48,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-23-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-24",
+      "order": 24,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "JavaScript في المتصفح: DOM والأحداث (DOM & Events)",
+      "subtitle": "كيف تجعل صفحة HTML تستجيب للنقر والإدخال دون إعادة تحميل، وكيف تراجع كود AI بحثًا عن ثغرات XSS وعناصر مفقودة",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-24.json",
+      "sha256": "2bdcdfa0ec3a00a665b39c55b76b6f45093f2afc5a81ca1f9773fe8be5df893c",
+      "sizeBytes": 101924,
+      "videoSizeBytes": 5069278,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-24.mp4",
+        "sha256": "56ef4f25a5b421d4d43f8bf2e70918475b32420cf9857ec162c078a444facbc1",
+        "sizeBytes": 5069278,
+        "durationSeconds": 213,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-24-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-24.mp4",
+        "sha256": "2d8ba9f4b0435fd41b3bf1bd197a8f5393a5b4c4bc05184f0de5e7cc44ddec8e",
+        "sizeBytes": 2925736,
+        "durationSeconds": 50,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-24-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-25",
+      "order": 25,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "الحالة وإعادة الرسم ومكونات الواجهة (State, Rendering & Components)",
+      "subtitle": "كيف تبني واجهة متسقة من مصدر حقيقة واحد ودالة render، ولماذا ظهرت أطر مثل React بالمكونات وprops",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-25.json",
+      "sha256": "872f06f60520ac8aaba9a253c3d0e839c590b33d50a85f5898adc553b212e012",
+      "sizeBytes": 95327,
+      "videoSizeBytes": 5374651,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-25.mp4",
+        "sha256": "e6f9533c21f5a8c80921e402b8d6368cff342e9842263e25333e8d073ec450ee",
+        "sizeBytes": 5374651,
+        "durationSeconds": 230,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-25-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-25.mp4",
+        "sha256": "ef2aa8d22445ad6856bf2888b80558ada6e818ee940fae61f64788cb5c7b3690",
+        "sizeBytes": 3119183,
+        "durationSeconds": 49,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-25-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-26",
+      "order": 26,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "HTTP وREST وبناء API صغير (HTTP, REST & APIs)",
+      "subtitle": "كيف تتحدث الواجهة مع الخادم بطلبات وردود واضحة، وكيف تبني مسارين في FastAPI مع تحقق وأخطاء صحيحة",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-26.json",
+      "sha256": "2e349c0922d283180697427ab2396ccb142048f3855c50a0795e567a8304217a",
+      "sizeBytes": 93214,
+      "videoSizeBytes": 4866915,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-26.mp4",
+        "sha256": "ef72ad0bbdc840dd00d468e807515566c333c35acdb6531fe9e319c699649953",
+        "sizeBytes": 4866915,
+        "durationSeconds": 209,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-26-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-26.mp4",
+        "sha256": "dc81b8e7eead836b8cd100540c8872d744e8208991b9474e87581a906e0c4448",
+        "sizeBytes": 3243155,
+        "durationSeconds": 54,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-26-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-27",
+      "order": 27,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "قواعد البيانات وSQL وCRUD (Databases, SQL & CRUD)",
+      "subtitle": "كيف تحفظ بيانات التطبيق في جداول منظمة وتقرأها وتعدّلها باستعلامات آمنة ضد حقن SQL",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-27.json",
+      "sha256": "2f7d6667efe0efa5e3b2e6bddf257aad9f786f18e7edf9aa57fe86e104b2be7d",
+      "sizeBytes": 91907,
+      "videoSizeBytes": 4689222,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-27.mp4",
+        "sha256": "196e6d636893d33867553a118be95c8195d28379345a30fb6fd8a09df07e6cbc",
+        "sizeBytes": 4689222,
+        "durationSeconds": 201,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-27-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-27.mp4",
+        "sha256": "8e60ea25ffde1eb7889dfc00245d1805a6ed77758d9858bd0d52357b229865b4",
+        "sizeBytes": 3049041,
+        "durationSeconds": 47,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-27-poster.jpg"
+      }
+    },
+    {
+      "id": "lesson-28",
+      "order": 28,
+      "stageNumber": 4,
+      "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+      "title": "المصادقة والصلاحيات والأمن الأساسي ومراجعة المرحلة 4",
+      "subtitle": "كيف تحمي تطبيقًا متكاملًا من الواجهة إلى قاعدة البيانات، وكيف تراجع كود AI بقائمة فحص أمنية قبل النشر",
+      "updatedAt": "2026-12-31",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-28.json",
+      "sha256": "4a83b9a963c935c4682979efc3770e131067ee053b6a8594427bebd84d3f3fc6",
+      "sizeBytes": 102367,
+      "videoSizeBytes": 4954093,
+      "video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-28.mp4",
+        "sha256": "7a753477ac60643e95d1c62aaafaa9a3b6034961d4a8da854ebd1f4fafbfde68",
+        "sizeBytes": 4954093,
+        "durationSeconds": 209,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-28-poster.jpg"
+      },
+      "motion_video": {
+        "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-28.mp4",
+        "sha256": "91636264084cbcb5a525ae9df019be65c80b60f0d5d6c11628446e39d9a72bdb",
+        "sizeBytes": 3200093,
+        "durationSeconds": 55,
+        "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-28-poster.jpg"
       }
     }
   ]
