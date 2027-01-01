@@ -1,0 +1,5212 @@
+{
+  "schemaVersion": 2,
+  "id": "lesson-21",
+  "order": 21,
+  "stageNumber": 4,
+  "stageTitle": "كيف يعمل أي تطبيق وبناء الويب",
+  "badge": "الدرس 21 · المرحلة 4",
+  "title": "تشريح أي تطبيق: الواجهة والخادم وقاعدة البيانات",
+  "subtitle": "كيف تتوزع المسؤوليات بين Frontend وBackend وقاعدة البيانات، وأين تعيش البيانات والصلاحيات فعلًا",
+  "goal": "تمييز طبقات أي تطبيق — الواجهة (Frontend) والخادم (Backend) وقاعدة البيانات (Database) — وتتبع طلب كامل من ضغطة زر حتى قاعدة البيانات والعودة، ومعرفة أين يجب أن يعيش المنطق الحساس والصلاحيات.",
+  "updatedAt": "2026-12-31",
+  "durationMinutes": 25,
+  "sections": [
+    {
+      "type": "text",
+      "title": "المتطلبات السابقة وأهداف التعلم",
+      "paragraphs": [
+        "في الدرس 20 ختمنا المرحلة 3 بأدوات حماية الكود: الفروع وPull Request وCI. من اليوم تبدأ المرحلة 4 «كيف يعمل أي تطبيق وبناء الويب»، وسؤالها الأول قبل كتابة أي سطر: ممّ يتكون التطبيق أصلًا؟ فمن لا يعرف أين يعيش كل جزء، لا يستطيع مراجعة كود تولّده AI ولا الحكم إن كان المنطق في مكانه الصحيح.",
+        "لا تحتاج خبرة سابقة في بناء الويب. في نهاية الدرس ستستطيع: شرح دور الواجهة (Frontend) والخادم (Backend) وقاعدة البيانات (Database) بجملة لكل منها، تتبع طلب من ضغطة زر عبر الشبكة حتى قاعدة البيانات والعودة إلى الشاشة، وتحديد أين تعيش البيانات الدائمة وأين تُفرض الصلاحيات، ولماذا يعدّ وضع منطق حساس في الواجهة فقط خطأ أمنيًا."
+      ]
+    },
+    {
+      "type": "flow_diagram",
+      "title": "رحلة طلب واحد: من ضغطة زر إلى قاعدة البيانات والعودة",
+      "stages": [
+        {
+          "number": 1,
+          "titleAr": "ضغطة في الواجهة",
+          "titleEn": "Frontend / Client",
+          "shortDescription": "المستخدم يضغط «تأكيد الطلب»",
+          "detail": "تعرض الواجهة الزر وتجمع اختيارات المستخدم، ثم تبني طلبًا وترسله عبر الشبكة. الواجهة تعمل على جهاز المستخدم، وكل ما فيها قابل للفحص والتعديل من طرفه."
+        },
+        {
+          "number": 2,
+          "titleAr": "طلب عبر الشبكة",
+          "titleEn": "HTTP Request",
+          "shortDescription": "رسالة بصيغة متفق عليها",
+          "detail": "يسافر طلب HTTP إلى الخادم حاملًا نوع العملية والمسار والبيانات وهوية المستخدم (مثل رمز جلسة). هذه الرسالة هي الحدود بين عالم المستخدم وعالم الخادم."
+        },
+        {
+          "number": 3,
+          "titleAr": "تحقق ومنطق في الخادم",
+          "titleEn": "Backend",
+          "shortDescription": "صلاحيات وحساب وقواعد عمل",
+          "detail": "يتحقق الخادم: من أنت؟ هل يحق لك؟ هل البيانات صالحة؟ ثم يطبق قواعد العمل ويحسب الأسعار من مصدره الموثوق، لا مما أرسلته الواجهة."
+        },
+        {
+          "number": 4,
+          "titleAr": "حفظ ثم استجابة",
+          "titleEn": "Database & Response",
+          "shortDescription": "تخزين دائم وردّ إلى الشاشة",
+          "detail": "يحفظ الخادم الطلب في قاعدة البيانات لتثبت البيانات بعد إغلاق المتصفح، ثم يرد باستجابة (Response) تعرضها الواجهة: نجاح ورقم طلب، أو خطأ ورسالته."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "شرح المفهوم الأساسي: ثلاث طبقات وثلاث مسؤوليات",
+      "paragraphs": [
+        "الواجهة (Frontend) هي ما يراه المستخدم ويتفاعل معه: الصفحات والأزرار والنماذج، وتعمل في متصفحه أو هاتفه. الخادم (Backend) برنامج يعمل على جهاز بعيد تملكه الجهة المشغّلة، يستقبل الطلبات ويطبق قواعد العمل (Business logic) ويقرر ما يجوز وما لا يجوز. قاعدة البيانات (Database) مخزن منظم للبيانات الدائمة: الحسابات والطلبات والمنتجات، تبقى بعد إغلاق التطبيق وتُستعلم وتُحدّث عبر الخادم عادة. وتتواصل الواجهة والخادم عبر واجهة برمجية (API) هي عقد الطلبات والاستجابات المتفق عليه بينهما.",
+        "القاعدة الذهبية: كل ما يعمل على جهاز المستخدم قابل للتلاعب. لذلك تعيش الصلاحيات (Permissions) والتحقق من الهوية (Authentication) وقرارات السماح (Authorization) والحسابات المالية في الخادم، لأنه البيئة الوحيدة التي تسيطر عليها فعلًا. إخفاء زر في الواجهة تحسين لتجربة الاستخدام، لكنه ليس حماية؛ الحماية أن يرفض الخادم الطلب نفسه إن جاء ممن لا يحق له. وبالمثل لا تُحفظ الأسرار والمفاتيح الخاصة في كود الواجهة، لأن أي زائر يستطيع قراءتها من متصفحه."
+      ]
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "طلب HTTP كما يغادر الواجهة ويعود إليها",
+      "language": "text",
+      "intro": "مثال عام لمتجر بسيط: المستخدم أكّد طلبًا، فأرسلت الواجهة هذا الطلب واستقبلت الاستجابة:",
+      "lines": [
+        {
+          "code": "POST /api/orders",
+          "explanation": "نوع العملية POST يعني إنشاء مورد جديد، والمسار ‎/api/orders‎ يحدد أن المقصود هو الطلبات."
+        },
+        {
+          "code": "Authorization: Bearer <token>",
+          "explanation": "ترويسة تحمل رمز هوية المستخدم ليعرف الخادم من صاحب الطلب؛ الرمز يُرسل ولا يُعرض في الصفحة."
+        },
+        {
+          "code": "{ \"productId\": 12, \"quantity\": 2 }",
+          "explanation": "جسم الطلب: ماذا يريد المستخدم وكم. لاحظ غياب السعر عمدًا؛ السعر يقرأه الخادم من قاعدة البيانات لا من الواجهة."
+        },
+        {
+          "code": "201 Created",
+          "explanation": "رمز حالة الاستجابة: 201 يعني أُنشئ المورد بنجاح، و4xx تعني خطأ من الطلب، و5xx خطأ في الخادم."
+        },
+        {
+          "code": "{ \"orderId\": 540, \"total\": 46 }",
+          "explanation": "جسم الاستجابة: رقم الطلب والمجموع كما حسبه الخادم، فتعرضه الواجهة للمستخدم كما هو."
+        }
+      ],
+      "note": "عين مراجع AI: إذا رأيت الواجهة ترسل السعر أو المجموع النهائي ويقبله الخادم كما هو، فهذا ثغرة لا ميزة؛ أي مستخدم يستطيع تعديل الطلب قبل إرساله وشراء كل شيء بسعر رمزي."
+    },
+    {
+      "type": "code_walkthrough",
+      "title": "منطق حساس في مكانه الصحيح: داخل الخادم",
+      "language": "text",
+      "intro": "شبه كود (Pseudocode) لما يفعله الخادم عند استقبال طلب إنشاء طلب، بالترتيب الذي لا يجوز عكسه:",
+      "lines": [
+        {
+          "code": "if (!user) return 401;",
+          "explanation": "أولًا الهوية: طلب بلا مستخدم معروف يُرفض برمز 401 قبل أي معالجة."
+        },
+        {
+          "code": "if (quantity < 1) return 400;",
+          "explanation": "ثم صلاحية البيانات: كمية غير منطقية تُرفض برمز 400، حتى لو منعت الواجهة إدخالها أصلًا."
+        },
+        {
+          "code": "price = database.getProductPrice(productId);",
+          "explanation": "السعر يُقرأ من قاعدة البيانات مصدر الحقيقة، لا من جسم الطلب القادم من جهاز المستخدم."
+        },
+        {
+          "code": "total = price * quantity;",
+          "explanation": "الحساب المالي يتم في الخادم حيث لا يستطيع المستخدم تعديله."
+        },
+        {
+          "code": "orderId = database.insertOrder(user.id, productId, quantity, total);",
+          "explanation": "أخيرًا يُحفظ الطلب دائمًا في قاعدة البيانات مرتبطًا بصاحبه، ثم تُبنى الاستجابة."
+        }
+      ],
+      "note": "عين مراجع AI: ابحث في كود AI عن مكان الحساب والتحقق؛ إن كان في الواجهة فقط فاطلب نقله إلى الخادم، وإن غاب التحقق من الهوية والصلاحية فالطلب ناقص مهما بدت الشاشة جميلة."
+    },
+    {
+      "type": "steps",
+      "title": "أخطاء شائعة وخريطة مراجعة تشريح التطبيق",
+      "steps": [
+        {
+          "number": 1,
+          "stageName": "منطق حساس في الواجهة فقط",
+          "description": "حساب الخصم أو التحقق من الصلاحية في المتصفح وحده. كل ما في جهاز المستخدم قابل للتعديل، فيجب أن يعيد الخادم التحقق والحساب دائمًا."
+        },
+        {
+          "number": 2,
+          "stageName": "إخفاء الزر بدل فرض الصلاحية",
+          "description": "إخفاء زر «حذف» عن غير المشرفين دون أن يرفض الخادم طلب الحذف نفسه. الإخفاء تجميل، والرفض في الخادم هو الحماية."
+        },
+        {
+          "number": 3,
+          "stageName": "مفاتيح سرية في كود الواجهة",
+          "description": "وضع مفتاح API خاص داخل JavaScript المرسل للمتصفح. أي زائر يقرأه؛ الأسرار تعيش في الخادم ومتغيرات بيئته فقط."
+        },
+        {
+          "number": 4,
+          "stageName": "ثقة عمياء ببيانات الطلب",
+          "description": "قبول السعر أو معرف مستخدم آخر من جسم الطلب دون تحقق. عامل كل ما يصل من الواجهة كادعاء يحتاج إثباتًا في الخادم."
+        }
+      ],
+      "note": "في الدرس 22 القادم ننزل إلى الطبقة الأولى عمليًا: HTML وهيكل الصفحة الدلالي، وكيف تبني صفحة تفهمها المتصفحات وقارئات الشاشة ومحركات البحث لا العين فقط."
+    },
+    {
+      "type": "text",
+      "title": "ملخص الدرس، المصادر الموثّقة، والتمهيد للدرس القادم",
+      "paragraphs": [
+        "الخلاصة: أي تطبيق ثلاث طبقات — واجهة تعرض وتتفاعل على جهاز المستخدم، وخادم يتحقق ويحسب ويقرر، وقاعدة بيانات تحفظ الدائم. الطلب يسافر من ضغطة زر عبر HTTP إلى الخادم ثم قاعدة البيانات ويعود استجابة تعرضها الواجهة. والبيانات والصلاحيات والأسرار تعيش في الخادم وقاعدة البيانات، لأن الواجهة بيئة لا تسيطر عليها.",
+        "مصادر موثّقة (تاريخ الاطلاع: 2026-12-31): توثيق MDN عن نظرة عامة على HTTP https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview وعن استخدام Fetch لإرسال الطلبات https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch — والدرس 22 يشرح HTML وهيكل الصفحة الدلالي."
+      ]
+    }
+  ],
+  "exercise": {
+    "title": "تمرين تفاعلي قصير (5 دقائق من الهاتف)",
+    "prompt": "تطبيق ملاحظات عام: المستخدم يكتب ملاحظة ويضغط «حفظ»، ثم يفتح التطبيق من هاتف آخر فيجدها. تتبع الرحلة: أين حُفظت الملاحظة، ومن تحقق أن صاحبها هو من يقرأها؟",
+    "options": [
+      "اكتب الرحلة في 4 خطوات من الضغطة حتى ظهور الملاحظة على الهاتف الآخر",
+      "افتح أي موقع عام ولاحظ ما يظهر فورًا في الواجهة وما يحتاج تحميلًا من الخادم"
+    ],
+    "fields": [
+      "لماذا لا يكفي إخفاء زر «حذف» في الواجهة لحماية البيانات؟",
+      "أين يجب أن يُحسب سعر الطلب النهائي، ولماذا؟"
+    ],
+    "githubTask": "في مستودع تجريبي عام، اكتب في ملف README مخططًا نصيًا من 4 أسطر لرحلة طلب في تطبيق تتخيله: واجهة، طلب، خادم، قاعدة بيانات."
+  },
+  "quiz": [
+    {
+      "id": 1,
+      "question": "أين تعيش البيانات الدائمة مثل حسابات المستخدمين والطلبات؟",
+      "options": [
+        "في متصفح كل زائر فقط",
+        "في قاعدة البيانات التي يديرها الخادم",
+        "في كود الواجهة نفسه"
+      ],
+      "correctIndex": 1,
+      "explanation": "قاعدة البيانات مخزن دائم يبقى بعد إغلاق المتصفح، ويصل إليها الخادم نيابة عن المستخدمين."
+    },
+    {
+      "id": 2,
+      "question": "لماذا يجب أن يتحقق الخادم من الصلاحيات حتى لو أخفت الواجهة الزر؟",
+      "options": [
+        "لأن ما يعمل على جهاز المستخدم قابل للتعديل وإرسال طلبات مباشرة تتجاوز الواجهة",
+        "لأن الواجهة بطيئة",
+        "لأن المتصفحات لا تعرض الأزرار دائمًا"
+      ],
+      "correctIndex": 0,
+      "explanation": "يستطيع أي شخص إرسال طلب HTTP مباشرة دون المرور بالواجهة؛ الحماية الحقيقية رفض الخادم للطلب غير المخوّل."
+    },
+    {
+      "id": 3,
+      "question": "أرسلت الواجهة سعر المنتج وقبله الخادم كما هو. ما المشكلة؟",
+      "options": [
+        "لا مشكلة ما دام السعر صحيحًا عادة",
+        "السعر يجب أن يرسل مرتين",
+        "يستطيع المستخدم تعديل السعر في الطلب قبل إرساله فيشتري بسعر مزيف"
+      ],
+      "correctIndex": 2,
+      "explanation": "بيانات الطلب ادعاء من جهاز المستخدم؛ السعر الموثوق يُقرأ من قاعدة البيانات داخل الخادم."
+    },
+    {
+      "id": 4,
+      "question": "ماذا يعني رمز الحالة 201 في استجابة الخادم؟",
+      "options": [
+        "أُنشئ المورد الجديد بنجاح",
+        "حدث خطأ في الخادم",
+        "المستخدم غير مسجل الدخول"
+      ],
+      "correctIndex": 0,
+      "explanation": "201 Created تعني نجاح إنشاء مورد جديد مثل طلب أو حساب، بينما 4xx أخطاء طلب و5xx أخطاء خادم."
+    }
+  ],
+  "reading": {
+    "title": "MDN Web Docs — An overview of HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+    "note": "التوثيق الرسمي لبروتوكول HTTP: الطلبات والاستجابات ورموز الحالة (تاريخ الاطلاع: 2026-12-31)."
+  },
+  "clips": [],
+  "audioCards": [
+    {
+      "cardId": "goal",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/goal.mp3",
+      "sha256": "cec412a3272b83b268fdd1fb2f9085b7cec1a5e895d1803114e9939936593b98",
+      "sizeBytes": 209280,
+      "durationMs": 26160,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "تمييز",
+          "startMs": 0,
+          "endMs": 817,
+          "startChar": 0,
+          "endChar": 5
+        },
+        {
+          "word": "طبقات",
+          "startMs": 817,
+          "endMs": 1634,
+          "startChar": 6,
+          "endChar": 11
+        },
+        {
+          "word": "أي",
+          "startMs": 1634,
+          "endMs": 2042,
+          "startChar": 12,
+          "endChar": 14
+        },
+        {
+          "word": "تطبيق",
+          "startMs": 2042,
+          "endMs": 2859,
+          "startChar": 15,
+          "endChar": 20
+        },
+        {
+          "word": "—",
+          "startMs": 2859,
+          "endMs": 3131,
+          "startChar": 21,
+          "endChar": 22
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 3131,
+          "endMs": 4221,
+          "startChar": 23,
+          "endChar": 30
+        },
+        {
+          "word": "(Frontend)",
+          "startMs": 4221,
+          "endMs": 5719,
+          "startChar": 31,
+          "endChar": 41
+        },
+        {
+          "word": "والخادم",
+          "startMs": 5719,
+          "endMs": 6809,
+          "startChar": 42,
+          "endChar": 49
+        },
+        {
+          "word": "(Backend)",
+          "startMs": 6809,
+          "endMs": 8171,
+          "startChar": 50,
+          "endChar": 59
+        },
+        {
+          "word": "وقاعدة",
+          "startMs": 8171,
+          "endMs": 9124,
+          "startChar": 60,
+          "endChar": 66
+        },
+        {
+          "word": "البيانات",
+          "startMs": 9124,
+          "endMs": 10350,
+          "startChar": 67,
+          "endChar": 75
+        },
+        {
+          "word": "(Database)",
+          "startMs": 10350,
+          "endMs": 11848,
+          "startChar": 76,
+          "endChar": 86
+        },
+        {
+          "word": "—",
+          "startMs": 11848,
+          "endMs": 12120,
+          "startChar": 87,
+          "endChar": 88
+        },
+        {
+          "word": "وتتبع",
+          "startMs": 12120,
+          "endMs": 12937,
+          "startChar": 89,
+          "endChar": 94
+        },
+        {
+          "word": "طلب",
+          "startMs": 12937,
+          "endMs": 13482,
+          "startChar": 95,
+          "endChar": 98
+        },
+        {
+          "word": "كامل",
+          "startMs": 13482,
+          "endMs": 14163,
+          "startChar": 99,
+          "endChar": 103
+        },
+        {
+          "word": "من",
+          "startMs": 14163,
+          "endMs": 14571,
+          "startChar": 104,
+          "endChar": 106
+        },
+        {
+          "word": "ضغطة",
+          "startMs": 14571,
+          "endMs": 15252,
+          "startChar": 107,
+          "endChar": 111
+        },
+        {
+          "word": "زر",
+          "startMs": 15252,
+          "endMs": 15660,
+          "startChar": 112,
+          "endChar": 114
+        },
+        {
+          "word": "حتى",
+          "startMs": 15660,
+          "endMs": 16205,
+          "startChar": 115,
+          "endChar": 118
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 16205,
+          "endMs": 17022,
+          "startChar": 119,
+          "endChar": 124
+        },
+        {
+          "word": "البيانات",
+          "startMs": 17022,
+          "endMs": 18248,
+          "startChar": 125,
+          "endChar": 133
+        },
+        {
+          "word": "والعودة،",
+          "startMs": 18248,
+          "endMs": 19474,
+          "startChar": 134,
+          "endChar": 142
+        },
+        {
+          "word": "ومعرفة",
+          "startMs": 19474,
+          "endMs": 20427,
+          "startChar": 143,
+          "endChar": 149
+        },
+        {
+          "word": "أين",
+          "startMs": 20427,
+          "endMs": 20972,
+          "startChar": 150,
+          "endChar": 153
+        },
+        {
+          "word": "يجب",
+          "startMs": 20972,
+          "endMs": 21517,
+          "startChar": 154,
+          "endChar": 157
+        },
+        {
+          "word": "أن",
+          "startMs": 21517,
+          "endMs": 21925,
+          "startChar": 158,
+          "endChar": 160
+        },
+        {
+          "word": "يعيش",
+          "startMs": 21925,
+          "endMs": 22606,
+          "startChar": 161,
+          "endChar": 165
+        },
+        {
+          "word": "المنطق",
+          "startMs": 22606,
+          "endMs": 23559,
+          "startChar": 166,
+          "endChar": 172
+        },
+        {
+          "word": "الحساس",
+          "startMs": 23559,
+          "endMs": 24512,
+          "startChar": 173,
+          "endChar": 179
+        },
+        {
+          "word": "والصلاحيات.",
+          "startMs": 24512,
+          "endMs": 26147,
+          "startChar": 180,
+          "endChar": 191
+        }
+      ]
+    },
+    {
+      "cardId": "s0-p0",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s0-p0.mp3",
+      "sha256": "a5ef66d76395833a2677d85c8b30ead17d79ca2771737f1a98b8ff0d9c247e71",
+      "sizeBytes": 301824,
+      "durationMs": 37728,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "في",
+          "startMs": 0,
+          "endMs": 391,
+          "startChar": 0,
+          "endChar": 2
+        },
+        {
+          "word": "الدرس",
+          "startMs": 391,
+          "endMs": 1174,
+          "startChar": 3,
+          "endChar": 8
+        },
+        {
+          "word": "20",
+          "startMs": 1174,
+          "endMs": 1565,
+          "startChar": 9,
+          "endChar": 11
+        },
+        {
+          "word": "ختمنا",
+          "startMs": 1565,
+          "endMs": 2348,
+          "startChar": 12,
+          "endChar": 17
+        },
+        {
+          "word": "المرحلة",
+          "startMs": 2348,
+          "endMs": 3392,
+          "startChar": 18,
+          "endChar": 25
+        },
+        {
+          "word": "3",
+          "startMs": 3392,
+          "endMs": 3653,
+          "startChar": 26,
+          "endChar": 27
+        },
+        {
+          "word": "بأدوات",
+          "startMs": 3653,
+          "endMs": 4566,
+          "startChar": 28,
+          "endChar": 34
+        },
+        {
+          "word": "حماية",
+          "startMs": 4566,
+          "endMs": 5349,
+          "startChar": 35,
+          "endChar": 40
+        },
+        {
+          "word": "الكود:",
+          "startMs": 5349,
+          "endMs": 6262,
+          "startChar": 41,
+          "endChar": 47
+        },
+        {
+          "word": "الفروع",
+          "startMs": 6262,
+          "endMs": 7175,
+          "startChar": 48,
+          "endChar": 54
+        },
+        {
+          "word": "وPull",
+          "startMs": 7175,
+          "endMs": 7958,
+          "startChar": 55,
+          "endChar": 60
+        },
+        {
+          "word": "Request",
+          "startMs": 7958,
+          "endMs": 9002,
+          "startChar": 61,
+          "endChar": 68
+        },
+        {
+          "word": "وCI.",
+          "startMs": 9002,
+          "endMs": 9654,
+          "startChar": 69,
+          "endChar": 73
+        },
+        {
+          "word": "من",
+          "startMs": 9654,
+          "endMs": 10045,
+          "startChar": 74,
+          "endChar": 76
+        },
+        {
+          "word": "اليوم",
+          "startMs": 10045,
+          "endMs": 10828,
+          "startChar": 77,
+          "endChar": 82
+        },
+        {
+          "word": "تبدأ",
+          "startMs": 10828,
+          "endMs": 11480,
+          "startChar": 83,
+          "endChar": 87
+        },
+        {
+          "word": "المرحلة",
+          "startMs": 11480,
+          "endMs": 12524,
+          "startChar": 88,
+          "endChar": 95
+        },
+        {
+          "word": "4",
+          "startMs": 12524,
+          "endMs": 12785,
+          "startChar": 96,
+          "endChar": 97
+        },
+        {
+          "word": "«كيف",
+          "startMs": 12785,
+          "endMs": 13437,
+          "startChar": 98,
+          "endChar": 102
+        },
+        {
+          "word": "يعمل",
+          "startMs": 13437,
+          "endMs": 14089,
+          "startChar": 103,
+          "endChar": 107
+        },
+        {
+          "word": "أي",
+          "startMs": 14089,
+          "endMs": 14480,
+          "startChar": 108,
+          "endChar": 110
+        },
+        {
+          "word": "تطبيق",
+          "startMs": 14480,
+          "endMs": 15263,
+          "startChar": 111,
+          "endChar": 116
+        },
+        {
+          "word": "وبناء",
+          "startMs": 15263,
+          "endMs": 16046,
+          "startChar": 117,
+          "endChar": 122
+        },
+        {
+          "word": "الويب»،",
+          "startMs": 16046,
+          "endMs": 17090,
+          "startChar": 123,
+          "endChar": 130
+        },
+        {
+          "word": "وسؤالها",
+          "startMs": 17090,
+          "endMs": 18134,
+          "startChar": 131,
+          "endChar": 138
+        },
+        {
+          "word": "الأول",
+          "startMs": 18134,
+          "endMs": 18917,
+          "startChar": 139,
+          "endChar": 144
+        },
+        {
+          "word": "قبل",
+          "startMs": 18917,
+          "endMs": 19439,
+          "startChar": 145,
+          "endChar": 148
+        },
+        {
+          "word": "كتابة",
+          "startMs": 19439,
+          "endMs": 20222,
+          "startChar": 149,
+          "endChar": 154
+        },
+        {
+          "word": "أي",
+          "startMs": 20222,
+          "endMs": 20613,
+          "startChar": 155,
+          "endChar": 157
+        },
+        {
+          "word": "سطر:",
+          "startMs": 20613,
+          "endMs": 21265,
+          "startChar": 158,
+          "endChar": 162
+        },
+        {
+          "word": "ممّ",
+          "startMs": 21265,
+          "endMs": 21787,
+          "startChar": 163,
+          "endChar": 166
+        },
+        {
+          "word": "يتكون",
+          "startMs": 21787,
+          "endMs": 22570,
+          "startChar": 167,
+          "endChar": 172
+        },
+        {
+          "word": "التطبيق",
+          "startMs": 22570,
+          "endMs": 23614,
+          "startChar": 173,
+          "endChar": 180
+        },
+        {
+          "word": "أصلًا؟",
+          "startMs": 23614,
+          "endMs": 24527,
+          "startChar": 181,
+          "endChar": 187
+        },
+        {
+          "word": "فمن",
+          "startMs": 24527,
+          "endMs": 25049,
+          "startChar": 188,
+          "endChar": 191
+        },
+        {
+          "word": "لا",
+          "startMs": 25049,
+          "endMs": 25440,
+          "startChar": 192,
+          "endChar": 194
+        },
+        {
+          "word": "يعرف",
+          "startMs": 25440,
+          "endMs": 26092,
+          "startChar": 195,
+          "endChar": 199
+        },
+        {
+          "word": "أين",
+          "startMs": 26092,
+          "endMs": 26614,
+          "startChar": 200,
+          "endChar": 203
+        },
+        {
+          "word": "يعيش",
+          "startMs": 26614,
+          "endMs": 27266,
+          "startChar": 204,
+          "endChar": 208
+        },
+        {
+          "word": "كل",
+          "startMs": 27266,
+          "endMs": 27657,
+          "startChar": 209,
+          "endChar": 211
+        },
+        {
+          "word": "جزء،",
+          "startMs": 27657,
+          "endMs": 28309,
+          "startChar": 212,
+          "endChar": 216
+        },
+        {
+          "word": "لا",
+          "startMs": 28309,
+          "endMs": 28700,
+          "startChar": 217,
+          "endChar": 219
+        },
+        {
+          "word": "يستطيع",
+          "startMs": 28700,
+          "endMs": 29613,
+          "startChar": 220,
+          "endChar": 226
+        },
+        {
+          "word": "مراجعة",
+          "startMs": 29613,
+          "endMs": 30526,
+          "startChar": 227,
+          "endChar": 233
+        },
+        {
+          "word": "كود",
+          "startMs": 30526,
+          "endMs": 31048,
+          "startChar": 234,
+          "endChar": 237
+        },
+        {
+          "word": "تولّده",
+          "startMs": 31048,
+          "endMs": 31961,
+          "startChar": 238,
+          "endChar": 244
+        },
+        {
+          "word": "AI",
+          "startMs": 31961,
+          "endMs": 32352,
+          "startChar": 245,
+          "endChar": 247
+        },
+        {
+          "word": "ولا",
+          "startMs": 32352,
+          "endMs": 32874,
+          "startChar": 248,
+          "endChar": 251
+        },
+        {
+          "word": "الحكم",
+          "startMs": 32874,
+          "endMs": 33657,
+          "startChar": 252,
+          "endChar": 257
+        },
+        {
+          "word": "إن",
+          "startMs": 33657,
+          "endMs": 34048,
+          "startChar": 258,
+          "endChar": 260
+        },
+        {
+          "word": "كان",
+          "startMs": 34048,
+          "endMs": 34570,
+          "startChar": 261,
+          "endChar": 264
+        },
+        {
+          "word": "المنطق",
+          "startMs": 34570,
+          "endMs": 35483,
+          "startChar": 265,
+          "endChar": 271
+        },
+        {
+          "word": "في",
+          "startMs": 35483,
+          "endMs": 35874,
+          "startChar": 272,
+          "endChar": 274
+        },
+        {
+          "word": "مكانه",
+          "startMs": 35874,
+          "endMs": 36657,
+          "startChar": 275,
+          "endChar": 280
+        },
+        {
+          "word": "الصحيح.",
+          "startMs": 36657,
+          "endMs": 37701,
+          "startChar": 281,
+          "endChar": 288
+        }
+      ]
+    },
+    {
+      "cardId": "s0-p1",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s0-p1.mp3",
+      "sha256": "1edd28ff7934ab92b0ce7ed2bdf2e67f6858aa829cbd0f7262b8f8439f3550ca",
+      "sizeBytes": 335808,
+      "durationMs": 41976,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "لا",
+          "startMs": 0,
+          "endMs": 387,
+          "startChar": 0,
+          "endChar": 2
+        },
+        {
+          "word": "تحتاج",
+          "startMs": 387,
+          "endMs": 1161,
+          "startChar": 3,
+          "endChar": 8
+        },
+        {
+          "word": "خبرة",
+          "startMs": 1161,
+          "endMs": 1806,
+          "startChar": 9,
+          "endChar": 13
+        },
+        {
+          "word": "سابقة",
+          "startMs": 1806,
+          "endMs": 2580,
+          "startChar": 14,
+          "endChar": 19
+        },
+        {
+          "word": "في",
+          "startMs": 2580,
+          "endMs": 2967,
+          "startChar": 20,
+          "endChar": 22
+        },
+        {
+          "word": "بناء",
+          "startMs": 2967,
+          "endMs": 3612,
+          "startChar": 23,
+          "endChar": 27
+        },
+        {
+          "word": "الويب.",
+          "startMs": 3612,
+          "endMs": 4516,
+          "startChar": 28,
+          "endChar": 34
+        },
+        {
+          "word": "في",
+          "startMs": 4516,
+          "endMs": 4903,
+          "startChar": 35,
+          "endChar": 37
+        },
+        {
+          "word": "نهاية",
+          "startMs": 4903,
+          "endMs": 5677,
+          "startChar": 38,
+          "endChar": 43
+        },
+        {
+          "word": "الدرس",
+          "startMs": 5677,
+          "endMs": 6451,
+          "startChar": 44,
+          "endChar": 49
+        },
+        {
+          "word": "ستستطيع:",
+          "startMs": 6451,
+          "endMs": 7613,
+          "startChar": 50,
+          "endChar": 58
+        },
+        {
+          "word": "شرح",
+          "startMs": 7613,
+          "endMs": 8129,
+          "startChar": 59,
+          "endChar": 62
+        },
+        {
+          "word": "دور",
+          "startMs": 8129,
+          "endMs": 8645,
+          "startChar": 63,
+          "endChar": 66
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 8645,
+          "endMs": 9678,
+          "startChar": 67,
+          "endChar": 74
+        },
+        {
+          "word": "(Frontend)",
+          "startMs": 9678,
+          "endMs": 11098,
+          "startChar": 75,
+          "endChar": 85
+        },
+        {
+          "word": "والخادم",
+          "startMs": 11098,
+          "endMs": 12131,
+          "startChar": 86,
+          "endChar": 93
+        },
+        {
+          "word": "(Backend)",
+          "startMs": 12131,
+          "endMs": 13422,
+          "startChar": 94,
+          "endChar": 103
+        },
+        {
+          "word": "وقاعدة",
+          "startMs": 13422,
+          "endMs": 14326,
+          "startChar": 104,
+          "endChar": 110
+        },
+        {
+          "word": "البيانات",
+          "startMs": 14326,
+          "endMs": 15488,
+          "startChar": 111,
+          "endChar": 119
+        },
+        {
+          "word": "(Database)",
+          "startMs": 15488,
+          "endMs": 16908,
+          "startChar": 120,
+          "endChar": 130
+        },
+        {
+          "word": "بجملة",
+          "startMs": 16908,
+          "endMs": 17682,
+          "startChar": 131,
+          "endChar": 136
+        },
+        {
+          "word": "لكل",
+          "startMs": 17682,
+          "endMs": 18198,
+          "startChar": 137,
+          "endChar": 140
+        },
+        {
+          "word": "منها،",
+          "startMs": 18198,
+          "endMs": 18972,
+          "startChar": 141,
+          "endChar": 146
+        },
+        {
+          "word": "تتبع",
+          "startMs": 18972,
+          "endMs": 19617,
+          "startChar": 147,
+          "endChar": 151
+        },
+        {
+          "word": "طلب",
+          "startMs": 19617,
+          "endMs": 20133,
+          "startChar": 152,
+          "endChar": 155
+        },
+        {
+          "word": "من",
+          "startMs": 20133,
+          "endMs": 20520,
+          "startChar": 156,
+          "endChar": 158
+        },
+        {
+          "word": "ضغطة",
+          "startMs": 20520,
+          "endMs": 21165,
+          "startChar": 159,
+          "endChar": 163
+        },
+        {
+          "word": "زر",
+          "startMs": 21165,
+          "endMs": 21552,
+          "startChar": 164,
+          "endChar": 166
+        },
+        {
+          "word": "عبر",
+          "startMs": 21552,
+          "endMs": 22068,
+          "startChar": 167,
+          "endChar": 170
+        },
+        {
+          "word": "الشبكة",
+          "startMs": 22068,
+          "endMs": 22972,
+          "startChar": 171,
+          "endChar": 177
+        },
+        {
+          "word": "حتى",
+          "startMs": 22972,
+          "endMs": 23488,
+          "startChar": 178,
+          "endChar": 181
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 23488,
+          "endMs": 24262,
+          "startChar": 182,
+          "endChar": 187
+        },
+        {
+          "word": "البيانات",
+          "startMs": 24262,
+          "endMs": 25424,
+          "startChar": 188,
+          "endChar": 196
+        },
+        {
+          "word": "والعودة",
+          "startMs": 25424,
+          "endMs": 26457,
+          "startChar": 197,
+          "endChar": 204
+        },
+        {
+          "word": "إلى",
+          "startMs": 26457,
+          "endMs": 26973,
+          "startChar": 205,
+          "endChar": 208
+        },
+        {
+          "word": "الشاشة،",
+          "startMs": 26973,
+          "endMs": 28006,
+          "startChar": 209,
+          "endChar": 216
+        },
+        {
+          "word": "وتحديد",
+          "startMs": 28006,
+          "endMs": 28910,
+          "startChar": 217,
+          "endChar": 223
+        },
+        {
+          "word": "أين",
+          "startMs": 28910,
+          "endMs": 29426,
+          "startChar": 224,
+          "endChar": 227
+        },
+        {
+          "word": "تعيش",
+          "startMs": 29426,
+          "endMs": 30071,
+          "startChar": 228,
+          "endChar": 232
+        },
+        {
+          "word": "البيانات",
+          "startMs": 30071,
+          "endMs": 31233,
+          "startChar": 233,
+          "endChar": 241
+        },
+        {
+          "word": "الدائمة",
+          "startMs": 31233,
+          "endMs": 32266,
+          "startChar": 242,
+          "endChar": 249
+        },
+        {
+          "word": "وأين",
+          "startMs": 32266,
+          "endMs": 32911,
+          "startChar": 250,
+          "endChar": 254
+        },
+        {
+          "word": "تُفرض",
+          "startMs": 32911,
+          "endMs": 33685,
+          "startChar": 255,
+          "endChar": 260
+        },
+        {
+          "word": "الصلاحيات،",
+          "startMs": 33685,
+          "endMs": 35105,
+          "startChar": 261,
+          "endChar": 271
+        },
+        {
+          "word": "ولماذا",
+          "startMs": 35105,
+          "endMs": 36009,
+          "startChar": 272,
+          "endChar": 278
+        },
+        {
+          "word": "يعدّ",
+          "startMs": 36009,
+          "endMs": 36654,
+          "startChar": 279,
+          "endChar": 283
+        },
+        {
+          "word": "وضع",
+          "startMs": 36654,
+          "endMs": 37170,
+          "startChar": 284,
+          "endChar": 287
+        },
+        {
+          "word": "منطق",
+          "startMs": 37170,
+          "endMs": 37815,
+          "startChar": 288,
+          "endChar": 292
+        },
+        {
+          "word": "حساس",
+          "startMs": 37815,
+          "endMs": 38460,
+          "startChar": 293,
+          "endChar": 297
+        },
+        {
+          "word": "في",
+          "startMs": 38460,
+          "endMs": 38847,
+          "startChar": 298,
+          "endChar": 300
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 38847,
+          "endMs": 39880,
+          "startChar": 301,
+          "endChar": 308
+        },
+        {
+          "word": "فقط",
+          "startMs": 39880,
+          "endMs": 40396,
+          "startChar": 309,
+          "endChar": 312
+        },
+        {
+          "word": "خطأ",
+          "startMs": 40396,
+          "endMs": 40912,
+          "startChar": 313,
+          "endChar": 316
+        },
+        {
+          "word": "أمنيًا.",
+          "startMs": 40912,
+          "endMs": 41945,
+          "startChar": 317,
+          "endChar": 324
+        }
+      ]
+    },
+    {
+      "cardId": "s2-p0",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s2-p0.mp3",
+      "sha256": "0c2d7a644398d9927ced60d9cd779df6fc6432a38828bbe963d9aa6d5dd81e2a",
+      "sizeBytes": 514176,
+      "durationMs": 64272,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "الواجهة",
+          "startMs": 0,
+          "endMs": 1068,
+          "startChar": 0,
+          "endChar": 7
+        },
+        {
+          "word": "(Frontend)",
+          "startMs": 1068,
+          "endMs": 2537,
+          "startChar": 8,
+          "endChar": 18
+        },
+        {
+          "word": "هي",
+          "startMs": 2537,
+          "endMs": 2937,
+          "startChar": 19,
+          "endChar": 21
+        },
+        {
+          "word": "ما",
+          "startMs": 2937,
+          "endMs": 3337,
+          "startChar": 22,
+          "endChar": 24
+        },
+        {
+          "word": "يراه",
+          "startMs": 3337,
+          "endMs": 4005,
+          "startChar": 25,
+          "endChar": 29
+        },
+        {
+          "word": "المستخدم",
+          "startMs": 4005,
+          "endMs": 5207,
+          "startChar": 30,
+          "endChar": 38
+        },
+        {
+          "word": "ويتفاعل",
+          "startMs": 5207,
+          "endMs": 6275,
+          "startChar": 39,
+          "endChar": 46
+        },
+        {
+          "word": "معه:",
+          "startMs": 6275,
+          "endMs": 6943,
+          "startChar": 47,
+          "endChar": 51
+        },
+        {
+          "word": "الصفحات",
+          "startMs": 6943,
+          "endMs": 8011,
+          "startChar": 52,
+          "endChar": 59
+        },
+        {
+          "word": "والأزرار",
+          "startMs": 8011,
+          "endMs": 9213,
+          "startChar": 60,
+          "endChar": 68
+        },
+        {
+          "word": "والنماذج،",
+          "startMs": 9213,
+          "endMs": 10549,
+          "startChar": 69,
+          "endChar": 78
+        },
+        {
+          "word": "وتعمل",
+          "startMs": 10549,
+          "endMs": 11350,
+          "startChar": 79,
+          "endChar": 84
+        },
+        {
+          "word": "في",
+          "startMs": 11350,
+          "endMs": 11750,
+          "startChar": 85,
+          "endChar": 87
+        },
+        {
+          "word": "متصفحه",
+          "startMs": 11750,
+          "endMs": 12685,
+          "startChar": 88,
+          "endChar": 94
+        },
+        {
+          "word": "أو",
+          "startMs": 12685,
+          "endMs": 13085,
+          "startChar": 95,
+          "endChar": 97
+        },
+        {
+          "word": "هاتفه.",
+          "startMs": 13085,
+          "endMs": 14020,
+          "startChar": 98,
+          "endChar": 104
+        },
+        {
+          "word": "الخادم",
+          "startMs": 14020,
+          "endMs": 14955,
+          "startChar": 105,
+          "endChar": 111
+        },
+        {
+          "word": "(Backend)",
+          "startMs": 14955,
+          "endMs": 16291,
+          "startChar": 112,
+          "endChar": 121
+        },
+        {
+          "word": "برنامج",
+          "startMs": 16291,
+          "endMs": 17226,
+          "startChar": 122,
+          "endChar": 128
+        },
+        {
+          "word": "يعمل",
+          "startMs": 17226,
+          "endMs": 17894,
+          "startChar": 129,
+          "endChar": 133
+        },
+        {
+          "word": "على",
+          "startMs": 17894,
+          "endMs": 18428,
+          "startChar": 134,
+          "endChar": 137
+        },
+        {
+          "word": "جهاز",
+          "startMs": 18428,
+          "endMs": 19096,
+          "startChar": 138,
+          "endChar": 142
+        },
+        {
+          "word": "بعيد",
+          "startMs": 19096,
+          "endMs": 19764,
+          "startChar": 143,
+          "endChar": 147
+        },
+        {
+          "word": "تملكه",
+          "startMs": 19764,
+          "endMs": 20565,
+          "startChar": 148,
+          "endChar": 153
+        },
+        {
+          "word": "الجهة",
+          "startMs": 20565,
+          "endMs": 21366,
+          "startChar": 154,
+          "endChar": 159
+        },
+        {
+          "word": "المشغّلة،",
+          "startMs": 21366,
+          "endMs": 22702,
+          "startChar": 160,
+          "endChar": 169
+        },
+        {
+          "word": "يستقبل",
+          "startMs": 22702,
+          "endMs": 23637,
+          "startChar": 170,
+          "endChar": 176
+        },
+        {
+          "word": "الطلبات",
+          "startMs": 23637,
+          "endMs": 24705,
+          "startChar": 177,
+          "endChar": 184
+        },
+        {
+          "word": "ويطبق",
+          "startMs": 24705,
+          "endMs": 25506,
+          "startChar": 185,
+          "endChar": 190
+        },
+        {
+          "word": "قواعد",
+          "startMs": 25506,
+          "endMs": 26307,
+          "startChar": 191,
+          "endChar": 196
+        },
+        {
+          "word": "العمل",
+          "startMs": 26307,
+          "endMs": 27108,
+          "startChar": 197,
+          "endChar": 202
+        },
+        {
+          "word": "(Business",
+          "startMs": 27108,
+          "endMs": 28444,
+          "startChar": 203,
+          "endChar": 212
+        },
+        {
+          "word": "logic)",
+          "startMs": 28444,
+          "endMs": 29379,
+          "startChar": 213,
+          "endChar": 219
+        },
+        {
+          "word": "ويقرر",
+          "startMs": 29379,
+          "endMs": 30180,
+          "startChar": 220,
+          "endChar": 225
+        },
+        {
+          "word": "ما",
+          "startMs": 30180,
+          "endMs": 30580,
+          "startChar": 226,
+          "endChar": 228
+        },
+        {
+          "word": "يجوز",
+          "startMs": 30580,
+          "endMs": 31248,
+          "startChar": 229,
+          "endChar": 233
+        },
+        {
+          "word": "وما",
+          "startMs": 31248,
+          "endMs": 31782,
+          "startChar": 234,
+          "endChar": 237
+        },
+        {
+          "word": "لا",
+          "startMs": 31782,
+          "endMs": 32182,
+          "startChar": 238,
+          "endChar": 240
+        },
+        {
+          "word": "يجوز.",
+          "startMs": 32182,
+          "endMs": 32983,
+          "startChar": 241,
+          "endChar": 246
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 32983,
+          "endMs": 33784,
+          "startChar": 247,
+          "endChar": 252
+        },
+        {
+          "word": "البيانات",
+          "startMs": 33784,
+          "endMs": 34986,
+          "startChar": 253,
+          "endChar": 261
+        },
+        {
+          "word": "(Database)",
+          "startMs": 34986,
+          "endMs": 36455,
+          "startChar": 262,
+          "endChar": 272
+        },
+        {
+          "word": "مخزن",
+          "startMs": 36455,
+          "endMs": 37123,
+          "startChar": 273,
+          "endChar": 277
+        },
+        {
+          "word": "منظم",
+          "startMs": 37123,
+          "endMs": 37791,
+          "startChar": 278,
+          "endChar": 282
+        },
+        {
+          "word": "للبيانات",
+          "startMs": 37791,
+          "endMs": 38993,
+          "startChar": 283,
+          "endChar": 291
+        },
+        {
+          "word": "الدائمة:",
+          "startMs": 38993,
+          "endMs": 40195,
+          "startChar": 292,
+          "endChar": 300
+        },
+        {
+          "word": "الحسابات",
+          "startMs": 40195,
+          "endMs": 41397,
+          "startChar": 301,
+          "endChar": 309
+        },
+        {
+          "word": "والطلبات",
+          "startMs": 41397,
+          "endMs": 42599,
+          "startChar": 310,
+          "endChar": 318
+        },
+        {
+          "word": "والمنتجات،",
+          "startMs": 42599,
+          "endMs": 44068,
+          "startChar": 319,
+          "endChar": 329
+        },
+        {
+          "word": "تبقى",
+          "startMs": 44068,
+          "endMs": 44736,
+          "startChar": 330,
+          "endChar": 334
+        },
+        {
+          "word": "بعد",
+          "startMs": 44736,
+          "endMs": 45270,
+          "startChar": 335,
+          "endChar": 338
+        },
+        {
+          "word": "إغلاق",
+          "startMs": 45270,
+          "endMs": 46071,
+          "startChar": 339,
+          "endChar": 344
+        },
+        {
+          "word": "التطبيق",
+          "startMs": 46071,
+          "endMs": 47139,
+          "startChar": 345,
+          "endChar": 352
+        },
+        {
+          "word": "وتُستعلم",
+          "startMs": 47139,
+          "endMs": 48341,
+          "startChar": 353,
+          "endChar": 361
+        },
+        {
+          "word": "وتُحدّث",
+          "startMs": 48341,
+          "endMs": 49409,
+          "startChar": 362,
+          "endChar": 369
+        },
+        {
+          "word": "عبر",
+          "startMs": 49409,
+          "endMs": 49943,
+          "startChar": 370,
+          "endChar": 373
+        },
+        {
+          "word": "الخادم",
+          "startMs": 49943,
+          "endMs": 50878,
+          "startChar": 374,
+          "endChar": 380
+        },
+        {
+          "word": "عادة.",
+          "startMs": 50878,
+          "endMs": 51679,
+          "startChar": 381,
+          "endChar": 386
+        },
+        {
+          "word": "وتتواصل",
+          "startMs": 51679,
+          "endMs": 52747,
+          "startChar": 387,
+          "endChar": 394
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 52747,
+          "endMs": 53815,
+          "startChar": 395,
+          "endChar": 402
+        },
+        {
+          "word": "والخادم",
+          "startMs": 53815,
+          "endMs": 54883,
+          "startChar": 403,
+          "endChar": 410
+        },
+        {
+          "word": "عبر",
+          "startMs": 54883,
+          "endMs": 55417,
+          "startChar": 411,
+          "endChar": 414
+        },
+        {
+          "word": "واجهة",
+          "startMs": 55417,
+          "endMs": 56218,
+          "startChar": 415,
+          "endChar": 420
+        },
+        {
+          "word": "برمجية",
+          "startMs": 56218,
+          "endMs": 57153,
+          "startChar": 421,
+          "endChar": 427
+        },
+        {
+          "word": "(API)",
+          "startMs": 57153,
+          "endMs": 57954,
+          "startChar": 428,
+          "endChar": 433
+        },
+        {
+          "word": "هي",
+          "startMs": 57954,
+          "endMs": 58354,
+          "startChar": 434,
+          "endChar": 436
+        },
+        {
+          "word": "عقد",
+          "startMs": 58354,
+          "endMs": 58888,
+          "startChar": 437,
+          "endChar": 440
+        },
+        {
+          "word": "الطلبات",
+          "startMs": 58888,
+          "endMs": 59956,
+          "startChar": 441,
+          "endChar": 448
+        },
+        {
+          "word": "والاستجابات",
+          "startMs": 59956,
+          "endMs": 61559,
+          "startChar": 449,
+          "endChar": 460
+        },
+        {
+          "word": "المتفق",
+          "startMs": 61559,
+          "endMs": 62494,
+          "startChar": 461,
+          "endChar": 467
+        },
+        {
+          "word": "عليه",
+          "startMs": 62494,
+          "endMs": 63162,
+          "startChar": 468,
+          "endChar": 472
+        },
+        {
+          "word": "بينهما.",
+          "startMs": 63162,
+          "endMs": 64230,
+          "startChar": 473,
+          "endChar": 480
+        }
+      ]
+    },
+    {
+      "cardId": "s2-p1",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s2-p1.mp3",
+      "sha256": "2f6429e85e1bd7b02c1ce9ceed9906f1847d958c5f49c94d789fba2e34301370",
+      "sizeBytes": 442752,
+      "durationMs": 55344,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "القاعدة",
+          "startMs": 0,
+          "endMs": 994,
+          "startChar": 0,
+          "endChar": 7
+        },
+        {
+          "word": "الذهبية:",
+          "startMs": 994,
+          "endMs": 2113,
+          "startChar": 8,
+          "endChar": 16
+        },
+        {
+          "word": "كل",
+          "startMs": 2113,
+          "endMs": 2486,
+          "startChar": 17,
+          "endChar": 19
+        },
+        {
+          "word": "ما",
+          "startMs": 2486,
+          "endMs": 2859,
+          "startChar": 20,
+          "endChar": 22
+        },
+        {
+          "word": "يعمل",
+          "startMs": 2859,
+          "endMs": 3480,
+          "startChar": 23,
+          "endChar": 27
+        },
+        {
+          "word": "على",
+          "startMs": 3480,
+          "endMs": 3977,
+          "startChar": 28,
+          "endChar": 31
+        },
+        {
+          "word": "جهاز",
+          "startMs": 3977,
+          "endMs": 4598,
+          "startChar": 32,
+          "endChar": 36
+        },
+        {
+          "word": "المستخدم",
+          "startMs": 4598,
+          "endMs": 5717,
+          "startChar": 37,
+          "endChar": 45
+        },
+        {
+          "word": "قابل",
+          "startMs": 5717,
+          "endMs": 6338,
+          "startChar": 46,
+          "endChar": 50
+        },
+        {
+          "word": "للتلاعب.",
+          "startMs": 6338,
+          "endMs": 7457,
+          "startChar": 51,
+          "endChar": 59
+        },
+        {
+          "word": "لذلك",
+          "startMs": 7457,
+          "endMs": 8078,
+          "startChar": 60,
+          "endChar": 64
+        },
+        {
+          "word": "تعيش",
+          "startMs": 8078,
+          "endMs": 8699,
+          "startChar": 65,
+          "endChar": 69
+        },
+        {
+          "word": "الصلاحيات",
+          "startMs": 8699,
+          "endMs": 9942,
+          "startChar": 70,
+          "endChar": 79
+        },
+        {
+          "word": "(Permissions)",
+          "startMs": 9942,
+          "endMs": 11683,
+          "startChar": 80,
+          "endChar": 93
+        },
+        {
+          "word": "والتحقق",
+          "startMs": 11683,
+          "endMs": 12677,
+          "startChar": 94,
+          "endChar": 101
+        },
+        {
+          "word": "من",
+          "startMs": 12677,
+          "endMs": 13050,
+          "startChar": 102,
+          "endChar": 104
+        },
+        {
+          "word": "الهوية",
+          "startMs": 13050,
+          "endMs": 13920,
+          "startChar": 105,
+          "endChar": 111
+        },
+        {
+          "word": "(Authentication)",
+          "startMs": 13920,
+          "endMs": 16034,
+          "startChar": 112,
+          "endChar": 128
+        },
+        {
+          "word": "وقرارات",
+          "startMs": 16034,
+          "endMs": 17028,
+          "startChar": 129,
+          "endChar": 136
+        },
+        {
+          "word": "السماح",
+          "startMs": 17028,
+          "endMs": 17898,
+          "startChar": 137,
+          "endChar": 143
+        },
+        {
+          "word": "(Authorization)",
+          "startMs": 17898,
+          "endMs": 19887,
+          "startChar": 144,
+          "endChar": 159
+        },
+        {
+          "word": "والحسابات",
+          "startMs": 19887,
+          "endMs": 21130,
+          "startChar": 160,
+          "endChar": 169
+        },
+        {
+          "word": "المالية",
+          "startMs": 21130,
+          "endMs": 22124,
+          "startChar": 170,
+          "endChar": 177
+        },
+        {
+          "word": "في",
+          "startMs": 22124,
+          "endMs": 22497,
+          "startChar": 178,
+          "endChar": 180
+        },
+        {
+          "word": "الخادم،",
+          "startMs": 22497,
+          "endMs": 23491,
+          "startChar": 181,
+          "endChar": 188
+        },
+        {
+          "word": "لأنه",
+          "startMs": 23491,
+          "endMs": 24112,
+          "startChar": 189,
+          "endChar": 193
+        },
+        {
+          "word": "البيئة",
+          "startMs": 24112,
+          "endMs": 24982,
+          "startChar": 194,
+          "endChar": 200
+        },
+        {
+          "word": "الوحيدة",
+          "startMs": 24982,
+          "endMs": 25976,
+          "startChar": 201,
+          "endChar": 208
+        },
+        {
+          "word": "التي",
+          "startMs": 25976,
+          "endMs": 26597,
+          "startChar": 209,
+          "endChar": 213
+        },
+        {
+          "word": "تسيطر",
+          "startMs": 26597,
+          "endMs": 27343,
+          "startChar": 214,
+          "endChar": 219
+        },
+        {
+          "word": "عليها",
+          "startMs": 27343,
+          "endMs": 28089,
+          "startChar": 220,
+          "endChar": 225
+        },
+        {
+          "word": "فعلًا.",
+          "startMs": 28089,
+          "endMs": 28959,
+          "startChar": 226,
+          "endChar": 232
+        },
+        {
+          "word": "إخفاء",
+          "startMs": 28959,
+          "endMs": 29705,
+          "startChar": 233,
+          "endChar": 238
+        },
+        {
+          "word": "زر",
+          "startMs": 29705,
+          "endMs": 30078,
+          "startChar": 239,
+          "endChar": 241
+        },
+        {
+          "word": "في",
+          "startMs": 30078,
+          "endMs": 30451,
+          "startChar": 242,
+          "endChar": 244
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 30451,
+          "endMs": 31445,
+          "startChar": 245,
+          "endChar": 252
+        },
+        {
+          "word": "تحسين",
+          "startMs": 31445,
+          "endMs": 32191,
+          "startChar": 253,
+          "endChar": 258
+        },
+        {
+          "word": "لتجربة",
+          "startMs": 32191,
+          "endMs": 33061,
+          "startChar": 259,
+          "endChar": 265
+        },
+        {
+          "word": "الاستخدام،",
+          "startMs": 33061,
+          "endMs": 34429,
+          "startChar": 266,
+          "endChar": 276
+        },
+        {
+          "word": "لكنه",
+          "startMs": 34429,
+          "endMs": 35050,
+          "startChar": 277,
+          "endChar": 281
+        },
+        {
+          "word": "ليس",
+          "startMs": 35050,
+          "endMs": 35547,
+          "startChar": 282,
+          "endChar": 285
+        },
+        {
+          "word": "حماية؛",
+          "startMs": 35547,
+          "endMs": 36417,
+          "startChar": 286,
+          "endChar": 292
+        },
+        {
+          "word": "الحماية",
+          "startMs": 36417,
+          "endMs": 37411,
+          "startChar": 293,
+          "endChar": 300
+        },
+        {
+          "word": "أن",
+          "startMs": 37411,
+          "endMs": 37784,
+          "startChar": 301,
+          "endChar": 303
+        },
+        {
+          "word": "يرفض",
+          "startMs": 37784,
+          "endMs": 38405,
+          "startChar": 304,
+          "endChar": 308
+        },
+        {
+          "word": "الخادم",
+          "startMs": 38405,
+          "endMs": 39275,
+          "startChar": 309,
+          "endChar": 315
+        },
+        {
+          "word": "الطلب",
+          "startMs": 39275,
+          "endMs": 40021,
+          "startChar": 316,
+          "endChar": 321
+        },
+        {
+          "word": "نفسه",
+          "startMs": 40021,
+          "endMs": 40642,
+          "startChar": 322,
+          "endChar": 326
+        },
+        {
+          "word": "إن",
+          "startMs": 40642,
+          "endMs": 41015,
+          "startChar": 327,
+          "endChar": 329
+        },
+        {
+          "word": "جاء",
+          "startMs": 41015,
+          "endMs": 41512,
+          "startChar": 330,
+          "endChar": 333
+        },
+        {
+          "word": "ممن",
+          "startMs": 41512,
+          "endMs": 42009,
+          "startChar": 334,
+          "endChar": 337
+        },
+        {
+          "word": "لا",
+          "startMs": 42009,
+          "endMs": 42382,
+          "startChar": 338,
+          "endChar": 340
+        },
+        {
+          "word": "يحق",
+          "startMs": 42382,
+          "endMs": 42879,
+          "startChar": 341,
+          "endChar": 344
+        },
+        {
+          "word": "له.",
+          "startMs": 42879,
+          "endMs": 43376,
+          "startChar": 345,
+          "endChar": 348
+        },
+        {
+          "word": "وبالمثل",
+          "startMs": 43376,
+          "endMs": 44370,
+          "startChar": 349,
+          "endChar": 356
+        },
+        {
+          "word": "لا",
+          "startMs": 44370,
+          "endMs": 44743,
+          "startChar": 357,
+          "endChar": 359
+        },
+        {
+          "word": "تُحفظ",
+          "startMs": 44743,
+          "endMs": 45489,
+          "startChar": 360,
+          "endChar": 365
+        },
+        {
+          "word": "الأسرار",
+          "startMs": 45489,
+          "endMs": 46483,
+          "startChar": 366,
+          "endChar": 373
+        },
+        {
+          "word": "والمفاتيح",
+          "startMs": 46483,
+          "endMs": 47726,
+          "startChar": 374,
+          "endChar": 383
+        },
+        {
+          "word": "الخاصة",
+          "startMs": 47726,
+          "endMs": 48596,
+          "startChar": 384,
+          "endChar": 390
+        },
+        {
+          "word": "في",
+          "startMs": 48596,
+          "endMs": 48969,
+          "startChar": 391,
+          "endChar": 393
+        },
+        {
+          "word": "كود",
+          "startMs": 48969,
+          "endMs": 49466,
+          "startChar": 394,
+          "endChar": 397
+        },
+        {
+          "word": "الواجهة،",
+          "startMs": 49466,
+          "endMs": 50585,
+          "startChar": 398,
+          "endChar": 406
+        },
+        {
+          "word": "لأن",
+          "startMs": 50585,
+          "endMs": 51082,
+          "startChar": 407,
+          "endChar": 410
+        },
+        {
+          "word": "أي",
+          "startMs": 51082,
+          "endMs": 51455,
+          "startChar": 411,
+          "endChar": 413
+        },
+        {
+          "word": "زائر",
+          "startMs": 51455,
+          "endMs": 52076,
+          "startChar": 414,
+          "endChar": 418
+        },
+        {
+          "word": "يستطيع",
+          "startMs": 52076,
+          "endMs": 52946,
+          "startChar": 419,
+          "endChar": 425
+        },
+        {
+          "word": "قراءتها",
+          "startMs": 52946,
+          "endMs": 53940,
+          "startChar": 426,
+          "endChar": 433
+        },
+        {
+          "word": "من",
+          "startMs": 53940,
+          "endMs": 54313,
+          "startChar": 434,
+          "endChar": 436
+        },
+        {
+          "word": "متصفحه.",
+          "startMs": 54313,
+          "endMs": 55307,
+          "startChar": 437,
+          "endChar": 444
+        }
+      ]
+    },
+    {
+      "cardId": "s3-code0",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s3-code0.mp3",
+      "sha256": "f3b8712bbe42639961b7f02c542d175c3413826e8165837cab48af0480a86503",
+      "sizeBytes": 94080,
+      "durationMs": 11760,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "نوع",
+          "startMs": 0,
+          "endMs": 528,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "العملية",
+          "startMs": 528,
+          "endMs": 1585,
+          "startChar": 4,
+          "endChar": 11
+        },
+        {
+          "word": "POST",
+          "startMs": 1585,
+          "endMs": 2245,
+          "startChar": 12,
+          "endChar": 16
+        },
+        {
+          "word": "يعني",
+          "startMs": 2245,
+          "endMs": 2905,
+          "startChar": 17,
+          "endChar": 21
+        },
+        {
+          "word": "إنشاء",
+          "startMs": 2905,
+          "endMs": 3697,
+          "startChar": 22,
+          "endChar": 27
+        },
+        {
+          "word": "مورد",
+          "startMs": 3697,
+          "endMs": 4357,
+          "startChar": 28,
+          "endChar": 32
+        },
+        {
+          "word": "جديد،",
+          "startMs": 4357,
+          "endMs": 5149,
+          "startChar": 33,
+          "endChar": 38
+        },
+        {
+          "word": "والمسار",
+          "startMs": 5149,
+          "endMs": 6206,
+          "startChar": 39,
+          "endChar": 46
+        },
+        {
+          "word": "‎/api/orders‎",
+          "startMs": 6206,
+          "endMs": 8055,
+          "startChar": 47,
+          "endChar": 60
+        },
+        {
+          "word": "يحدد",
+          "startMs": 8055,
+          "endMs": 8715,
+          "startChar": 61,
+          "endChar": 65
+        },
+        {
+          "word": "أن",
+          "startMs": 8715,
+          "endMs": 9111,
+          "startChar": 66,
+          "endChar": 68
+        },
+        {
+          "word": "المقصود",
+          "startMs": 9111,
+          "endMs": 10168,
+          "startChar": 69,
+          "endChar": 76
+        },
+        {
+          "word": "هو",
+          "startMs": 10168,
+          "endMs": 10564,
+          "startChar": 77,
+          "endChar": 79
+        },
+        {
+          "word": "الطلبات.",
+          "startMs": 10564,
+          "endMs": 11753,
+          "startChar": 80,
+          "endChar": 88
+        }
+      ]
+    },
+    {
+      "cardId": "s3-code1",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s3-code1.mp3",
+      "sha256": "4730b5087e839febb6d1738d5f775303290a4d694c57f4e25a7d3fabf798bb8c",
+      "sizeBytes": 88704,
+      "durationMs": 11088,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "ترويسة",
+          "startMs": 0,
+          "endMs": 852,
+          "startChar": 0,
+          "endChar": 6
+        },
+        {
+          "word": "تحمل",
+          "startMs": 852,
+          "endMs": 1461,
+          "startChar": 7,
+          "endChar": 11
+        },
+        {
+          "word": "رمز",
+          "startMs": 1461,
+          "endMs": 1948,
+          "startChar": 12,
+          "endChar": 15
+        },
+        {
+          "word": "هوية",
+          "startMs": 1948,
+          "endMs": 2557,
+          "startChar": 16,
+          "endChar": 20
+        },
+        {
+          "word": "المستخدم",
+          "startMs": 2557,
+          "endMs": 3653,
+          "startChar": 21,
+          "endChar": 29
+        },
+        {
+          "word": "ليعرف",
+          "startMs": 3653,
+          "endMs": 4384,
+          "startChar": 30,
+          "endChar": 35
+        },
+        {
+          "word": "الخادم",
+          "startMs": 4384,
+          "endMs": 5236,
+          "startChar": 36,
+          "endChar": 42
+        },
+        {
+          "word": "من",
+          "startMs": 5236,
+          "endMs": 5601,
+          "startChar": 43,
+          "endChar": 45
+        },
+        {
+          "word": "صاحب",
+          "startMs": 5601,
+          "endMs": 6210,
+          "startChar": 46,
+          "endChar": 50
+        },
+        {
+          "word": "الطلب؛",
+          "startMs": 6210,
+          "endMs": 7062,
+          "startChar": 51,
+          "endChar": 57
+        },
+        {
+          "word": "الرمز",
+          "startMs": 7062,
+          "endMs": 7793,
+          "startChar": 58,
+          "endChar": 63
+        },
+        {
+          "word": "يُرسل",
+          "startMs": 7793,
+          "endMs": 8524,
+          "startChar": 64,
+          "endChar": 69
+        },
+        {
+          "word": "ولا",
+          "startMs": 8524,
+          "endMs": 9011,
+          "startChar": 70,
+          "endChar": 73
+        },
+        {
+          "word": "يُعرض",
+          "startMs": 9011,
+          "endMs": 9742,
+          "startChar": 74,
+          "endChar": 79
+        },
+        {
+          "word": "في",
+          "startMs": 9742,
+          "endMs": 10107,
+          "startChar": 80,
+          "endChar": 82
+        },
+        {
+          "word": "الصفحة.",
+          "startMs": 10107,
+          "endMs": 11081,
+          "startChar": 83,
+          "endChar": 90
+        }
+      ]
+    },
+    {
+      "cardId": "s3-code2",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s3-code2.mp3",
+      "sha256": "0074ab7ce4269343a306b3141acd6bbe46bba48855974df1153925dcedf26828",
+      "sizeBytes": 108864,
+      "durationMs": 13608,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "جسم",
+          "startMs": 0,
+          "endMs": 494,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "الطلب:",
+          "startMs": 494,
+          "endMs": 1359,
+          "startChar": 4,
+          "endChar": 10
+        },
+        {
+          "word": "ماذا",
+          "startMs": 1359,
+          "endMs": 1977,
+          "startChar": 11,
+          "endChar": 15
+        },
+        {
+          "word": "يريد",
+          "startMs": 1977,
+          "endMs": 2595,
+          "startChar": 16,
+          "endChar": 20
+        },
+        {
+          "word": "المستخدم",
+          "startMs": 2595,
+          "endMs": 3708,
+          "startChar": 21,
+          "endChar": 29
+        },
+        {
+          "word": "وكم.",
+          "startMs": 3708,
+          "endMs": 4326,
+          "startChar": 30,
+          "endChar": 34
+        },
+        {
+          "word": "لاحظ",
+          "startMs": 4326,
+          "endMs": 4944,
+          "startChar": 35,
+          "endChar": 39
+        },
+        {
+          "word": "غياب",
+          "startMs": 4944,
+          "endMs": 5562,
+          "startChar": 40,
+          "endChar": 44
+        },
+        {
+          "word": "السعر",
+          "startMs": 5562,
+          "endMs": 6304,
+          "startChar": 45,
+          "endChar": 50
+        },
+        {
+          "word": "عمدًا؛",
+          "startMs": 6304,
+          "endMs": 7169,
+          "startChar": 51,
+          "endChar": 57
+        },
+        {
+          "word": "السعر",
+          "startMs": 7169,
+          "endMs": 7911,
+          "startChar": 58,
+          "endChar": 63
+        },
+        {
+          "word": "يقرأه",
+          "startMs": 7911,
+          "endMs": 8653,
+          "startChar": 64,
+          "endChar": 69
+        },
+        {
+          "word": "الخادم",
+          "startMs": 8653,
+          "endMs": 9518,
+          "startChar": 70,
+          "endChar": 76
+        },
+        {
+          "word": "من",
+          "startMs": 9518,
+          "endMs": 9889,
+          "startChar": 77,
+          "endChar": 79
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 9889,
+          "endMs": 10631,
+          "startChar": 80,
+          "endChar": 85
+        },
+        {
+          "word": "البيانات",
+          "startMs": 10631,
+          "endMs": 11744,
+          "startChar": 86,
+          "endChar": 94
+        },
+        {
+          "word": "لا",
+          "startMs": 11744,
+          "endMs": 12115,
+          "startChar": 95,
+          "endChar": 97
+        },
+        {
+          "word": "من",
+          "startMs": 12115,
+          "endMs": 12486,
+          "startChar": 98,
+          "endChar": 100
+        },
+        {
+          "word": "الواجهة.",
+          "startMs": 12486,
+          "endMs": 13599,
+          "startChar": 101,
+          "endChar": 109
+        }
+      ]
+    },
+    {
+      "cardId": "s3-code3",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s3-code3.mp3",
+      "sha256": "f31ff75ae7ef265c2363d1c9691d12cf94543240cad470633a9fba1db36efc89",
+      "sizeBytes": 128064,
+      "durationMs": 16008,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "رمز",
+          "startMs": 0,
+          "endMs": 688,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "حالة",
+          "startMs": 688,
+          "endMs": 1548,
+          "startChar": 4,
+          "endChar": 8
+        },
+        {
+          "word": "الاستجابة:",
+          "startMs": 1548,
+          "endMs": 3441,
+          "startChar": 9,
+          "endChar": 19
+        },
+        {
+          "word": "201",
+          "startMs": 3441,
+          "endMs": 4129,
+          "startChar": 20,
+          "endChar": 23
+        },
+        {
+          "word": "يعني",
+          "startMs": 4129,
+          "endMs": 4989,
+          "startChar": 24,
+          "endChar": 28
+        },
+        {
+          "word": "أُنشئ",
+          "startMs": 4989,
+          "endMs": 6021,
+          "startChar": 29,
+          "endChar": 34
+        },
+        {
+          "word": "المورد",
+          "startMs": 6021,
+          "endMs": 7225,
+          "startChar": 35,
+          "endChar": 41
+        },
+        {
+          "word": "بنجاح،",
+          "startMs": 7225,
+          "endMs": 8429,
+          "startChar": 42,
+          "endChar": 48
+        },
+        {
+          "word": "و4xx",
+          "startMs": 8429,
+          "endMs": 9289,
+          "startChar": 49,
+          "endChar": 53
+        },
+        {
+          "word": "تعني",
+          "startMs": 9289,
+          "endMs": 10149,
+          "startChar": 54,
+          "endChar": 58
+        },
+        {
+          "word": "خطأ",
+          "startMs": 10149,
+          "endMs": 10837,
+          "startChar": 59,
+          "endChar": 62
+        },
+        {
+          "word": "من",
+          "startMs": 10837,
+          "endMs": 11353,
+          "startChar": 63,
+          "endChar": 65
+        },
+        {
+          "word": "الطلب،",
+          "startMs": 11353,
+          "endMs": 12557,
+          "startChar": 66,
+          "endChar": 72
+        },
+        {
+          "word": "و5xx",
+          "startMs": 12557,
+          "endMs": 13417,
+          "startChar": 73,
+          "endChar": 77
+        },
+        {
+          "word": "خطأ",
+          "startMs": 13417,
+          "endMs": 14105,
+          "startChar": 78,
+          "endChar": 81
+        },
+        {
+          "word": "في",
+          "startMs": 14105,
+          "endMs": 14621,
+          "startChar": 82,
+          "endChar": 84
+        },
+        {
+          "word": "الخادم.",
+          "startMs": 14621,
+          "endMs": 15998,
+          "startChar": 85,
+          "endChar": 92
+        }
+      ]
+    },
+    {
+      "cardId": "s3-code4",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s3-code4.mp3",
+      "sha256": "96b5008763586883c6323282393df075bb9cdebeb6170ea544195586cb830e67",
+      "sizeBytes": 90624,
+      "durationMs": 11328,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "جسم",
+          "startMs": 0,
+          "endMs": 545,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "الاستجابة:",
+          "startMs": 545,
+          "endMs": 2046,
+          "startChar": 4,
+          "endChar": 14
+        },
+        {
+          "word": "رقم",
+          "startMs": 2046,
+          "endMs": 2591,
+          "startChar": 15,
+          "endChar": 18
+        },
+        {
+          "word": "الطلب",
+          "startMs": 2591,
+          "endMs": 3409,
+          "startChar": 19,
+          "endChar": 24
+        },
+        {
+          "word": "والمجموع",
+          "startMs": 3409,
+          "endMs": 4637,
+          "startChar": 25,
+          "endChar": 33
+        },
+        {
+          "word": "كما",
+          "startMs": 4637,
+          "endMs": 5182,
+          "startChar": 34,
+          "endChar": 37
+        },
+        {
+          "word": "حسبه",
+          "startMs": 5182,
+          "endMs": 5864,
+          "startChar": 38,
+          "endChar": 42
+        },
+        {
+          "word": "الخادم،",
+          "startMs": 5864,
+          "endMs": 6955,
+          "startChar": 43,
+          "endChar": 50
+        },
+        {
+          "word": "فتعرضه",
+          "startMs": 6955,
+          "endMs": 7910,
+          "startChar": 51,
+          "endChar": 57
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 7910,
+          "endMs": 9001,
+          "startChar": 58,
+          "endChar": 65
+        },
+        {
+          "word": "للمستخدم",
+          "startMs": 9001,
+          "endMs": 10229,
+          "startChar": 66,
+          "endChar": 74
+        },
+        {
+          "word": "كما",
+          "startMs": 10229,
+          "endMs": 10774,
+          "startChar": 75,
+          "endChar": 78
+        },
+        {
+          "word": "هو.",
+          "startMs": 10774,
+          "endMs": 11319,
+          "startChar": 79,
+          "endChar": 82
+        }
+      ]
+    },
+    {
+      "cardId": "s3-note",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s3-note.mp3",
+      "sha256": "07d5c9ca4ff190807e7d063b151e4718b12ef24f859292c61c6c0606bfcdf9af",
+      "sizeBytes": 177216,
+      "durationMs": 22152,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "عين",
+          "startMs": 0,
+          "endMs": 533,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "مراجع",
+          "startMs": 533,
+          "endMs": 1333,
+          "startChar": 4,
+          "endChar": 9
+        },
+        {
+          "word": "AI:",
+          "startMs": 1333,
+          "endMs": 1866,
+          "startChar": 10,
+          "endChar": 13
+        },
+        {
+          "word": "إذا",
+          "startMs": 1866,
+          "endMs": 2399,
+          "startChar": 14,
+          "endChar": 17
+        },
+        {
+          "word": "رأيت",
+          "startMs": 2399,
+          "endMs": 3066,
+          "startChar": 18,
+          "endChar": 22
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 3066,
+          "endMs": 4133,
+          "startChar": 23,
+          "endChar": 30
+        },
+        {
+          "word": "ترسل",
+          "startMs": 4133,
+          "endMs": 4800,
+          "startChar": 31,
+          "endChar": 35
+        },
+        {
+          "word": "السعر",
+          "startMs": 4800,
+          "endMs": 5600,
+          "startChar": 36,
+          "endChar": 41
+        },
+        {
+          "word": "أو",
+          "startMs": 5600,
+          "endMs": 6000,
+          "startChar": 42,
+          "endChar": 44
+        },
+        {
+          "word": "المجموع",
+          "startMs": 6000,
+          "endMs": 7067,
+          "startChar": 45,
+          "endChar": 52
+        },
+        {
+          "word": "النهائي",
+          "startMs": 7067,
+          "endMs": 8134,
+          "startChar": 53,
+          "endChar": 60
+        },
+        {
+          "word": "ويقبله",
+          "startMs": 8134,
+          "endMs": 9068,
+          "startChar": 61,
+          "endChar": 67
+        },
+        {
+          "word": "الخادم",
+          "startMs": 9068,
+          "endMs": 10002,
+          "startChar": 68,
+          "endChar": 74
+        },
+        {
+          "word": "كما",
+          "startMs": 10002,
+          "endMs": 10535,
+          "startChar": 75,
+          "endChar": 78
+        },
+        {
+          "word": "هو،",
+          "startMs": 10535,
+          "endMs": 11068,
+          "startChar": 79,
+          "endChar": 82
+        },
+        {
+          "word": "فهذا",
+          "startMs": 11068,
+          "endMs": 11735,
+          "startChar": 83,
+          "endChar": 87
+        },
+        {
+          "word": "ثغرة",
+          "startMs": 11735,
+          "endMs": 12402,
+          "startChar": 88,
+          "endChar": 92
+        },
+        {
+          "word": "لا",
+          "startMs": 12402,
+          "endMs": 12802,
+          "startChar": 93,
+          "endChar": 95
+        },
+        {
+          "word": "ميزة؛",
+          "startMs": 12802,
+          "endMs": 13602,
+          "startChar": 96,
+          "endChar": 101
+        },
+        {
+          "word": "أي",
+          "startMs": 13602,
+          "endMs": 14002,
+          "startChar": 102,
+          "endChar": 104
+        },
+        {
+          "word": "مستخدم",
+          "startMs": 14002,
+          "endMs": 14936,
+          "startChar": 105,
+          "endChar": 111
+        },
+        {
+          "word": "يستطيع",
+          "startMs": 14936,
+          "endMs": 15870,
+          "startChar": 112,
+          "endChar": 118
+        },
+        {
+          "word": "تعديل",
+          "startMs": 15870,
+          "endMs": 16670,
+          "startChar": 119,
+          "endChar": 124
+        },
+        {
+          "word": "الطلب",
+          "startMs": 16670,
+          "endMs": 17470,
+          "startChar": 125,
+          "endChar": 130
+        },
+        {
+          "word": "قبل",
+          "startMs": 17470,
+          "endMs": 18003,
+          "startChar": 131,
+          "endChar": 134
+        },
+        {
+          "word": "إرساله",
+          "startMs": 18003,
+          "endMs": 18937,
+          "startChar": 135,
+          "endChar": 141
+        },
+        {
+          "word": "وشراء",
+          "startMs": 18937,
+          "endMs": 19737,
+          "startChar": 142,
+          "endChar": 147
+        },
+        {
+          "word": "كل",
+          "startMs": 19737,
+          "endMs": 20137,
+          "startChar": 148,
+          "endChar": 150
+        },
+        {
+          "word": "شيء",
+          "startMs": 20137,
+          "endMs": 20670,
+          "startChar": 151,
+          "endChar": 154
+        },
+        {
+          "word": "بسعر",
+          "startMs": 20670,
+          "endMs": 21337,
+          "startChar": 155,
+          "endChar": 159
+        },
+        {
+          "word": "رمزي.",
+          "startMs": 21337,
+          "endMs": 22137,
+          "startChar": 160,
+          "endChar": 165
+        }
+      ]
+    },
+    {
+      "cardId": "s4-code0",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s4-code0.mp3",
+      "sha256": "b92d672e96423993afeefcb8c0c8e742f89cb8bb769fc0f06fccc0d320ee7aac",
+      "sizeBytes": 85632,
+      "durationMs": 10704,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "أولًا",
+          "startMs": 0,
+          "endMs": 988,
+          "startChar": 0,
+          "endChar": 5
+        },
+        {
+          "word": "الهوية:",
+          "startMs": 988,
+          "endMs": 2305,
+          "startChar": 6,
+          "endChar": 13
+        },
+        {
+          "word": "طلب",
+          "startMs": 2305,
+          "endMs": 2963,
+          "startChar": 14,
+          "endChar": 17
+        },
+        {
+          "word": "بلا",
+          "startMs": 2963,
+          "endMs": 3621,
+          "startChar": 18,
+          "endChar": 21
+        },
+        {
+          "word": "مستخدم",
+          "startMs": 3621,
+          "endMs": 4773,
+          "startChar": 22,
+          "endChar": 28
+        },
+        {
+          "word": "معروف",
+          "startMs": 4773,
+          "endMs": 5761,
+          "startChar": 29,
+          "endChar": 34
+        },
+        {
+          "word": "يُرفض",
+          "startMs": 5761,
+          "endMs": 6749,
+          "startChar": 35,
+          "endChar": 40
+        },
+        {
+          "word": "برمز",
+          "startMs": 6749,
+          "endMs": 7572,
+          "startChar": 41,
+          "endChar": 45
+        },
+        {
+          "word": "401",
+          "startMs": 7572,
+          "endMs": 8230,
+          "startChar": 46,
+          "endChar": 49
+        },
+        {
+          "word": "قبل",
+          "startMs": 8230,
+          "endMs": 8888,
+          "startChar": 50,
+          "endChar": 53
+        },
+        {
+          "word": "أي",
+          "startMs": 8888,
+          "endMs": 9382,
+          "startChar": 54,
+          "endChar": 56
+        },
+        {
+          "word": "معالجة.",
+          "startMs": 9382,
+          "endMs": 10699,
+          "startChar": 57,
+          "endChar": 64
+        }
+      ]
+    },
+    {
+      "cardId": "s4-code1",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s4-code1.mp3",
+      "sha256": "2571009832804a21490acd19c58d1923dc42dfe65053160ee89395f95041dc66",
+      "sizeBytes": 100224,
+      "durationMs": 12528,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "ثم",
+          "startMs": 0,
+          "endMs": 432,
+          "startChar": 0,
+          "endChar": 2
+        },
+        {
+          "word": "صلاحية",
+          "startMs": 432,
+          "endMs": 1440,
+          "startChar": 3,
+          "endChar": 9
+        },
+        {
+          "word": "البيانات:",
+          "startMs": 1440,
+          "endMs": 2880,
+          "startChar": 10,
+          "endChar": 19
+        },
+        {
+          "word": "كمية",
+          "startMs": 2880,
+          "endMs": 3600,
+          "startChar": 20,
+          "endChar": 24
+        },
+        {
+          "word": "غير",
+          "startMs": 3600,
+          "endMs": 4176,
+          "startChar": 25,
+          "endChar": 28
+        },
+        {
+          "word": "منطقية",
+          "startMs": 4176,
+          "endMs": 5184,
+          "startChar": 29,
+          "endChar": 35
+        },
+        {
+          "word": "تُرفض",
+          "startMs": 5184,
+          "endMs": 6048,
+          "startChar": 36,
+          "endChar": 41
+        },
+        {
+          "word": "برمز",
+          "startMs": 6048,
+          "endMs": 6768,
+          "startChar": 42,
+          "endChar": 46
+        },
+        {
+          "word": "400،",
+          "startMs": 6768,
+          "endMs": 7488,
+          "startChar": 47,
+          "endChar": 51
+        },
+        {
+          "word": "حتى",
+          "startMs": 7488,
+          "endMs": 8064,
+          "startChar": 52,
+          "endChar": 55
+        },
+        {
+          "word": "لو",
+          "startMs": 8064,
+          "endMs": 8496,
+          "startChar": 56,
+          "endChar": 58
+        },
+        {
+          "word": "منعت",
+          "startMs": 8496,
+          "endMs": 9216,
+          "startChar": 59,
+          "endChar": 63
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 9216,
+          "endMs": 10368,
+          "startChar": 64,
+          "endChar": 71
+        },
+        {
+          "word": "إدخالها",
+          "startMs": 10368,
+          "endMs": 11520,
+          "startChar": 72,
+          "endChar": 79
+        },
+        {
+          "word": "أصلًا.",
+          "startMs": 11520,
+          "endMs": 12528,
+          "startChar": 80,
+          "endChar": 86
+        }
+      ]
+    },
+    {
+      "cardId": "s4-code2",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s4-code2.mp3",
+      "sha256": "92d156d63100014a5d9a8fa5db5f74ee95222d099997c94273d0642b25f30277",
+      "sizeBytes": 80256,
+      "durationMs": 10032,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "السعر",
+          "startMs": 0,
+          "endMs": 708,
+          "startChar": 0,
+          "endChar": 5
+        },
+        {
+          "word": "يُقرأ",
+          "startMs": 708,
+          "endMs": 1416,
+          "startChar": 6,
+          "endChar": 11
+        },
+        {
+          "word": "من",
+          "startMs": 1416,
+          "endMs": 1770,
+          "startChar": 12,
+          "endChar": 14
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 1770,
+          "endMs": 2478,
+          "startChar": 15,
+          "endChar": 20
+        },
+        {
+          "word": "البيانات",
+          "startMs": 2478,
+          "endMs": 3540,
+          "startChar": 21,
+          "endChar": 29
+        },
+        {
+          "word": "مصدر",
+          "startMs": 3540,
+          "endMs": 4130,
+          "startChar": 30,
+          "endChar": 34
+        },
+        {
+          "word": "الحقيقة،",
+          "startMs": 4130,
+          "endMs": 5192,
+          "startChar": 35,
+          "endChar": 43
+        },
+        {
+          "word": "لا",
+          "startMs": 5192,
+          "endMs": 5546,
+          "startChar": 44,
+          "endChar": 46
+        },
+        {
+          "word": "من",
+          "startMs": 5546,
+          "endMs": 5900,
+          "startChar": 47,
+          "endChar": 49
+        },
+        {
+          "word": "جسم",
+          "startMs": 5900,
+          "endMs": 6372,
+          "startChar": 50,
+          "endChar": 53
+        },
+        {
+          "word": "الطلب",
+          "startMs": 6372,
+          "endMs": 7080,
+          "startChar": 54,
+          "endChar": 59
+        },
+        {
+          "word": "القادم",
+          "startMs": 7080,
+          "endMs": 7906,
+          "startChar": 60,
+          "endChar": 66
+        },
+        {
+          "word": "من",
+          "startMs": 7906,
+          "endMs": 8260,
+          "startChar": 67,
+          "endChar": 69
+        },
+        {
+          "word": "جهاز",
+          "startMs": 8260,
+          "endMs": 8850,
+          "startChar": 70,
+          "endChar": 74
+        },
+        {
+          "word": "المستخدم.",
+          "startMs": 8850,
+          "endMs": 10030,
+          "startChar": 75,
+          "endChar": 84
+        }
+      ]
+    },
+    {
+      "cardId": "s4-code3",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s4-code3.mp3",
+      "sha256": "d1d5fdeb1d2595e293226eaf82ee39458f6f6a6d56521e4f4abcc7b81d33cdd6",
+      "sizeBytes": 52032,
+      "durationMs": 6504,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "الحساب",
+          "startMs": 0,
+          "endMs": 771,
+          "startChar": 0,
+          "endChar": 6
+        },
+        {
+          "word": "المالي",
+          "startMs": 771,
+          "endMs": 1542,
+          "startChar": 7,
+          "endChar": 13
+        },
+        {
+          "word": "يتم",
+          "startMs": 1542,
+          "endMs": 1982,
+          "startChar": 14,
+          "endChar": 17
+        },
+        {
+          "word": "في",
+          "startMs": 1982,
+          "endMs": 2312,
+          "startChar": 18,
+          "endChar": 20
+        },
+        {
+          "word": "الخادم",
+          "startMs": 2312,
+          "endMs": 3083,
+          "startChar": 21,
+          "endChar": 27
+        },
+        {
+          "word": "حيث",
+          "startMs": 3083,
+          "endMs": 3523,
+          "startChar": 28,
+          "endChar": 31
+        },
+        {
+          "word": "لا",
+          "startMs": 3523,
+          "endMs": 3853,
+          "startChar": 32,
+          "endChar": 34
+        },
+        {
+          "word": "يستطيع",
+          "startMs": 3853,
+          "endMs": 4624,
+          "startChar": 35,
+          "endChar": 41
+        },
+        {
+          "word": "المستخدم",
+          "startMs": 4624,
+          "endMs": 5616,
+          "startChar": 42,
+          "endChar": 50
+        },
+        {
+          "word": "تعديله.",
+          "startMs": 5616,
+          "endMs": 6497,
+          "startChar": 51,
+          "endChar": 58
+        }
+      ]
+    },
+    {
+      "cardId": "s4-code4",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s4-code4.mp3",
+      "sha256": "9e3710e01cdb75175d9bc1ddf907b2ee84332af0651ec9f14af894b0a9d868af",
+      "sizeBytes": 76032,
+      "durationMs": 9504,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "أخيرًا",
+          "startMs": 0,
+          "endMs": 831,
+          "startChar": 0,
+          "endChar": 6
+        },
+        {
+          "word": "يُحفظ",
+          "startMs": 831,
+          "endMs": 1543,
+          "startChar": 7,
+          "endChar": 12
+        },
+        {
+          "word": "الطلب",
+          "startMs": 1543,
+          "endMs": 2255,
+          "startChar": 13,
+          "endChar": 18
+        },
+        {
+          "word": "دائمًا",
+          "startMs": 2255,
+          "endMs": 3086,
+          "startChar": 19,
+          "endChar": 25
+        },
+        {
+          "word": "في",
+          "startMs": 3086,
+          "endMs": 3442,
+          "startChar": 26,
+          "endChar": 28
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 3442,
+          "endMs": 4154,
+          "startChar": 29,
+          "endChar": 34
+        },
+        {
+          "word": "البيانات",
+          "startMs": 4154,
+          "endMs": 5223,
+          "startChar": 35,
+          "endChar": 43
+        },
+        {
+          "word": "مرتبطًا",
+          "startMs": 5223,
+          "endMs": 6173,
+          "startChar": 44,
+          "endChar": 51
+        },
+        {
+          "word": "بصاحبه،",
+          "startMs": 6173,
+          "endMs": 7123,
+          "startChar": 52,
+          "endChar": 59
+        },
+        {
+          "word": "ثم",
+          "startMs": 7123,
+          "endMs": 7479,
+          "startChar": 60,
+          "endChar": 62
+        },
+        {
+          "word": "تُبنى",
+          "startMs": 7479,
+          "endMs": 8191,
+          "startChar": 63,
+          "endChar": 68
+        },
+        {
+          "word": "الاستجابة.",
+          "startMs": 8191,
+          "endMs": 9497,
+          "startChar": 69,
+          "endChar": 79
+        }
+      ]
+    },
+    {
+      "cardId": "s4-note",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s4-note.mp3",
+      "sha256": "54c16d9a105a76fe365a7f604f6ce92b02661bba63a0c1f33aa52593a724b36e",
+      "sizeBytes": 176640,
+      "durationMs": 22080,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "عين",
+          "startMs": 0,
+          "endMs": 525,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "مراجع",
+          "startMs": 525,
+          "endMs": 1313,
+          "startChar": 4,
+          "endChar": 9
+        },
+        {
+          "word": "AI:",
+          "startMs": 1313,
+          "endMs": 1838,
+          "startChar": 10,
+          "endChar": 13
+        },
+        {
+          "word": "ابحث",
+          "startMs": 1838,
+          "endMs": 2495,
+          "startChar": 14,
+          "endChar": 18
+        },
+        {
+          "word": "في",
+          "startMs": 2495,
+          "endMs": 2889,
+          "startChar": 19,
+          "endChar": 21
+        },
+        {
+          "word": "كود",
+          "startMs": 2889,
+          "endMs": 3414,
+          "startChar": 22,
+          "endChar": 25
+        },
+        {
+          "word": "AI",
+          "startMs": 3414,
+          "endMs": 3808,
+          "startChar": 26,
+          "endChar": 28
+        },
+        {
+          "word": "عن",
+          "startMs": 3808,
+          "endMs": 4202,
+          "startChar": 29,
+          "endChar": 31
+        },
+        {
+          "word": "مكان",
+          "startMs": 4202,
+          "endMs": 4859,
+          "startChar": 32,
+          "endChar": 36
+        },
+        {
+          "word": "الحساب",
+          "startMs": 4859,
+          "endMs": 5779,
+          "startChar": 37,
+          "endChar": 43
+        },
+        {
+          "word": "والتحقق؛",
+          "startMs": 5779,
+          "endMs": 6961,
+          "startChar": 44,
+          "endChar": 52
+        },
+        {
+          "word": "إن",
+          "startMs": 6961,
+          "endMs": 7355,
+          "startChar": 53,
+          "endChar": 55
+        },
+        {
+          "word": "كان",
+          "startMs": 7355,
+          "endMs": 7880,
+          "startChar": 56,
+          "endChar": 59
+        },
+        {
+          "word": "في",
+          "startMs": 7880,
+          "endMs": 8274,
+          "startChar": 60,
+          "endChar": 62
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 8274,
+          "endMs": 9325,
+          "startChar": 63,
+          "endChar": 70
+        },
+        {
+          "word": "فقط",
+          "startMs": 9325,
+          "endMs": 9850,
+          "startChar": 71,
+          "endChar": 74
+        },
+        {
+          "word": "فاطلب",
+          "startMs": 9850,
+          "endMs": 10638,
+          "startChar": 75,
+          "endChar": 80
+        },
+        {
+          "word": "نقله",
+          "startMs": 10638,
+          "endMs": 11295,
+          "startChar": 81,
+          "endChar": 85
+        },
+        {
+          "word": "إلى",
+          "startMs": 11295,
+          "endMs": 11820,
+          "startChar": 86,
+          "endChar": 89
+        },
+        {
+          "word": "الخادم،",
+          "startMs": 11820,
+          "endMs": 12871,
+          "startChar": 90,
+          "endChar": 97
+        },
+        {
+          "word": "وإن",
+          "startMs": 12871,
+          "endMs": 13396,
+          "startChar": 98,
+          "endChar": 101
+        },
+        {
+          "word": "غاب",
+          "startMs": 13396,
+          "endMs": 13921,
+          "startChar": 102,
+          "endChar": 105
+        },
+        {
+          "word": "التحقق",
+          "startMs": 13921,
+          "endMs": 14841,
+          "startChar": 106,
+          "endChar": 112
+        },
+        {
+          "word": "من",
+          "startMs": 14841,
+          "endMs": 15235,
+          "startChar": 113,
+          "endChar": 115
+        },
+        {
+          "word": "الهوية",
+          "startMs": 15235,
+          "endMs": 16155,
+          "startChar": 116,
+          "endChar": 122
+        },
+        {
+          "word": "والصلاحية",
+          "startMs": 16155,
+          "endMs": 17469,
+          "startChar": 123,
+          "endChar": 132
+        },
+        {
+          "word": "فالطلب",
+          "startMs": 17469,
+          "endMs": 18389,
+          "startChar": 133,
+          "endChar": 139
+        },
+        {
+          "word": "ناقص",
+          "startMs": 18389,
+          "endMs": 19046,
+          "startChar": 140,
+          "endChar": 144
+        },
+        {
+          "word": "مهما",
+          "startMs": 19046,
+          "endMs": 19703,
+          "startChar": 145,
+          "endChar": 149
+        },
+        {
+          "word": "بدت",
+          "startMs": 19703,
+          "endMs": 20228,
+          "startChar": 150,
+          "endChar": 153
+        },
+        {
+          "word": "الشاشة",
+          "startMs": 20228,
+          "endMs": 21148,
+          "startChar": 154,
+          "endChar": 160
+        },
+        {
+          "word": "جميلة.",
+          "startMs": 21148,
+          "endMs": 22068,
+          "startChar": 161,
+          "endChar": 167
+        }
+      ]
+    },
+    {
+      "cardId": "s5-step0",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s5-step0.mp3",
+      "sha256": "74ede78cb838ad9948227962e1aa77d42d7609d7f33e330e0e9b0f5b2d2e28fd",
+      "sizeBytes": 129792,
+      "durationMs": 16224,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "حساب",
+          "startMs": 0,
+          "endMs": 624,
+          "startChar": 0,
+          "endChar": 4
+        },
+        {
+          "word": "الخصم",
+          "startMs": 624,
+          "endMs": 1372,
+          "startChar": 5,
+          "endChar": 10
+        },
+        {
+          "word": "أو",
+          "startMs": 1372,
+          "endMs": 1746,
+          "startChar": 11,
+          "endChar": 13
+        },
+        {
+          "word": "التحقق",
+          "startMs": 1746,
+          "endMs": 2619,
+          "startChar": 14,
+          "endChar": 20
+        },
+        {
+          "word": "من",
+          "startMs": 2619,
+          "endMs": 2993,
+          "startChar": 21,
+          "endChar": 23
+        },
+        {
+          "word": "الصلاحية",
+          "startMs": 2993,
+          "endMs": 4116,
+          "startChar": 24,
+          "endChar": 32
+        },
+        {
+          "word": "في",
+          "startMs": 4116,
+          "endMs": 4490,
+          "startChar": 33,
+          "endChar": 35
+        },
+        {
+          "word": "المتصفح",
+          "startMs": 4490,
+          "endMs": 5488,
+          "startChar": 36,
+          "endChar": 43
+        },
+        {
+          "word": "وحده.",
+          "startMs": 5488,
+          "endMs": 6236,
+          "startChar": 44,
+          "endChar": 49
+        },
+        {
+          "word": "كل",
+          "startMs": 6236,
+          "endMs": 6610,
+          "startChar": 50,
+          "endChar": 52
+        },
+        {
+          "word": "ما",
+          "startMs": 6610,
+          "endMs": 6984,
+          "startChar": 53,
+          "endChar": 55
+        },
+        {
+          "word": "في",
+          "startMs": 6984,
+          "endMs": 7358,
+          "startChar": 56,
+          "endChar": 58
+        },
+        {
+          "word": "جهاز",
+          "startMs": 7358,
+          "endMs": 7982,
+          "startChar": 59,
+          "endChar": 63
+        },
+        {
+          "word": "المستخدم",
+          "startMs": 7982,
+          "endMs": 9105,
+          "startChar": 64,
+          "endChar": 72
+        },
+        {
+          "word": "قابل",
+          "startMs": 9105,
+          "endMs": 9729,
+          "startChar": 73,
+          "endChar": 77
+        },
+        {
+          "word": "للتعديل،",
+          "startMs": 9729,
+          "endMs": 10852,
+          "startChar": 78,
+          "endChar": 86
+        },
+        {
+          "word": "فيجب",
+          "startMs": 10852,
+          "endMs": 11476,
+          "startChar": 87,
+          "endChar": 91
+        },
+        {
+          "word": "أن",
+          "startMs": 11476,
+          "endMs": 11850,
+          "startChar": 92,
+          "endChar": 94
+        },
+        {
+          "word": "يعيد",
+          "startMs": 11850,
+          "endMs": 12474,
+          "startChar": 95,
+          "endChar": 99
+        },
+        {
+          "word": "الخادم",
+          "startMs": 12474,
+          "endMs": 13347,
+          "startChar": 100,
+          "endChar": 106
+        },
+        {
+          "word": "التحقق",
+          "startMs": 13347,
+          "endMs": 14220,
+          "startChar": 107,
+          "endChar": 113
+        },
+        {
+          "word": "والحساب",
+          "startMs": 14220,
+          "endMs": 15218,
+          "startChar": 114,
+          "endChar": 121
+        },
+        {
+          "word": "دائمًا.",
+          "startMs": 15218,
+          "endMs": 16216,
+          "startChar": 122,
+          "endChar": 129
+        }
+      ]
+    },
+    {
+      "cardId": "s5-step1",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s5-step1.mp3",
+      "sha256": "7085fa09437d06aab6c2a43e761190dae311d2004a0453980b8d0d820a3e1632",
+      "sizeBytes": 113280,
+      "durationMs": 14160,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "إخفاء",
+          "startMs": 0,
+          "endMs": 772,
+          "startChar": 0,
+          "endChar": 5
+        },
+        {
+          "word": "زر",
+          "startMs": 772,
+          "endMs": 1158,
+          "startChar": 6,
+          "endChar": 8
+        },
+        {
+          "word": "«حذف»",
+          "startMs": 1158,
+          "endMs": 1930,
+          "startChar": 9,
+          "endChar": 14
+        },
+        {
+          "word": "عن",
+          "startMs": 1930,
+          "endMs": 2316,
+          "startChar": 15,
+          "endChar": 17
+        },
+        {
+          "word": "غير",
+          "startMs": 2316,
+          "endMs": 2830,
+          "startChar": 18,
+          "endChar": 21
+        },
+        {
+          "word": "المشرفين",
+          "startMs": 2830,
+          "endMs": 3988,
+          "startChar": 22,
+          "endChar": 30
+        },
+        {
+          "word": "دون",
+          "startMs": 3988,
+          "endMs": 4502,
+          "startChar": 31,
+          "endChar": 34
+        },
+        {
+          "word": "أن",
+          "startMs": 4502,
+          "endMs": 4888,
+          "startChar": 35,
+          "endChar": 37
+        },
+        {
+          "word": "يرفض",
+          "startMs": 4888,
+          "endMs": 5531,
+          "startChar": 38,
+          "endChar": 42
+        },
+        {
+          "word": "الخادم",
+          "startMs": 5531,
+          "endMs": 6432,
+          "startChar": 43,
+          "endChar": 49
+        },
+        {
+          "word": "طلب",
+          "startMs": 6432,
+          "endMs": 6946,
+          "startChar": 50,
+          "endChar": 53
+        },
+        {
+          "word": "الحذف",
+          "startMs": 6946,
+          "endMs": 7718,
+          "startChar": 54,
+          "endChar": 59
+        },
+        {
+          "word": "نفسه.",
+          "startMs": 7718,
+          "endMs": 8490,
+          "startChar": 60,
+          "endChar": 65
+        },
+        {
+          "word": "الإخفاء",
+          "startMs": 8490,
+          "endMs": 9519,
+          "startChar": 66,
+          "endChar": 73
+        },
+        {
+          "word": "تجميل،",
+          "startMs": 9519,
+          "endMs": 10420,
+          "startChar": 74,
+          "endChar": 80
+        },
+        {
+          "word": "والرفض",
+          "startMs": 10420,
+          "endMs": 11321,
+          "startChar": 81,
+          "endChar": 87
+        },
+        {
+          "word": "في",
+          "startMs": 11321,
+          "endMs": 11707,
+          "startChar": 88,
+          "endChar": 90
+        },
+        {
+          "word": "الخادم",
+          "startMs": 11707,
+          "endMs": 12608,
+          "startChar": 91,
+          "endChar": 97
+        },
+        {
+          "word": "هو",
+          "startMs": 12608,
+          "endMs": 12994,
+          "startChar": 98,
+          "endChar": 100
+        },
+        {
+          "word": "الحماية.",
+          "startMs": 12994,
+          "endMs": 14152,
+          "startChar": 101,
+          "endChar": 109
+        }
+      ]
+    },
+    {
+      "cardId": "s5-step2",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s5-step2.mp3",
+      "sha256": "aaccf42231e0a02bae3f953c14f57c15b3a2f7b9b5988f21cb4779bdba8f15e4",
+      "sizeBytes": 117504,
+      "durationMs": 14688,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "وضع",
+          "startMs": 0,
+          "endMs": 544,
+          "startChar": 0,
+          "endChar": 3
+        },
+        {
+          "word": "مفتاح",
+          "startMs": 544,
+          "endMs": 1360,
+          "startChar": 4,
+          "endChar": 9
+        },
+        {
+          "word": "API",
+          "startMs": 1360,
+          "endMs": 1904,
+          "startChar": 10,
+          "endChar": 13
+        },
+        {
+          "word": "خاص",
+          "startMs": 1904,
+          "endMs": 2448,
+          "startChar": 14,
+          "endChar": 17
+        },
+        {
+          "word": "داخل",
+          "startMs": 2448,
+          "endMs": 3128,
+          "startChar": 18,
+          "endChar": 22
+        },
+        {
+          "word": "JavaScript",
+          "startMs": 3128,
+          "endMs": 4624,
+          "startChar": 23,
+          "endChar": 33
+        },
+        {
+          "word": "المرسل",
+          "startMs": 4624,
+          "endMs": 5576,
+          "startChar": 34,
+          "endChar": 40
+        },
+        {
+          "word": "للمتصفح.",
+          "startMs": 5576,
+          "endMs": 6800,
+          "startChar": 41,
+          "endChar": 49
+        },
+        {
+          "word": "أي",
+          "startMs": 6800,
+          "endMs": 7208,
+          "startChar": 50,
+          "endChar": 52
+        },
+        {
+          "word": "زائر",
+          "startMs": 7208,
+          "endMs": 7888,
+          "startChar": 53,
+          "endChar": 57
+        },
+        {
+          "word": "يقرأه؛",
+          "startMs": 7888,
+          "endMs": 8840,
+          "startChar": 58,
+          "endChar": 64
+        },
+        {
+          "word": "الأسرار",
+          "startMs": 8840,
+          "endMs": 9928,
+          "startChar": 65,
+          "endChar": 72
+        },
+        {
+          "word": "تعيش",
+          "startMs": 9928,
+          "endMs": 10608,
+          "startChar": 73,
+          "endChar": 77
+        },
+        {
+          "word": "في",
+          "startMs": 10608,
+          "endMs": 11016,
+          "startChar": 78,
+          "endChar": 80
+        },
+        {
+          "word": "الخادم",
+          "startMs": 11016,
+          "endMs": 11968,
+          "startChar": 81,
+          "endChar": 87
+        },
+        {
+          "word": "ومتغيرات",
+          "startMs": 11968,
+          "endMs": 13192,
+          "startChar": 88,
+          "endChar": 96
+        },
+        {
+          "word": "بيئته",
+          "startMs": 13192,
+          "endMs": 14008,
+          "startChar": 97,
+          "endChar": 102
+        },
+        {
+          "word": "فقط.",
+          "startMs": 14008,
+          "endMs": 14688,
+          "startChar": 103,
+          "endChar": 107
+        }
+      ]
+    },
+    {
+      "cardId": "s5-step3",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s5-step3.mp3",
+      "sha256": "b2851ca099e657cd0197e5fb6080482dfff71b24374abca31ab299cce2304244",
+      "sizeBytes": 107904,
+      "durationMs": 13488,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "قبول",
+          "startMs": 0,
+          "endMs": 607,
+          "startChar": 0,
+          "endChar": 4
+        },
+        {
+          "word": "السعر",
+          "startMs": 607,
+          "endMs": 1336,
+          "startChar": 5,
+          "endChar": 10
+        },
+        {
+          "word": "أو",
+          "startMs": 1336,
+          "endMs": 1700,
+          "startChar": 11,
+          "endChar": 13
+        },
+        {
+          "word": "معرف",
+          "startMs": 1700,
+          "endMs": 2307,
+          "startChar": 14,
+          "endChar": 18
+        },
+        {
+          "word": "مستخدم",
+          "startMs": 2307,
+          "endMs": 3157,
+          "startChar": 19,
+          "endChar": 25
+        },
+        {
+          "word": "آخر",
+          "startMs": 3157,
+          "endMs": 3643,
+          "startChar": 26,
+          "endChar": 29
+        },
+        {
+          "word": "من",
+          "startMs": 3643,
+          "endMs": 4007,
+          "startChar": 30,
+          "endChar": 32
+        },
+        {
+          "word": "جسم",
+          "startMs": 4007,
+          "endMs": 4493,
+          "startChar": 33,
+          "endChar": 36
+        },
+        {
+          "word": "الطلب",
+          "startMs": 4493,
+          "endMs": 5222,
+          "startChar": 37,
+          "endChar": 42
+        },
+        {
+          "word": "دون",
+          "startMs": 5222,
+          "endMs": 5708,
+          "startChar": 43,
+          "endChar": 46
+        },
+        {
+          "word": "تحقق.",
+          "startMs": 5708,
+          "endMs": 6437,
+          "startChar": 47,
+          "endChar": 52
+        },
+        {
+          "word": "عامل",
+          "startMs": 6437,
+          "endMs": 7044,
+          "startChar": 53,
+          "endChar": 57
+        },
+        {
+          "word": "كل",
+          "startMs": 7044,
+          "endMs": 7408,
+          "startChar": 58,
+          "endChar": 60
+        },
+        {
+          "word": "ما",
+          "startMs": 7408,
+          "endMs": 7772,
+          "startChar": 61,
+          "endChar": 63
+        },
+        {
+          "word": "يصل",
+          "startMs": 7772,
+          "endMs": 8258,
+          "startChar": 64,
+          "endChar": 67
+        },
+        {
+          "word": "من",
+          "startMs": 8258,
+          "endMs": 8622,
+          "startChar": 68,
+          "endChar": 70
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 8622,
+          "endMs": 9594,
+          "startChar": 71,
+          "endChar": 78
+        },
+        {
+          "word": "كادعاء",
+          "startMs": 9594,
+          "endMs": 10444,
+          "startChar": 79,
+          "endChar": 85
+        },
+        {
+          "word": "يحتاج",
+          "startMs": 10444,
+          "endMs": 11173,
+          "startChar": 86,
+          "endChar": 91
+        },
+        {
+          "word": "إثباتًا",
+          "startMs": 11173,
+          "endMs": 12145,
+          "startChar": 92,
+          "endChar": 99
+        },
+        {
+          "word": "في",
+          "startMs": 12145,
+          "endMs": 12509,
+          "startChar": 100,
+          "endChar": 102
+        },
+        {
+          "word": "الخادم.",
+          "startMs": 12509,
+          "endMs": 13481,
+          "startChar": 103,
+          "endChar": 110
+        }
+      ]
+    },
+    {
+      "cardId": "s5-note",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s5-note.mp3",
+      "sha256": "291207d1da0a98bbe9e08965865cc4e131746e3fa39cb4c6272bd672450cb72a",
+      "sizeBytes": 161280,
+      "durationMs": 20160,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "في",
+          "startMs": 0,
+          "endMs": 397,
+          "startChar": 0,
+          "endChar": 2
+        },
+        {
+          "word": "الدرس",
+          "startMs": 397,
+          "endMs": 1192,
+          "startChar": 3,
+          "endChar": 8
+        },
+        {
+          "word": "22",
+          "startMs": 1192,
+          "endMs": 1589,
+          "startChar": 9,
+          "endChar": 11
+        },
+        {
+          "word": "القادم",
+          "startMs": 1589,
+          "endMs": 2517,
+          "startChar": 12,
+          "endChar": 18
+        },
+        {
+          "word": "ننزل",
+          "startMs": 2517,
+          "endMs": 3180,
+          "startChar": 19,
+          "endChar": 23
+        },
+        {
+          "word": "إلى",
+          "startMs": 3180,
+          "endMs": 3710,
+          "startChar": 24,
+          "endChar": 27
+        },
+        {
+          "word": "الطبقة",
+          "startMs": 3710,
+          "endMs": 4638,
+          "startChar": 28,
+          "endChar": 34
+        },
+        {
+          "word": "الأولى",
+          "startMs": 4638,
+          "endMs": 5566,
+          "startChar": 35,
+          "endChar": 41
+        },
+        {
+          "word": "عمليًا:",
+          "startMs": 5566,
+          "endMs": 6627,
+          "startChar": 42,
+          "endChar": 49
+        },
+        {
+          "word": "HTML",
+          "startMs": 6627,
+          "endMs": 7290,
+          "startChar": 50,
+          "endChar": 54
+        },
+        {
+          "word": "وهيكل",
+          "startMs": 7290,
+          "endMs": 8085,
+          "startChar": 55,
+          "endChar": 60
+        },
+        {
+          "word": "الصفحة",
+          "startMs": 8085,
+          "endMs": 9013,
+          "startChar": 61,
+          "endChar": 67
+        },
+        {
+          "word": "الدلالي،",
+          "startMs": 9013,
+          "endMs": 10206,
+          "startChar": 68,
+          "endChar": 76
+        },
+        {
+          "word": "وكيف",
+          "startMs": 10206,
+          "endMs": 10869,
+          "startChar": 77,
+          "endChar": 81
+        },
+        {
+          "word": "تبني",
+          "startMs": 10869,
+          "endMs": 11532,
+          "startChar": 82,
+          "endChar": 86
+        },
+        {
+          "word": "صفحة",
+          "startMs": 11532,
+          "endMs": 12195,
+          "startChar": 87,
+          "endChar": 91
+        },
+        {
+          "word": "تفهمها",
+          "startMs": 12195,
+          "endMs": 13123,
+          "startChar": 92,
+          "endChar": 98
+        },
+        {
+          "word": "المتصفحات",
+          "startMs": 13123,
+          "endMs": 14449,
+          "startChar": 99,
+          "endChar": 108
+        },
+        {
+          "word": "وقارئات",
+          "startMs": 14449,
+          "endMs": 15510,
+          "startChar": 109,
+          "endChar": 116
+        },
+        {
+          "word": "الشاشة",
+          "startMs": 15510,
+          "endMs": 16438,
+          "startChar": 117,
+          "endChar": 123
+        },
+        {
+          "word": "ومحركات",
+          "startMs": 16438,
+          "endMs": 17499,
+          "startChar": 124,
+          "endChar": 131
+        },
+        {
+          "word": "البحث",
+          "startMs": 17499,
+          "endMs": 18294,
+          "startChar": 132,
+          "endChar": 137
+        },
+        {
+          "word": "لا",
+          "startMs": 18294,
+          "endMs": 18691,
+          "startChar": 138,
+          "endChar": 140
+        },
+        {
+          "word": "العين",
+          "startMs": 18691,
+          "endMs": 19486,
+          "startChar": 141,
+          "endChar": 146
+        },
+        {
+          "word": "فقط.",
+          "startMs": 19486,
+          "endMs": 20149,
+          "startChar": 147,
+          "endChar": 151
+        }
+      ]
+    },
+    {
+      "cardId": "s6-p0",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s6-p0.mp3",
+      "sha256": "7ec9562772a1efe1c02a14f110b6dc1faeda04e15759a99939dcaedf3acafa08",
+      "sizeBytes": 337344,
+      "durationMs": 42168,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "الخلاصة:",
+          "startMs": 0,
+          "endMs": 1236,
+          "startChar": 0,
+          "endChar": 8
+        },
+        {
+          "word": "أي",
+          "startMs": 1236,
+          "endMs": 1648,
+          "startChar": 9,
+          "endChar": 11
+        },
+        {
+          "word": "تطبيق",
+          "startMs": 1648,
+          "endMs": 2472,
+          "startChar": 12,
+          "endChar": 17
+        },
+        {
+          "word": "ثلاث",
+          "startMs": 2472,
+          "endMs": 3158,
+          "startChar": 18,
+          "endChar": 22
+        },
+        {
+          "word": "طبقات",
+          "startMs": 3158,
+          "endMs": 3982,
+          "startChar": 23,
+          "endChar": 28
+        },
+        {
+          "word": "—",
+          "startMs": 3982,
+          "endMs": 4256,
+          "startChar": 29,
+          "endChar": 30
+        },
+        {
+          "word": "واجهة",
+          "startMs": 4256,
+          "endMs": 5080,
+          "startChar": 31,
+          "endChar": 36
+        },
+        {
+          "word": "تعرض",
+          "startMs": 5080,
+          "endMs": 5766,
+          "startChar": 37,
+          "endChar": 41
+        },
+        {
+          "word": "وتتفاعل",
+          "startMs": 5766,
+          "endMs": 6864,
+          "startChar": 42,
+          "endChar": 49
+        },
+        {
+          "word": "على",
+          "startMs": 6864,
+          "endMs": 7413,
+          "startChar": 50,
+          "endChar": 53
+        },
+        {
+          "word": "جهاز",
+          "startMs": 7413,
+          "endMs": 8099,
+          "startChar": 54,
+          "endChar": 58
+        },
+        {
+          "word": "المستخدم،",
+          "startMs": 8099,
+          "endMs": 9472,
+          "startChar": 59,
+          "endChar": 68
+        },
+        {
+          "word": "وخادم",
+          "startMs": 9472,
+          "endMs": 10296,
+          "startChar": 69,
+          "endChar": 74
+        },
+        {
+          "word": "يتحقق",
+          "startMs": 10296,
+          "endMs": 11120,
+          "startChar": 75,
+          "endChar": 80
+        },
+        {
+          "word": "ويحسب",
+          "startMs": 11120,
+          "endMs": 11944,
+          "startChar": 81,
+          "endChar": 86
+        },
+        {
+          "word": "ويقرر،",
+          "startMs": 11944,
+          "endMs": 12905,
+          "startChar": 87,
+          "endChar": 93
+        },
+        {
+          "word": "وقاعدة",
+          "startMs": 12905,
+          "endMs": 13866,
+          "startChar": 94,
+          "endChar": 100
+        },
+        {
+          "word": "بيانات",
+          "startMs": 13866,
+          "endMs": 14827,
+          "startChar": 101,
+          "endChar": 107
+        },
+        {
+          "word": "تحفظ",
+          "startMs": 14827,
+          "endMs": 15513,
+          "startChar": 108,
+          "endChar": 112
+        },
+        {
+          "word": "الدائم.",
+          "startMs": 15513,
+          "endMs": 16611,
+          "startChar": 113,
+          "endChar": 120
+        },
+        {
+          "word": "الطلب",
+          "startMs": 16611,
+          "endMs": 17435,
+          "startChar": 121,
+          "endChar": 126
+        },
+        {
+          "word": "يسافر",
+          "startMs": 17435,
+          "endMs": 18259,
+          "startChar": 127,
+          "endChar": 132
+        },
+        {
+          "word": "من",
+          "startMs": 18259,
+          "endMs": 18671,
+          "startChar": 133,
+          "endChar": 135
+        },
+        {
+          "word": "ضغطة",
+          "startMs": 18671,
+          "endMs": 19357,
+          "startChar": 136,
+          "endChar": 140
+        },
+        {
+          "word": "زر",
+          "startMs": 19357,
+          "endMs": 19769,
+          "startChar": 141,
+          "endChar": 143
+        },
+        {
+          "word": "عبر",
+          "startMs": 19769,
+          "endMs": 20318,
+          "startChar": 144,
+          "endChar": 147
+        },
+        {
+          "word": "HTTP",
+          "startMs": 20318,
+          "endMs": 21004,
+          "startChar": 148,
+          "endChar": 152
+        },
+        {
+          "word": "إلى",
+          "startMs": 21004,
+          "endMs": 21553,
+          "startChar": 153,
+          "endChar": 156
+        },
+        {
+          "word": "الخادم",
+          "startMs": 21553,
+          "endMs": 22514,
+          "startChar": 157,
+          "endChar": 163
+        },
+        {
+          "word": "ثم",
+          "startMs": 22514,
+          "endMs": 22926,
+          "startChar": 164,
+          "endChar": 166
+        },
+        {
+          "word": "قاعدة",
+          "startMs": 22926,
+          "endMs": 23750,
+          "startChar": 167,
+          "endChar": 172
+        },
+        {
+          "word": "البيانات",
+          "startMs": 23750,
+          "endMs": 24986,
+          "startChar": 173,
+          "endChar": 181
+        },
+        {
+          "word": "ويعود",
+          "startMs": 24986,
+          "endMs": 25810,
+          "startChar": 182,
+          "endChar": 187
+        },
+        {
+          "word": "استجابة",
+          "startMs": 25810,
+          "endMs": 26908,
+          "startChar": 188,
+          "endChar": 195
+        },
+        {
+          "word": "تعرضها",
+          "startMs": 26908,
+          "endMs": 27869,
+          "startChar": 196,
+          "endChar": 202
+        },
+        {
+          "word": "الواجهة.",
+          "startMs": 27869,
+          "endMs": 29105,
+          "startChar": 203,
+          "endChar": 211
+        },
+        {
+          "word": "والبيانات",
+          "startMs": 29105,
+          "endMs": 30478,
+          "startChar": 212,
+          "endChar": 221
+        },
+        {
+          "word": "والصلاحيات",
+          "startMs": 30478,
+          "endMs": 31988,
+          "startChar": 222,
+          "endChar": 232
+        },
+        {
+          "word": "والأسرار",
+          "startMs": 31988,
+          "endMs": 33224,
+          "startChar": 233,
+          "endChar": 241
+        },
+        {
+          "word": "تعيش",
+          "startMs": 33224,
+          "endMs": 33910,
+          "startChar": 242,
+          "endChar": 246
+        },
+        {
+          "word": "في",
+          "startMs": 33910,
+          "endMs": 34322,
+          "startChar": 247,
+          "endChar": 249
+        },
+        {
+          "word": "الخادم",
+          "startMs": 34322,
+          "endMs": 35283,
+          "startChar": 250,
+          "endChar": 256
+        },
+        {
+          "word": "وقاعدة",
+          "startMs": 35283,
+          "endMs": 36244,
+          "startChar": 257,
+          "endChar": 263
+        },
+        {
+          "word": "البيانات،",
+          "startMs": 36244,
+          "endMs": 37617,
+          "startChar": 264,
+          "endChar": 273
+        },
+        {
+          "word": "لأن",
+          "startMs": 37617,
+          "endMs": 38166,
+          "startChar": 274,
+          "endChar": 277
+        },
+        {
+          "word": "الواجهة",
+          "startMs": 38166,
+          "endMs": 39264,
+          "startChar": 278,
+          "endChar": 285
+        },
+        {
+          "word": "بيئة",
+          "startMs": 39264,
+          "endMs": 39950,
+          "startChar": 286,
+          "endChar": 290
+        },
+        {
+          "word": "لا",
+          "startMs": 39950,
+          "endMs": 40362,
+          "startChar": 291,
+          "endChar": 293
+        },
+        {
+          "word": "تسيطر",
+          "startMs": 40362,
+          "endMs": 41186,
+          "startChar": 294,
+          "endChar": 299
+        },
+        {
+          "word": "عليها.",
+          "startMs": 41186,
+          "endMs": 42147,
+          "startChar": 300,
+          "endChar": 306
+        }
+      ]
+    },
+    {
+      "cardId": "s6-p1",
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/audio/lesson-21/s6-p1.mp3",
+      "sha256": "a257512d16f9fceed68951df9396df61a4195a89068921dec3e64eaf277bc4b3",
+      "sizeBytes": 470592,
+      "durationMs": 58824,
+      "timingSource": "estimated",
+      "wordTimings": [
+        {
+          "word": "مصادر",
+          "startMs": 0,
+          "endMs": 1256,
+          "startChar": 0,
+          "endChar": 5
+        },
+        {
+          "word": "موثّقة",
+          "startMs": 1256,
+          "endMs": 2721,
+          "startChar": 6,
+          "endChar": 12
+        },
+        {
+          "word": "(تاريخ",
+          "startMs": 2721,
+          "endMs": 4186,
+          "startChar": 13,
+          "endChar": 19
+        },
+        {
+          "word": "الاطلاع:",
+          "startMs": 4186,
+          "endMs": 6070,
+          "startChar": 20,
+          "endChar": 28
+        },
+        {
+          "word": "2026-12-31):",
+          "startMs": 6070,
+          "endMs": 8791,
+          "startChar": 29,
+          "endChar": 41
+        },
+        {
+          "word": "توثيق",
+          "startMs": 8791,
+          "endMs": 10047,
+          "startChar": 42,
+          "endChar": 47
+        },
+        {
+          "word": "MDN",
+          "startMs": 10047,
+          "endMs": 10884,
+          "startChar": 48,
+          "endChar": 51
+        },
+        {
+          "word": "عن",
+          "startMs": 10884,
+          "endMs": 11512,
+          "startChar": 52,
+          "endChar": 54
+        },
+        {
+          "word": "نظرة",
+          "startMs": 11512,
+          "endMs": 12558,
+          "startChar": 55,
+          "endChar": 59
+        },
+        {
+          "word": "عامة",
+          "startMs": 12558,
+          "endMs": 13604,
+          "startChar": 60,
+          "endChar": 64
+        },
+        {
+          "word": "على",
+          "startMs": 13604,
+          "endMs": 14441,
+          "startChar": 65,
+          "endChar": 68
+        },
+        {
+          "word": "HTTP",
+          "startMs": 14441,
+          "endMs": 15487,
+          "startChar": 69,
+          "endChar": 73
+        },
+        {
+          "word": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+          "startMs": 15487,
+          "endMs": 27837,
+          "startChar": 74,
+          "endChar": 132
+        },
+        {
+          "word": "وعن",
+          "startMs": 27837,
+          "endMs": 28674,
+          "startChar": 133,
+          "endChar": 136
+        },
+        {
+          "word": "استخدام",
+          "startMs": 28674,
+          "endMs": 30348,
+          "startChar": 137,
+          "endChar": 144
+        },
+        {
+          "word": "Fetch",
+          "startMs": 30348,
+          "endMs": 31604,
+          "startChar": 145,
+          "endChar": 150
+        },
+        {
+          "word": "لإرسال",
+          "startMs": 31604,
+          "endMs": 33069,
+          "startChar": 151,
+          "endChar": 157
+        },
+        {
+          "word": "الطلبات",
+          "startMs": 33069,
+          "endMs": 34743,
+          "startChar": 158,
+          "endChar": 165
+        },
+        {
+          "word": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+          "startMs": 34743,
+          "endMs": 49606,
+          "startChar": 166,
+          "endChar": 236
+        },
+        {
+          "word": "—",
+          "startMs": 49606,
+          "endMs": 50024,
+          "startChar": 237,
+          "endChar": 238
+        },
+        {
+          "word": "والدرس",
+          "startMs": 50024,
+          "endMs": 51489,
+          "startChar": 239,
+          "endChar": 245
+        },
+        {
+          "word": "22",
+          "startMs": 51489,
+          "endMs": 52117,
+          "startChar": 246,
+          "endChar": 248
+        },
+        {
+          "word": "يشرح",
+          "startMs": 52117,
+          "endMs": 53163,
+          "startChar": 249,
+          "endChar": 253
+        },
+        {
+          "word": "HTML",
+          "startMs": 53163,
+          "endMs": 54209,
+          "startChar": 254,
+          "endChar": 258
+        },
+        {
+          "word": "وهيكل",
+          "startMs": 54209,
+          "endMs": 55465,
+          "startChar": 259,
+          "endChar": 264
+        },
+        {
+          "word": "الصفحة",
+          "startMs": 55465,
+          "endMs": 56930,
+          "startChar": 265,
+          "endChar": 271
+        },
+        {
+          "word": "الدلالي.",
+          "startMs": 56930,
+          "endMs": 58814,
+          "startChar": 272,
+          "endChar": 280
+        }
+      ]
+    }
+  ],
+  "video": {
+    "title": "شرح مرئي HD: تشريح أي تطبيق: الواجهة والخادم وقاعدة البيانات",
+    "channelName": "MDN Web Docs · MDN Web Docs",
+    "sources": [
+      {
+        "title": "An overview of HTTP",
+        "channel": "MDN Web Docs",
+        "monogram": "MDN",
+        "color": "#2563EB",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+        "role": "كيف تتحدث الواجهة مع الخادم عبر الطلب والاستجابة"
+      },
+      {
+        "title": "Using the Fetch API",
+        "channel": "MDN Web Docs",
+        "monogram": "MDN",
+        "color": "#7C3AED",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+        "role": "إرسال الطلبات من الواجهة وقراءة الاستجابات"
+      }
+    ],
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-21.mp4",
+    "sha256": "4cb24790e550ed15acd52faddf05ffeed002ac49a5a9a603280d8e108277ee94",
+    "sizeBytes": 9419755,
+    "durationSeconds": 259,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos-pro/lesson-21-poster.jpg",
+    "note": "فيديو الدرس الاحترافي المجمّع (259 ثانية، 1280×720 HD، 30fps، صوت عربي عصبي موحّد المستوى، مقاطع تعليمية منظّمة مع شارات المصادر 3 ثوانٍ وشرح الكود سطرًا بسطر وخريطة المراجعة)، ويتوفر بجانبه فيديو الموشن المختصر في motion_video."
+  },
+  "motion_video": {
+    "title": "ملخص موشن: تشريح أي تطبيق: الواجهة والخادم وقاعدة البيانات",
+    "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-21.mp4",
+    "sha256": "5ae061cf9b8d38366b4d3f280b7c73db496af408b33e6010d61238b709c7aefa",
+    "sizeBytes": 3401233,
+    "durationSeconds": 55,
+    "posterUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/videos/lesson-21-poster.jpg"
+  }
+}
