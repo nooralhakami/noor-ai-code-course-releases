@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "domainsVersion": 1,
+  "domainsVersion": 3,
   "updatedAt": "2027-01-02",
   "defaultDomainId": "programming",
   "domains": [
@@ -32,21 +32,6 @@
       "catalogAsset": "curriculum_ai_188.json",
       "catalogUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/ai/catalog.json",
       "manifestUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/ai/manifest.json",
-      "legacyUnprefixedStorage": false
-    },
-    {
-      "id": "safety",
-      "title": "السلامة المهنية",
-      "subtitle": "بنية جاهزة لاستقبال المراحل والدروس الذرية عبر المزامنة",
-      "iconKey": "safety",
-      "accentHex": "#059669",
-      "totalStages": 0,
-      "totalLessons": 0,
-      "availableLessons": 0,
-      "status": "ready",
-      "catalogAsset": "curriculum_safety.json",
-      "catalogUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/safety/catalog.json",
-      "manifestUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/safety/manifest.json",
       "legacyUnprefixedStorage": false
     }
   ]
