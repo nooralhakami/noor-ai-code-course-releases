@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-16",
+  "order": 16,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 16",
+  "title": "لماذا لا يخمن الحاسوب قصدك؟",
+  "subtitle": "ينفذ التعليمات كما كتبتها تمامًا، ولا يملأ الخطوات المفقودة",
+  "goal": "فهم لماذا لا يخمن الحاسوب قصدك: لأنه لا يفهم المعاني ولا يملأ الثغرات كالبشر، بل ينفذ التعليمات بدقة كما كتبتها وبناء على القواعد المحددة له، فإذا كانت مبهمة أو ناقصة توقف أو عمل عملًا خاطئًا.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "لماذا لا يخمن الحاسوب قصدك",
+      "paragraphs": [
+        "الحاسوب سريع جدًا لكنه لا يفهم قصدك كما يفهمه الإنسان وينفذ التعليمات كما كتبتها تمامًا، فالبشر يفكرون ويدركون المعاني ويملأون الثغرات بشكل طبيعي أما الحواسيب فلا تفكر بهذه الطريقة وقوتها من تنفيذها الدقيق للتعليمات ولا تستطيع ملء الخطوات المفقودة، فإذا كانت التعليمات مبهمة أو غير مكتملة أو غير واضحة فالحاسوب لا يخمن بل يتوقف أو يقوم بعمل خاطئ، لأنه ينفذ بناء على القواعد المحددة له ولا يغير التعليمات من نفسه."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الحاسوب سريع جدًا لكنه لا يفهم قصدك كما يفهمه الإنسان، وينفذ التعليمات كما كتبتها تمامًا.",
+        "البشر يدركون المعاني ويملأون الثغرات بشكل طبيعي، أما الحواسيب فلا تفكر بهذه الطريقة.",
+        "قوة الحاسوب من تنفيذه الدقيق للتعليمات، وهو لا يستطيع ملء الخطوات المفقودة.",
+        "إذا كانت التعليمات مبهمة أو غير مكتملة أو غير واضحة فالحاسوب لا يخمن: يتوقف أو يقوم بعمل خاطئ، لأنه ينفذ بناء على القواعد المحددة له ولا يغير التعليمات من نفسه."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "لماذا لا يخمن الحاسوب قصدك؟",
+      "options": [
+        "لأنه لا يفهم المعاني ولا يملأ الثغرات، بل ينفذ التعليمات كما كتبتها.",
+        "لأنه بطيء.",
+        "لأنه يرفض العمل."
+      ],
+      "correctIndex": 0,
+      "explanation": "الحاسوب ينفذ التعليمات بدقة كما كتبتها ولا يفهم قصدك كالإنسان."
+    },
+    {
+      "id": 2,
+      "question": "ماذا يحدث إذا كانت التعليمات مبهمة أو ناقصة؟",
+      "options": [
+        "يخمن الباقي صحيحًا دائمًا.",
+        "يتوقف أو يقوم بعمل خاطئ.",
+        "يفهم قصدك وحده."
+      ],
+      "correctIndex": 1,
+      "explanation": "الحاسوب لا يخمن، فالتعليمات المبهمة أو الناقصة توقفه أو تجعله يعمل عملًا خاطئًا."
+    },
+    {
+      "id": 3,
+      "question": "من أين تأتي قوة الحاسوب؟",
+      "options": [
+        "من فهمه العالم مثلنا.",
+        "من تنفيذه الدقيق للتعليمات.",
+        "من ملئه الخطوات المفقودة."
+      ],
+      "correctIndex": 1,
+      "explanation": "قوة الحاسوب في تنفيذه الدقيق للتعليمات، لا في فهم العالم مثلنا."
+    }
+  ],
+  "video": {
+    "title": "لماذا لا يخمن الحاسوب قصدك؟",
+    "url": "https://drive.google.com/uc?export=download&id=1tFJ5YY5p3fQpdXpC3e3onPWF9NsXthPz",
+    "sha256": "c8657921e59cb65a1963a047938fddb9bce847ef849aa899165abf89ae49ea9e",
+    "sizeBytes": 8148941,
+    "durationSeconds": 84,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 16 (84 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الحاسوب",
+        "startMs": 0,
+        "endMs": 1714,
+        "startChar": 0,
+        "endChar": 7
+      },
+      {
+        "word": "سريع",
+        "startMs": 1714,
+        "endMs": 2694,
+        "startChar": 8,
+        "endChar": 12
+      },
+      {
+        "word": "جدًا",
+        "startMs": 2694,
+        "endMs": 3673,
+        "startChar": 13,
+        "endChar": 17
+      },
+      {
+        "word": "لكنه",
+        "startMs": 3673,
+        "endMs": 4653,
+        "startChar": 18,
+        "endChar": 22
+      },
+      {
+        "word": "لا",
+        "startMs": 4653,
+        "endMs": 5143,
+        "startChar": 23,
+        "endChar": 25
+      },
+      {
+        "word": "يفهم",
+        "startMs": 5143,
+        "endMs": 6122,
+        "startChar": 26,
+        "endChar": 30
+      },
+      {
+        "word": "قصدك",
+        "startMs": 6122,
+        "endMs": 7102,
+        "startChar": 31,
+        "endChar": 35
+      },
+      {
+        "word": "كما",
+        "startMs": 7102,
+        "endMs": 7837,
+        "startChar": 36,
+        "endChar": 39
+      },
+      {
+        "word": "يفهمه",
+        "startMs": 7837,
+        "endMs": 9061,
+        "startChar": 40,
+        "endChar": 45
+      },
+      {
+        "word": "الإنسان",
+        "startMs": 9061,
+        "endMs": 10776,
+        "startChar": 46,
+        "endChar": 53
+      },
+      {
+        "word": "وينفذ",
+        "startMs": 10776,
+        "endMs": 12000,
+        "startChar": 54,
+        "endChar": 59
+      },
+      {
+        "word": "التعليمات",
+        "startMs": 12000,
+        "endMs": 14204,
+        "startChar": 60,
+        "endChar": 69
+      },
+      {
+        "word": "كما",
+        "startMs": 14204,
+        "endMs": 14939,
+        "startChar": 70,
+        "endChar": 73
+      },
+      {
+        "word": "كتبتها",
+        "startMs": 14939,
+        "endMs": 16408,
+        "startChar": 74,
+        "endChar": 80
+      },
+      {
+        "word": "تمامًا،",
+        "startMs": 16408,
+        "endMs": 18122,
+        "startChar": 81,
+        "endChar": 88
+      },
+      {
+        "word": "فالبشر",
+        "startMs": 18122,
+        "endMs": 19592,
+        "startChar": 89,
+        "endChar": 95
+      },
+      {
+        "word": "يفكرون",
+        "startMs": 19592,
+        "endMs": 21061,
+        "startChar": 96,
+        "endChar": 102
+      },
+      {
+        "word": "ويدركون",
+        "startMs": 21061,
+        "endMs": 22776,
+        "startChar": 103,
+        "endChar": 110
+      },
+      {
+        "word": "المعاني",
+        "startMs": 22776,
+        "endMs": 24490,
+        "startChar": 111,
+        "endChar": 118
+      },
+      {
+        "word": "ويملأون",
+        "startMs": 24490,
+        "endMs": 26204,
+        "startChar": 119,
+        "endChar": 126
+      },
+      {
+        "word": "الثغرات",
+        "startMs": 26204,
+        "endMs": 27918,
+        "startChar": 127,
+        "endChar": 134
+      },
+      {
+        "word": "بشكل",
+        "startMs": 27918,
+        "endMs": 28898,
+        "startChar": 135,
+        "endChar": 139
+      },
+      {
+        "word": "طبيعي",
+        "startMs": 28898,
+        "endMs": 30122,
+        "startChar": 140,
+        "endChar": 145
+      },
+      {
+        "word": "أما",
+        "startMs": 30122,
+        "endMs": 30857,
+        "startChar": 146,
+        "endChar": 149
+      },
+      {
+        "word": "الحواسيب",
+        "startMs": 30857,
+        "endMs": 32816,
+        "startChar": 150,
+        "endChar": 158
+      },
+      {
+        "word": "فلا",
+        "startMs": 32816,
+        "endMs": 33551,
+        "startChar": 159,
+        "endChar": 162
+      },
+      {
+        "word": "تفكر",
+        "startMs": 33551,
+        "endMs": 34531,
+        "startChar": 163,
+        "endChar": 167
+      },
+      {
+        "word": "بهذه",
+        "startMs": 34531,
+        "endMs": 35510,
+        "startChar": 168,
+        "endChar": 172
+      },
+      {
+        "word": "الطريقة",
+        "startMs": 35510,
+        "endMs": 37224,
+        "startChar": 173,
+        "endChar": 180
+      },
+      {
+        "word": "وقوتها",
+        "startMs": 37224,
+        "endMs": 38694,
+        "startChar": 181,
+        "endChar": 187
+      },
+      {
+        "word": "من",
+        "startMs": 38694,
+        "endMs": 39184,
+        "startChar": 188,
+        "endChar": 190
+      },
+      {
+        "word": "تنفيذها",
+        "startMs": 39184,
+        "endMs": 40898,
+        "startChar": 191,
+        "endChar": 198
+      },
+      {
+        "word": "الدقيق",
+        "startMs": 40898,
+        "endMs": 42367,
+        "startChar": 199,
+        "endChar": 205
+      },
+      {
+        "word": "للتعليمات",
+        "startMs": 42367,
+        "endMs": 44571,
+        "startChar": 206,
+        "endChar": 215
+      },
+      {
+        "word": "ولا",
+        "startMs": 44571,
+        "endMs": 45306,
+        "startChar": 216,
+        "endChar": 219
+      },
+      {
+        "word": "تستطيع",
+        "startMs": 45306,
+        "endMs": 46776,
+        "startChar": 220,
+        "endChar": 226
+      },
+      {
+        "word": "ملء",
+        "startMs": 46776,
+        "endMs": 47510,
+        "startChar": 227,
+        "endChar": 230
+      },
+      {
+        "word": "الخطوات",
+        "startMs": 47510,
+        "endMs": 49224,
+        "startChar": 231,
+        "endChar": 238
+      },
+      {
+        "word": "المفقودة،",
+        "startMs": 49224,
+        "endMs": 51429,
+        "startChar": 239,
+        "endChar": 248
+      },
+      {
+        "word": "فإذا",
+        "startMs": 51429,
+        "endMs": 52408,
+        "startChar": 249,
+        "endChar": 253
+      },
+      {
+        "word": "كانت",
+        "startMs": 52408,
+        "endMs": 53388,
+        "startChar": 254,
+        "endChar": 258
+      },
+      {
+        "word": "التعليمات",
+        "startMs": 53388,
+        "endMs": 55592,
+        "startChar": 259,
+        "endChar": 268
+      },
+      {
+        "word": "مبهمة",
+        "startMs": 55592,
+        "endMs": 56816,
+        "startChar": 269,
+        "endChar": 274
+      },
+      {
+        "word": "أو",
+        "startMs": 56816,
+        "endMs": 57306,
+        "startChar": 275,
+        "endChar": 277
+      },
+      {
+        "word": "غير",
+        "startMs": 57306,
+        "endMs": 58041,
+        "startChar": 278,
+        "endChar": 281
+      },
+      {
+        "word": "مكتملة",
+        "startMs": 58041,
+        "endMs": 59510,
+        "startChar": 282,
+        "endChar": 288
+      },
+      {
+        "word": "أو",
+        "startMs": 59510,
+        "endMs": 60000,
+        "startChar": 289,
+        "endChar": 291
+      },
+      {
+        "word": "غير",
+        "startMs": 60000,
+        "endMs": 60735,
+        "startChar": 292,
+        "endChar": 295
+      },
+      {
+        "word": "واضحة",
+        "startMs": 60735,
+        "endMs": 61959,
+        "startChar": 296,
+        "endChar": 301
+      },
+      {
+        "word": "فالحاسوب",
+        "startMs": 61959,
+        "endMs": 63918,
+        "startChar": 302,
+        "endChar": 310
+      },
+      {
+        "word": "لا",
+        "startMs": 63918,
+        "endMs": 64408,
+        "startChar": 311,
+        "endChar": 313
+      },
+      {
+        "word": "يخمن",
+        "startMs": 64408,
+        "endMs": 65388,
+        "startChar": 314,
+        "endChar": 318
+      },
+      {
+        "word": "بل",
+        "startMs": 65388,
+        "endMs": 65878,
+        "startChar": 319,
+        "endChar": 321
+      },
+      {
+        "word": "يتوقف",
+        "startMs": 65878,
+        "endMs": 67102,
+        "startChar": 322,
+        "endChar": 327
+      },
+      {
+        "word": "أو",
+        "startMs": 67102,
+        "endMs": 67592,
+        "startChar": 328,
+        "endChar": 330
+      },
+      {
+        "word": "يقوم",
+        "startMs": 67592,
+        "endMs": 68571,
+        "startChar": 331,
+        "endChar": 335
+      },
+      {
+        "word": "بعمل",
+        "startMs": 68571,
+        "endMs": 69551,
+        "startChar": 336,
+        "endChar": 340
+      },
+      {
+        "word": "خاطئ،",
+        "startMs": 69551,
+        "endMs": 70776,
+        "startChar": 341,
+        "endChar": 346
+      },
+      {
+        "word": "لأنه",
+        "startMs": 70776,
+        "endMs": 71755,
+        "startChar": 347,
+        "endChar": 351
+      },
+      {
+        "word": "ينفذ",
+        "startMs": 71755,
+        "endMs": 72735,
+        "startChar": 352,
+        "endChar": 356
+      },
+      {
+        "word": "بناء",
+        "startMs": 72735,
+        "endMs": 73714,
+        "startChar": 357,
+        "endChar": 361
+      },
+      {
+        "word": "على",
+        "startMs": 73714,
+        "endMs": 74449,
+        "startChar": 362,
+        "endChar": 365
+      },
+      {
+        "word": "القواعد",
+        "startMs": 74449,
+        "endMs": 76163,
+        "startChar": 366,
+        "endChar": 373
+      },
+      {
+        "word": "المحددة",
+        "startMs": 76163,
+        "endMs": 77878,
+        "startChar": 374,
+        "endChar": 381
+      },
+      {
+        "word": "له",
+        "startMs": 77878,
+        "endMs": 78367,
+        "startChar": 382,
+        "endChar": 384
+      },
+      {
+        "word": "ولا",
+        "startMs": 78367,
+        "endMs": 79102,
+        "startChar": 385,
+        "endChar": 388
+      },
+      {
+        "word": "يغير",
+        "startMs": 79102,
+        "endMs": 80082,
+        "startChar": 389,
+        "endChar": 393
+      },
+      {
+        "word": "التعليمات",
+        "startMs": 80082,
+        "endMs": 82286,
+        "startChar": 394,
+        "endChar": 403
+      },
+      {
+        "word": "من",
+        "startMs": 82286,
+        "endMs": 82776,
+        "startChar": 404,
+        "endChar": 406
+      },
+      {
+        "word": "نفسه.",
+        "startMs": 82776,
+        "endMs": 84000,
+        "startChar": 407,
+        "endChar": 412
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

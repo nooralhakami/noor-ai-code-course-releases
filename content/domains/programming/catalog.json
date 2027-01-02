@@ -1,10 +1,10 @@
 {
- "contentVersion": 23,
+ "contentVersion": 24,
  "updatedAt": "2027-01-02",
  "title": "كورس الكود وAI — الدروس الصغيرة",
  "totalStages": 14,
  "totalLessons": 567,
- "availableLessons": 15,
+ "availableLessons": 16,
  "stages": [
   {
    "stage": 1,
@@ -294,7 +294,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "لماذا لا يخمن الحاسوب قصدك؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-16.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1tFJ5YY5p3fQpdXpC3e3onPWF9NsXthPz",
+   "sizeBytes": 8148941,
+   "durationSec": 84,
+   "summary": "الحاسوب سريع جدًا لكنه لا يفهم قصدك كما يفهمه الإنسان وينفذ التعليمات كما كتبتها تمامًا، فالبشر يفكرون ويدركون المعاني ويملأون الثغرات بشكل طبيعي أما الحواسيب فلا تفكر بهذه الطريقة وقوتها من تنفيذها الدقيق للتعليمات ولا تستطيع ملء الخطوات المفقودة، فإذا كانت التعليمات مبهمة أو غير مكتملة أو غير واضحة فالحاسوب لا يخمن بل يتوقف أو يقوم بعمل خاطئ، لأنه ينفذ بناء على القواعد المحددة له ولا يغير التعليمات من نفسه.",
+   "sha256": "c8657921e59cb65a1963a047938fddb9bce847ef849aa899165abf89ae49ea9e"
   },
   {
    "id": "lesson-017",

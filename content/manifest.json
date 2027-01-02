@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 23,
+  "contentVersion": 24,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -375,6 +375,31 @@
         "sizeBytes": 9284691,
         "durationSeconds": 90,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 15 (90 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-16",
+      "order": 16,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "لماذا لا يخمن الحاسوب قصدك؟",
+      "subtitle": "ينفذ التعليمات كما كتبتها تمامًا، ولا يملأ الخطوات المفقودة",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-16.json",
+      "sha256": "d2fe02cf12a08b0b9a0ca5cc5a84aed48506453b976bc503416f418a9b8584b4",
+      "sizeBytes": 14927,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 8148941,
+      "video": {
+        "title": "لماذا لا يخمن الحاسوب قصدك؟",
+        "url": "https://drive.google.com/uc?export=download&id=1tFJ5YY5p3fQpdXpC3e3onPWF9NsXthPz",
+        "sha256": "c8657921e59cb65a1963a047938fddb9bce847ef849aa899165abf89ae49ea9e",
+        "sizeBytes": 8148941,
+        "durationSeconds": 84,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 16 (84 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }
