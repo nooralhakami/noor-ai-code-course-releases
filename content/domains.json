@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "domainsVersion": 4,
+  "domainsVersion": 5,
   "updatedAt": "2027-01-02",
   "defaultDomainId": "programming",
+  "masterAccessPolicy": {
+    "freeLessonsCount": 7,
+    "lockAfterLesson": 7,
+    "scope": "all_domains",
+    "verificationScheme": "pbkdf2-hmac-sha256",
+    "iterations": 100000,
+    "saltHex": "4e034ffb4da9617090afb8cebe971807",
+    "codeHashHex": "48386dde97f34c9929d2201817a05a7042b4e0a8d9dff540d83d3dae9e12b898"
+  },
   "domains": [
     {
       "id": "programming",
