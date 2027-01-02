@@ -1,0 +1,4666 @@
+{
+ "contentVersion": 8,
+ "updatedAt": "2027-01-02",
+ "title": "كورس الكود وAI — الدروس الصغيرة",
+ "totalStages": 14,
+ "totalLessons": 567,
+ "availableLessons": 8,
+ "stages": [
+  {
+   "stage": 1,
+   "title": "التفكير الحاسوبي وما قبل الكود",
+   "lessonCount": 30
+  },
+  {
+   "stage": 2,
+   "title": "بيئة العمل وتشغيل أول سطر كود",
+   "lessonCount": 26
+  },
+  {
+   "stage": 3,
+   "title": "البيانات والمتغيرات والعمليات الأساسية",
+   "lessonCount": 42
+  },
+  {
+   "stage": 4,
+   "title": "التحكم في التدفق واتخاذ القرار",
+   "lessonCount": 38
+  },
+  {
+   "stage": 5,
+   "title": "تنظيم الكود والدوال",
+   "lessonCount": 35
+  },
+  {
+   "stage": 6,
+   "title": "هياكل البيانات الأساسية",
+   "lessonCount": 48
+  },
+  {
+   "stage": 7,
+   "title": "الملفات والأخطاء وتصحيح الكود",
+   "lessonCount": 35
+  },
+  {
+   "stage": 8,
+   "title": "البرمجة كائنية التوجه (OOP)",
+   "lessonCount": 38
+  },
+  {
+   "stage": 9,
+   "title": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "lessonCount": 36
+  },
+  {
+   "stage": 10,
+   "title": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "lessonCount": 55
+  },
+  {
+   "stage": 11,
+   "title": "قواعد البيانات (SQL & Data Storage)",
+   "lessonCount": 42
+  },
+  {
+   "stage": 12,
+   "title": "الخوارزميات وهياكل البيانات المتقدمة",
+   "lessonCount": 54
+  },
+  {
+   "stage": 13,
+   "title": "الاختبار والأمن وجودة البرمجيات",
+   "lessonCount": 38
+  },
+  {
+   "stage": 14,
+   "title": "النشر والتشغيل والتوسع التخصصي",
+   "lessonCount": 50
+  }
+ ],
+ "lessons": [
+  {
+   "id": "lesson-001",
+   "order": 1,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هي البرمجة؟",
+   "status": "available",
+   "videoFile": "lesson-01.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1TQOwnEapqxisM4Tb6VV4oqsHNgOgKTNd",
+   "sizeBytes": 22952607,
+   "durationSec": 99,
+   "summary": "البرمجة إعطاء الحاسوب أوامر واضحة لتنفيذ مهمة محددة، والحاسوب لا يتصرف وحده بل ينتظر تعليمات دقيقة لكل خطوة، وتراها حولك في كل برمجيات ونظام تشغيل تستخدمه.",
+   "sha256": "c2f499b09cca8cbb33762be77d13c6eef7049f45121ed7e00be897ea81e571da"
+  },
+  {
+   "id": "lesson-002",
+   "order": 2,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هو البرنامج الحاسوبي؟",
+   "status": "available",
+   "videoFile": "lesson-02.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1kW6r3mEifnEAEWG3umuLQHTxeOpG3uMJ",
+   "sizeBytes": 5355143,
+   "durationSec": 66,
+   "summary": "البرنامج أداة داخل الحاسوب تعطيه وظيفة ينفذها، وهو تعليمات وبيانات تخبر الجهاز كيف يعمل، ويظهر على الشاشة ولا يلمس كالمتصفح.",
+   "sha256": "a9ae1de24c5aded118e172d3a278e1b8ad3588f01fdf2b988a2c993085d3d1e7"
+  },
+  {
+   "id": "lesson-003",
+   "order": 3,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هي المدخلات والمخرجات في أي برنامج؟",
+   "status": "available",
+   "videoFile": "lesson-03.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1ffiq9MFp2crpt0eH87rEyONB4nenwfs2",
+   "sizeBytes": 14201424,
+   "durationSec": 128,
+   "summary": "كل برنامج يأخذ مدخلات ثم يعالجها ليخرج نتيجة هي الهدف، والمدخلات تأتي من المستخدم أو الإنترنت أو ملف، وبوحدات إدخال وإخراج كلوحة المفاتيح والشاشة.",
+   "sha256": "3461b048086b38d8b20e2cff038872cb5fca48e56a1eec1898feed24afee8e08"
+  },
+  {
+   "id": "lesson-004",
+   "order": 4,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "كيف يفهم الحاسوب الأوامر؟ (الصفر والواحد)",
+   "status": "available",
+   "videoFile": "lesson-04.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1PsYs5fTRgyURWnY_O9YOuCVG1vcPt3VL",
+   "sizeBytes": 22546857,
+   "durationSec": 197,
+   "summary": "الحاسوب يفهم الأوامر بالصفر والواحد لأن الترانزستور له حالتان تشغيل وإيقاف، وبالخانات الثنائية تمثل أعداد أكبر، والبت أصغر وحدة بيانات و8 بتات بايت واحد بـ256 قيمة.",
+   "sha256": "6e3f2e8af845cd594f3b57dcb740480e482a52e1c0262022f81019a1b31396fd"
+  },
+  {
+   "id": "lesson-005",
+   "order": 5,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هي لغة البرمجة؟",
+   "status": "available",
+   "videoFile": "lesson-05.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=19t7qgu-EtdKWuf77fybj3hXuOvk6gJfF",
+   "sizeBytes": 3360252,
+   "durationSec": 61,
+   "summary": "لغة البرمجة وسيط تواصل بين المبرمج والحاسوب، وأداة لكتابة البرنامج بمجموعة قواعد وقوانين وطريقة كتابة معينة، وهي الوسيط الذي يوصل التعليمات لا التعليمات نفسها.",
+   "sha256": "60367a58a980165761d485a6936faffbd9f162d8c3a4d399c28bbb498158b5bc"
+  },
+  {
+   "id": "lesson-006",
+   "order": 6,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هو الكود المصدري؟",
+   "status": "available",
+   "videoFile": "lesson-06.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1hLzVw2P7UbkNWMQ66TWbID0ip1xxbAQv",
+   "sizeBytes": 7164020,
+   "durationSec": 48,
+   "summary": "الكود المصدري هو كلمات لغة البرمجة التي نخاطب بها الحاسوب، النص الأصلي الذي يكتبه المبرمج بلغة برمجة معينة، مثل سطر يعرض جملة على الشاشة.",
+   "sha256": "fccc686aab3abf7c743aaa65a979622902d7e79c444c9fcaf85b51c90086968e"
+  },
+  {
+   "id": "lesson-007",
+   "order": 7,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "كيف يتحول الكود إلى لغة الآلة؟ (المصرف والمفسر)",
+   "status": "available",
+   "videoFile": "lesson-07.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1-0Crz0rMeQCfNWZUjk5TjvtmDxfV8bC2",
+   "sizeBytes": 33040263,
+   "durationSec": 208,
+   "summary": "الترجمة جسر بين لغة المبرمج ولغة الآلة، وثلاث طرق كاملة للتحويل: الترجمة والتفسير والمختلط بالكود الانتقالي، والمفسر سطرًا سطرًا حتى التنفيذ أو التوقف عند الخطأ.",
+   "sha256": "bbe408ba3124c329ab0343c63b8a3ff85fd5659d2e508b070cf191e59ce62cbb"
+  },
+  {
+   "id": "lesson-008",
+   "order": 8,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الفرق بين المصرف (Compiler) والمفسر (Interpreter)؟",
+   "status": "available",
+   "videoFile": "lesson-08.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1LMj7WHD6kAhs2ypW1uxq9MxRSY4zqmaR",
+   "sizeBytes": 10815939,
+   "durationSec": 199,
+   "summary": "المصرف يترجم الكود كاملًا دفعة واحدة وينشئ برنامجًا قابلًا للتنفيذ ولا ينفذ أصلًا إن وجد خطأ، والمفسر يترجم وينفذ سطرًا سطرًا ويتوقف عند الخطأ بعد تنفيذ الأسطر السابقة، مع مقارنة السرعة ووقت اكتشاف الخطأ والملف النهائي.",
+   "sha256": "ce85e72a92fb67b4f28bf97f272fb174380f54173bdefd557968b8390271efc5"
+  },
+  {
+   "id": "lesson-009",
+   "order": 9,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هي الخوارزمية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-010",
+   "order": 10,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هو الكود الزائف (Pseudocode)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-011",
+   "order": 11,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "لماذا توجد لغات برمجة كثيرة بدل لغة واحدة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-012",
+   "order": 12,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الفرق بين اللغات عالية المستوى ومنخفضة المستوى؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-013",
+   "order": 13,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هو الخطأ البرمجي (Bug)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-014",
+   "order": 14,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الفرق بين النظام (OS) والبرنامج (Application)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-015",
+   "order": 15,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما هو محرر الأكواد (Code Editor)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-016",
+   "order": 16,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "لماذا لا يخمن الحاسوب قصدك؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-017",
+   "order": 17,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما المعالجة (المنطق) داخل البرنامج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-018",
+   "order": 18,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما البيانات المحفوظة في البرنامج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-019",
+   "order": 19,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-020",
+   "order": 20,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "كيف يخزن الحاسوب المعلومات في الذاكرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-021",
+   "order": 21,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الفرق بين الذاكرة المؤقتة والتخزين الدائم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-022",
+   "order": 22,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الملف؟ وكيف يميزه الحاسوب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-023",
+   "order": 23,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما المجلد؟ وكيف تنظم الملفات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-024",
+   "order": 24,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما امتداد الملف؟ ولماذا يهم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-025",
+   "order": 25,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "كيف يفكر المبرمج في حل مشكلة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-026",
+   "order": 26,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما تقسيم المشكلة إلى خطوات صغيرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-027",
+   "order": 27,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما المخطط الانسيابي (Flowchart)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-028",
+   "order": 28,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما الفرق بين التعليمات والبيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-029",
+   "order": 29,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما معنى أن الحاسوب سريع لكنه حرفي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-030",
+   "order": 30,
+   "stage": 1,
+   "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+   "title": "ما أول مهارة يحتاجها المبتدئ قبل كتابة الكود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-031",
+   "order": 31,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "لماذا نبدأ بلغة Python؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-032",
+   "order": 32,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تثبت Python على جهازك؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-033",
+   "order": 33,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تتحقق من إصدار Python؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-034",
+   "order": 34,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما الطرفية (Terminal)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-035",
+   "order": 35,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تفتح الطرفية وتنفذ أمرًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-036",
+   "order": 36,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما المسار الحالي في الطرفية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-037",
+   "order": 37,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تنتقل بين المجلدات في الطرفية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-038",
+   "order": 38,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تنشئ مجلد مشروع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-039",
+   "order": 39,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما ملف Python (السكربت .py)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-040",
+   "order": 40,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تنشئ أول ملف Python؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-041",
+   "order": 41,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما أمر الطباعة print؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-042",
+   "order": 42,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تشغل ملف Python؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-043",
+   "order": 43,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما الفرق بين التشغيل التفاعلي وتشغيل ملف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-044",
+   "order": 44,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف ينفذ Python السطر بعد السطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-045",
+   "order": 45,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما التعليق في الكود؟ ومتى يستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-046",
+   "order": 46,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما المسافة البادئة (Indentation)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-047",
+   "order": 47,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما الكتلة في الكود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-048",
+   "order": 48,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ماذا يحدث إذا نسيت المسافة البادئة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-049",
+   "order": 49,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تقرأ أول رسالة خطأ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-050",
+   "order": 50,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما محرر VS Code؟ ولماذا يستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-051",
+   "order": 51,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تفتح مشروعك في المحرر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-052",
+   "order": 52,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما الإضافة في المحرر؟ ومتى تحتاجها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-053",
+   "order": 53,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تحفظ ملفًا وتشغله من المحرر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-054",
+   "order": 54,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "ما البيئة الافتراضية (venv)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-055",
+   "order": 55,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "لماذا نعزل مكتبات كل مشروع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-056",
+   "order": 56,
+   "stage": 2,
+   "stageTitle": "بيئة العمل وتشغيل أول سطر كود",
+   "title": "كيف تنشئ بيئة افتراضية وتفعلها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-057",
+   "order": 57,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما المتغير؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-058",
+   "order": 58,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تختار اسم متغير واضحًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-059",
+   "order": 59,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما قواعد كتابة اسم المتغير؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-060",
+   "order": 60,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تسند قيمة إلى متغير؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-061",
+   "order": 61,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تغير قيمة متغير؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-062",
+   "order": 62,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما نوع البيانات؟ ولماذا لكل قيمة نوع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-063",
+   "order": 63,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما النص (str)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-064",
+   "order": 64,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما العدد الصحيح (int)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-065",
+   "order": 65,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما العدد العشري (float)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-066",
+   "order": 66,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما القيمة المنطقية (bool)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-067",
+   "order": 67,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما قيمة None؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-068",
+   "order": 68,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "لماذا \"2\" ليست 2؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-069",
+   "order": 69,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "لماذا مدخل المستخدم يصل نصًا دائمًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-070",
+   "order": 70,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما دالة input؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-071",
+   "order": 71,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ماذا يحدث عند جمع رقم مع نص؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-072",
+   "order": 72,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما التحويل بـ int()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-073",
+   "order": 73,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما التحويل بـ float()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-074",
+   "order": 74,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما التحويل بـ str()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-075",
+   "order": 75,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "متى يفشل التحويل؟ (ValueError)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-076",
+   "order": 76,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "لماذا النص \"False\" يعامل كقيمة صحيحة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-077",
+   "order": 77,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما العمليات الحسابية الأساسية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-078",
+   "order": 78,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما الفرق بين القسمة / والقسمة الصحيحة //؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-079",
+   "order": 79,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما باقي القسمة (%)؟ ومتى يستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-080",
+   "order": 80,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما الأس (**)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-081",
+   "order": 81,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما ترتيب تنفيذ العمليات الحسابية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-082",
+   "order": 82,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تجمع النصوص معًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-083",
+   "order": 83,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تكرر نصًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-084",
+   "order": 84,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما طول النص بـ len()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-085",
+   "order": 85,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "هل Note تساوي note؟ (حساسية الأحرف)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-086",
+   "order": 86,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما توحيد الأحرف بـ lower()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-087",
+   "order": 87,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما عامل in؟ هل الجزء موجود داخل النص؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-088",
+   "order": 88,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تقص جزءًا من نص؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-089",
+   "order": 89,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تستبدل كلمة داخل نص؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-090",
+   "order": 90,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما تنسيق النص بـ f-string؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-091",
+   "order": 91,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما الثابت؟ ولماذا لا تتغير قيمته؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-092",
+   "order": 92,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تتبادل قيم متغيرين؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-093",
+   "order": 93,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما الزيادة والنقصان المختصران (+= و -=)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-094",
+   "order": 94,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تقرأ قيمة متغير وتتتبع تغيرها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-095",
+   "order": 95,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما الفرق بين القيمة والمتغير الذي يحملها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-096",
+   "order": 96,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تسمي متغيرًا بلا التباس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-097",
+   "order": 97,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "ما أخطاء المتغيرات الشائعة عند المبتدئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-098",
+   "order": 98,
+   "stage": 3,
+   "stageTitle": "البيانات والمتغيرات والعمليات الأساسية",
+   "title": "كيف تتحقق من نوع قيمة بـ type()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-099",
+   "order": 99,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الشرط؟ كيف يختار البرنامج مساره؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-100",
+   "order": 100,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما if؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-101",
+   "order": 101,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما else؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-102",
+   "order": 102,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما elif؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-103",
+   "order": 103,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الفرق بين = و ==؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-104",
+   "order": 104,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما عوامل المقارنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-105",
+   "order": 105,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "هل الحد نفسه مسموح؟ (>= مقابل >)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-106",
+   "order": 106,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما and؟ متى يجب أن تتحقق الشروط كلها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-107",
+   "order": 107,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما or؟ متى يكفي شرط واحد؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-108",
+   "order": 108,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما not؟ كيف تعكس الشرط؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-109",
+   "order": 109,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الحالة الحدية؟ (الصفر والسالب والفراغ)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-110",
+   "order": 110,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "متى يكون الشرط خاطئًا رغم وجود قيمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-111",
+   "order": 111,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما strip() وفحص المسافات فقط؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-112",
+   "order": 112,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "لماذا ترتيب الشروط جزء من المنطق؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-113",
+   "order": 113,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما التداخل العميق في الشروط؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-114",
+   "order": 114,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما شرط الحماية المبكر (Guard Clause)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-115",
+   "order": 115,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الحلقة؟ لماذا نكرر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-116",
+   "order": 116,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما حلقة for؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-117",
+   "order": 117,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما حلقة while؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-118",
+   "order": 118,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "متى for ومتى while؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-119",
+   "order": 119,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما العداد؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-120",
+   "order": 120,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما شرط التوقف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-121",
+   "order": 121,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الحلقة اللانهائية؟ وكيف تحدث؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-122",
+   "order": 122,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ماذا يحدث بعد انتهاء الحلقة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-123",
+   "order": 123,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما break؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-124",
+   "order": 124,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "متى نوقف البحث فور إيجاد الهدف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-125",
+   "order": 125,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما continue؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-126",
+   "order": 126,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الفرق بين break و continue؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-127",
+   "order": 127,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما pass؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-128",
+   "order": 128,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "لماذا pass داخل دالة حذف خطر صامت؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-129",
+   "order": 129,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "لماذا continue قبل تحديث العداد تصنع حلقة لانهائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-130",
+   "order": 130,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما سقف المحاولات (max_retries)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-131",
+   "order": 131,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "لماذا ننتظر بين المحاولات؟ (backoff)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-132",
+   "order": 132,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "كيف تكرر على حروف نص؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-133",
+   "order": 133,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما range()؟ وكيف يولد الأرقام؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-134",
+   "order": 134,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "كيف تجمع أرقامًا داخل حلقة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-135",
+   "order": 135,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "كيف تعد العناصر المطابقة لشرط؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-136",
+   "order": 136,
+   "stage": 4,
+   "stageTitle": "التحكم في التدفق واتخاذ القرار",
+   "title": "ما الحلقة المتداخلة؟ ومتى تحتاجها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-137",
+   "order": 137,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الدالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-138",
+   "order": 138,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "لماذا نستخدم الدالة؟ (إعادة الاستخدام)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-139",
+   "order": 139,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما def؟ كيف تعرف الدالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-140",
+   "order": 140,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما المعامل الذي تستلمه الدالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-141",
+   "order": 141,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما استدعاء الدالة؟ ومتى يعمل جسمها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-142",
+   "order": 142,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما return؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-143",
+   "order": 143,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الفرق بين print و return؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-144",
+   "order": 144,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ماذا تعيد الدالة إذا نسيت return؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-145",
+   "order": 145,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "لماذا return ينهي الدالة فورًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-146",
+   "order": 146,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما عقد الدالة؟ (مدخل واضح ومخرج واضح)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-147",
+   "order": 147,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "لماذا مهمة واحدة لكل دالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-148",
+   "order": 148,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما حارس الفراغ داخل الدالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-149",
+   "order": 149,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما المعامل الافتراضي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-150",
+   "order": 150,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الوسيط المسمى عند الاستدعاء؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-151",
+   "order": 151,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تمرر أكثر من قيمة لدالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-152",
+   "order": 152,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تعيد الدالة أكثر من قيمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-153",
+   "order": 153,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما النطاق المحلي (Local Scope)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-154",
+   "order": 154,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما النطاق العام (Global Scope)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-155",
+   "order": 155,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "لماذا تغيير متغير عام داخل دالة خطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-156",
+   "order": 156,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الدالة النقية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-157",
+   "order": 157,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الأثر الجانبي للدالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-158",
+   "order": 158,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تسمي دالة باسم يصف عملها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-159",
+   "order": 159,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما توثيق الدالة (Docstring)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-160",
+   "order": 160,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تختبر دالة وحدها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-161",
+   "order": 161,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما تقسيم برنامج طويل إلى دوال؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-162",
+   "order": 162,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الوحدة (Module)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-163",
+   "order": 163,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تستورد وحدة جاهزة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-164",
+   "order": 164,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الفرق بين الاستيراد الكلي واستيراد اسم واحد؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-165",
+   "order": 165,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الحزمة (Package)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-166",
+   "order": 166,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما مدير الحزم pip؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-167",
+   "order": 167,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تثبت مكتبة بـ pip؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-168",
+   "order": 168,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما ملف requirements.txt؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-169",
+   "order": 169,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "كيف تقرأ توثيق مكتبة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-170",
+   "order": 170,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما الدالة المجهولة (lambda)؟ ومتى تناسب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-171",
+   "order": 171,
+   "stage": 5,
+   "stageTitle": "تنظيم الكود والدوال",
+   "title": "ما تمرير دالة إلى دالة أخرى؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-172",
+   "order": 172,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القائمة (List)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-173",
+   "order": 173,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما الفهرس؟ ولماذا يبدأ من صفر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-174",
+   "order": 174,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تقرأ عنصرًا من قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-175",
+   "order": 175,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما خطأ IndexError؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-176",
+   "order": 176,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تتحقق أن القائمة ليست فارغة قبل قراءة أول عنصر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-177",
+   "order": 177,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تضيف عنصرًا إلى قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-178",
+   "order": 178,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تحذف عنصرًا من قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-179",
+   "order": 179,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تعدل عنصرًا في قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-180",
+   "order": 180,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تعرف طول قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-181",
+   "order": 181,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تبحث عن عنصر في قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-182",
+   "order": 182,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف ترتب قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-183",
+   "order": 183,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تعكس ترتيب قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-184",
+   "order": 184,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تقص جزءًا من قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-185",
+   "order": 185,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تكرر على عناصر قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-186",
+   "order": 186,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القاموس (Dict)؟ (مفتاح وقيمة)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-187",
+   "order": 187,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تقرأ قيمة بمفتاحها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-188",
+   "order": 188,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما خطأ KeyError؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-189",
+   "order": 189,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القراءة الآمنة بـ .get()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-190",
+   "order": 190,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القيمة الاحتياطية في .get()؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-191",
+   "order": 191,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تضيف مفتاحًا جديدًا إلى قاموس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-192",
+   "order": 192,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تعدل قيمة في قاموس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-193",
+   "order": 193,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تحذف مفتاحًا من قاموس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-194",
+   "order": 194,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تكرر على مفاتيح قاموس وقيمه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-195",
+   "order": 195,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "متى List ومتى Dict؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-196",
+   "order": 196,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما المجموعة (Set)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-197",
+   "order": 197,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "متى تستخدم Set لمنع التكرار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-198",
+   "order": 198,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما الصف (Tuple)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-199",
+   "order": 199,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما الفرق بين List و Tuple؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-200",
+   "order": 200,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القائمة داخل قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-201",
+   "order": 201,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القاموس داخل قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-202",
+   "order": 202,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تمثل سجلًا واحدًا بقاموس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-203",
+   "order": 203,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تمثل مجموعة سجلات بقائمة قواميس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-204",
+   "order": 204,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما النسخ السطحي لقائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-205",
+   "order": 205,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "لماذا تعديل نسخة قد يعدل الأصل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-206",
+   "order": 206,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما القائمة الافتراضية المشتركة؟ (Mutable Default)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-207",
+   "order": 207,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "لماذا tags=None بدل tags=[]؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-208",
+   "order": 208,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "لماذا لا تعدل قائمة أثناء التكرار عليها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-209",
+   "order": 209,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تنسخ القائمة قبل التعديل أثناء التكرار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-210",
+   "order": 210,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما فهم القوائم (List Comprehension)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-211",
+   "order": 211,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف ترشح قائمة بشرط؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-212",
+   "order": 212,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تحول كل عنصر في قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-213",
+   "order": 213,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما الفرق بين الترتيب في المكان وإنشاء قائمة مرتبة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-214",
+   "order": 214,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تجمع قائمتين؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-215",
+   "order": 215,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تزيل التكرار من قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-216",
+   "order": 216,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تعد تكرار كل عنصر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-217",
+   "order": 217,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تجد أكبر عنصر وأصغره؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-218",
+   "order": 218,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "كيف تختار هيكل البيانات المناسب لمشكلتك؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-219",
+   "order": 219,
+   "stage": 6,
+   "stageTitle": "هياكل البيانات الأساسية",
+   "title": "ما أخطاء هياكل البيانات الشائعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-220",
+   "order": 220,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما الاستثناء (Exception)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-221",
+   "order": 221,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تقرأ رسالة خطأ TypeError؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-222",
+   "order": 222,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تقرأ تتبع الخطأ (Traceback)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-223",
+   "order": 223,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما try و except؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-224",
+   "order": 224,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "متى تمسك خطأ محددًا لا كل الأخطاء؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-225",
+   "order": 225,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما ابتلاع الخطأ بـ except: pass؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-226",
+   "order": 226,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما البديل الصريح؟ (NotImplementedError)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-227",
+   "order": 227,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف ترفع خطأ بنفسك بـ raise؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-228",
+   "order": 228,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما finally؟ ومتى يعمل دائمًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-229",
+   "order": 229,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تفتح ملفًا نصيًا للقراءة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-230",
+   "order": 230,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تقرأ ملفًا سطرًا سطرًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-231",
+   "order": 231,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تكتب في ملف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-232",
+   "order": 232,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما الفرق بين الكتابة والإلحاق في ملف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-233",
+   "order": 233,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "لماذا نغلق الملف؟ وما with؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-234",
+   "order": 234,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما ترميز UTF-8؟ ولماذا يهم العربية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-235",
+   "order": 235,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما مسار الملف المطلق والنسبي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-236",
+   "order": 236,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تتحقق أن ملفًا موجود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-237",
+   "order": 237,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما JSON؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-238",
+   "order": 238,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تحول قاموسًا إلى JSON؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-239",
+   "order": 239,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تقرأ JSON وتحوله إلى بيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-240",
+   "order": 240,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما CSV؟ وكيف تقرأه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-241",
+   "order": 241,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تسجل رسائل تتبع (Logging)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-242",
+   "order": 242,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما الفرق بين print للتصحيح و Logging؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-243",
+   "order": 243,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تعزل سبب خطأ بتجربة صغيرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-244",
+   "order": 244,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما نقطة التوقف (Breakpoint) في المصحح؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-245",
+   "order": 245,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تتتبع قيمة متغير خطوة خطوة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-246",
+   "order": 246,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما إعادة إنتاج الخطأ قبل إصلاحه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-247",
+   "order": 247,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "لماذا لا تصلح خطأ لم تفهم سببه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-248",
+   "order": 248,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تكتب رسالة خطأ واضحة للمستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-249",
+   "order": 249,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما التحقق من المدخلات قبل استخدامها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-250",
+   "order": 250,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تحفظ إعدادات برنامج في ملف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-251",
+   "order": 251,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما النسخ الاحتياطي لملف قبل تعديله؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-252",
+   "order": 252,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تتعامل مع ملف فارغ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-253",
+   "order": 253,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "كيف تتعامل مع سطر ناقص في ملف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-254",
+   "order": 254,
+   "stage": 7,
+   "stageTitle": "الملفات والأخطاء وتصحيح الكود",
+   "title": "ما أخطاء الملفات الشائعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-255",
+   "order": 255,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الكائن (Object)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-256",
+   "order": 256,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الصنف (Class)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-257",
+   "order": 257,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الفرق بين الصنف والكائن؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-258",
+   "order": 258,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تنشئ كائنًا من صنف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-259",
+   "order": 259,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما السمة (Attribute)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-260",
+   "order": 260,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الطريقة (Method)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-261",
+   "order": 261,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما المنشئ __init__؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-262",
+   "order": 262,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما self؟ ولماذا يظهر في الطرق؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-263",
+   "order": 263,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تمثل مستخدمًا بصنف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-264",
+   "order": 264,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تمثل منتجًا بصنف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-265",
+   "order": 265,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما التغليف (Encapsulation)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-266",
+   "order": 266,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "لماذا نخفي تفاصيل الكائن الداخلية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-267",
+   "order": 267,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الوراثة (Inheritance)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-268",
+   "order": 268,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "متى ترث ومتى تركب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-269",
+   "order": 269,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما تجاوز الطريقة في صنف وارث؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-270",
+   "order": 270,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما تعدد الأشكال (Polymorphism)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-271",
+   "order": 271,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الصنف المجرد؟ ومتى تحتاجه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-272",
+   "order": 272,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما واجهة الكائن التي يراها غيره؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-273",
+   "order": 273,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تتحقق من نوع كائن؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-274",
+   "order": 274,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما تمثيل الكائن نصيًا بـ __str__؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-275",
+   "order": 275,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما مقارنة كائنين بالتساوي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-276",
+   "order": 276,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما سمة الصنف مقابل سمة الكائن؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-277",
+   "order": 277,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما الطريقة الثابتة؟ ومتى تناسب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-278",
+   "order": 278,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما خاصية القراءة والكتابة (Property)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-279",
+   "order": 279,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تحمي قيمة من التعديل الخاطئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-280",
+   "order": 280,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما العلاقة بين كائنين؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-281",
+   "order": 281,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما قائمة كائنات؟ وكيف تبحث فيها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-282",
+   "order": 282,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تحول كائنًا إلى قاموس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-283",
+   "order": 283,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تنشئ كائنًا من قاموس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-284",
+   "order": 284,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما خطأ الاعتماد على حالة مشتركة بين الكائنات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-285",
+   "order": 285,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "متى يكون الصنف مبالغة وتكفي دالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-286",
+   "order": 286,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تقسم مسؤوليات الأصناف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-287",
+   "order": 287,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما مبدأ المسؤولية الواحدة للصنف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-288",
+   "order": 288,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تختبر صنفًا وحده؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-289",
+   "order": 289,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما أخطاء OOP الشائعة عند المبتدئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-290",
+   "order": 290,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "كيف تقرأ كودًا كائنيًا كتبه غيرك؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-291",
+   "order": 291,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "ما إعادة هيكلة كود إجرائي إلى أصناف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-292",
+   "order": 292,
+   "stage": 8,
+   "stageTitle": "البرمجة كائنية التوجه (OOP)",
+   "title": "متى تتوقف عن إضافة طبقات تجريد؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-293",
+   "order": 293,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما Git؟ ولماذا لا يكفي حفظ نسخ يدوية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-294",
+   "order": 294,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما المستودع (Repository)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-295",
+   "order": 295,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تهيئ مستودعًا جديدًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-296",
+   "order": 296,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما حالة الملفات في Git؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-297",
+   "order": 297,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما منطقة التجهيز (Staging)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-298",
+   "order": 298,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما الالتزام (Commit)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-299",
+   "order": 299,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تكتب رسالة التزام واضحة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-300",
+   "order": 300,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف ترى تاريخ الالتزامات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-301",
+   "order": 301,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف ترى الفرق قبل الالتزام؟ (Diff)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-302",
+   "order": 302,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما ملف .gitignore؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-303",
+   "order": 303,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "لماذا لا نرفع الأسرار إلى Git؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-304",
+   "order": 304,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما الفرع (Branch)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-305",
+   "order": 305,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تنشئ فرعًا وتبدل إليه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-306",
+   "order": 306,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما الدمج (Merge)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-307",
+   "order": 307,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما تعارض الدمج؟ وكيف يحل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-308",
+   "order": 308,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما GitHub؟ وما الفرق بينه وبين Git؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-309",
+   "order": 309,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تربط مستودعك المحلي بـ GitHub؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-310",
+   "order": 310,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما الدفع (Push) والسحب (Pull)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-311",
+   "order": 311,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تنسخ مستودعًا بـ Clone؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-312",
+   "order": 312,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما طلب السحب (Pull Request)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-313",
+   "order": 313,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تراجع تغييرات طلب سحب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-314",
+   "order": 314,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما تعليق المراجعة الجيد؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-315",
+   "order": 315,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما المشكلة (Issue)؟ وكيف تكتبها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-316",
+   "order": 316,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تتراجع عن تعديل لم يلتزم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-317",
+   "order": 317,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تتراجع عن التزام بأمان؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-318",
+   "order": 318,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما الوسم (Tag) والإصدار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-319",
+   "order": 319,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما التكامل المستمر (CI)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-320",
+   "order": 320,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما GitHub Actions؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-321",
+   "order": 321,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف يفشل فحص آلي في طلب سحب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-322",
+   "order": 322,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما حماية الفرع الرئيسي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-323",
+   "order": 323,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تعمل مع فريق على المستودع نفسه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-324",
+   "order": 324,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما اتفاقية تسمية الفروع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-325",
+   "order": 325,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف تحل تعارضًا دون فقدان عمل غيرك؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-326",
+   "order": 326,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما الفرق بين الدمج وإعادة الأساس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-327",
+   "order": 327,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "كيف توثق مشروعك في README؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-328",
+   "order": 328,
+   "stage": 9,
+   "stageTitle": "الأدوات الهندسية وإدارة النسخ (Git & GitHub)",
+   "title": "ما رخصة المشروع؟ ولماذا تذكر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-329",
+   "order": 329,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف يعمل الويب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-330",
+   "order": 330,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما المتصفح؟ وكيف يعرض صفحة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-331",
+   "order": 331,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما الخادم (Server)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-332",
+   "order": 332,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما العميل (Client)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-333",
+   "order": 333,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما عنوان URL؟ وما أجزاؤه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-334",
+   "order": 334,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما بروتوكول HTTP؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-335",
+   "order": 335,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما طلب HTTP واستجابته؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-336",
+   "order": 336,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما الفرق بين GET و POST؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-337",
+   "order": 337,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما رموز حالة HTTP؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-338",
+   "order": 338,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ماذا يعني 404؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-339",
+   "order": 339,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ماذا يعني 500؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-340",
+   "order": 340,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما HTML؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-341",
+   "order": 341,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما وسم HTML وعنصره؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-342",
+   "order": 342,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تبني صفحة HTML بسيطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-343",
+   "order": 343,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما CSS؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-344",
+   "order": 344,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تربط CSS بصفحة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-345",
+   "order": 345,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما المحدد في CSS؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-346",
+   "order": 346,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما نموذج الصندوق في CSS؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-347",
+   "order": 347,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف ترتب العناصر بـ Flexbox؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-348",
+   "order": 348,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف ترتب العناصر بـ Grid؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-349",
+   "order": 349,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما التصميم المتجاوب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-350",
+   "order": 350,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما JavaScript في المتصفح؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-351",
+   "order": 351,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما DOM؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-352",
+   "order": 352,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تختار عنصرًا من الصفحة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-353",
+   "order": 353,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تستجيب لنقرة زر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-354",
+   "order": 354,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تغير نص عنصر بالكود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-355",
+   "order": 355,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما الحالة في واجهة المستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-356",
+   "order": 356,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما المكون (Component)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-357",
+   "order": 357,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "لماذا نقسم الواجهة إلى مكونات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-358",
+   "order": 358,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما واجهة البرمجة API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-359",
+   "order": 359,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما REST؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-360",
+   "order": 360,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تطلب بيانات من API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-361",
+   "order": 361,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تقرأ استجابة JSON من API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-362",
+   "order": 362,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما مفتاح API؟ ولماذا يبقى سرًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-363",
+   "order": 363,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما المصادقة في طلبات API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-364",
+   "order": 364,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما حد المعدل (Rate Limit)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-365",
+   "order": 365,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تتعامل مع فشل طلب API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-366",
+   "order": 366,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما المهلة (Timeout) في الطلب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-367",
+   "order": 367,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما إعادة المحاولة الآمنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-368",
+   "order": 368,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما التخزين المؤقت (Cache) في الويب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-369",
+   "order": 369,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما ملف تعريف الارتباط (Cookie)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-370",
+   "order": 370,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما الجلسة (Session)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-371",
+   "order": 371,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما CORS؟ ولماذا يحجب المتصفح طلبًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-372",
+   "order": 372,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما HTTPS؟ ولماذا يشفر الاتصال؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-373",
+   "order": 373,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما اسم النطاق DNS؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-374",
+   "order": 374,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف ينشر موقع على الإنترنت؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-375",
+   "order": 375,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما الاستضافة الساكنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-376",
+   "order": 376,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما متغيرات البيئة في النشر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-377",
+   "order": 377,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تتحقق أن موقعك يعمل بعد النشر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-378",
+   "order": 378,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما أخطاء الويب الشائعة عند المبتدئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-379",
+   "order": 379,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تقرأ توثيق API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-380",
+   "order": 380,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تبني عميل API صغيرًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-381",
+   "order": 381,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما WebSocket؟ ومتى يختلف عن HTTP؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-382",
+   "order": 382,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "ما رفع ملف عبر الويب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-383",
+   "order": 383,
+   "stage": 10,
+   "stageTitle": "الويب والشبكات وواجهات البرمجة (Web & APIs)",
+   "title": "كيف تحمي نموذج إدخال من بيانات خاطئة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-384",
+   "order": 384,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما قاعدة البيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-385",
+   "order": 385,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "لماذا لا يكفي ملف نصي لحفظ البيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-386",
+   "order": 386,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما الجدول في قاعدة البيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-387",
+   "order": 387,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما الصف والعمود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-388",
+   "order": 388,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما المفتاح الأساسي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-389",
+   "order": 389,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما المفتاح الخارجي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-390",
+   "order": 390,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما SQL؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-391",
+   "order": 391,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تنشئ جدولًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-392",
+   "order": 392,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تدخل صفًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-393",
+   "order": 393,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تقرأ كل الصفوف بـ SELECT؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-394",
+   "order": 394,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف ترشح الصفوف بـ WHERE؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-395",
+   "order": 395,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف ترتب النتائج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-396",
+   "order": 396,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تحدد عدد النتائج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-397",
+   "order": 397,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تحدث صفًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-398",
+   "order": 398,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تحذف صفًا بأمان؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-399",
+   "order": 399,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "لماذا الحذف بلا WHERE خطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-400",
+   "order": 400,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما العلاقة بين جدولين؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-401",
+   "order": 401,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما الربط JOIN؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-402",
+   "order": 402,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما الفرق بين أنواع JOIN؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-403",
+   "order": 403,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تعد الصفوف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-404",
+   "order": 404,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تجمع القيم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-405",
+   "order": 405,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تجمع حسب فئة بـ GROUP BY؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-406",
+   "order": 406,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما الفهرس في قاعدة البيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-407",
+   "order": 407,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "متى يبطئ الفهرس الكتابة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-408",
+   "order": 408,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما المعاملة (Transaction)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-409",
+   "order": 409,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "لماذا تنجح المعاملة كلها أو تفشل كلها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-410",
+   "order": 410,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما SQLite؟ ومتى يناسب؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-411",
+   "order": 411,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تصل Python بقاعدة SQLite؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-412",
+   "order": 412,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تنفذ استعلامًا بمعاملات آمنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-413",
+   "order": 413,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما حقن SQL؟ وكيف يمنع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-414",
+   "order": 414,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما ترحيل قاعدة البيانات (Migration)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-415",
+   "order": 415,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تغير بنية جدول دون فقدان بيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-416",
+   "order": 416,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما النسخ الاحتياطي لقاعدة البيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-417",
+   "order": 417,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تستعيد نسخة احتياطية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-418",
+   "order": 418,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما قاعدة البيانات غير العلائقية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-419",
+   "order": 419,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "متى تختار SQL ومتى غيرها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-420",
+   "order": 420,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تصمم جداول تطبيق ملاحظات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-421",
+   "order": 421,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تصمم جداول متجر صغير؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-422",
+   "order": 422,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما التطبيع (Normalization) ببساطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-423",
+   "order": 423,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "لماذا تكرار البيانات في جداول كثيرة خطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-424",
+   "order": 424,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "كيف تختبر استعلامًا قبل تشغيله على بيانات حقيقية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-425",
+   "order": 425,
+   "stage": 11,
+   "stageTitle": "قواعد البيانات (SQL & Data Storage)",
+   "title": "ما أخطاء قواعد البيانات الشائعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-426",
+   "order": 426,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما كفاءة الخوارزمية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-427",
+   "order": 427,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما تعقيد الزمن؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-428",
+   "order": 428,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما ترميز Big O؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-429",
+   "order": 429,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ماذا يعني O(1)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-430",
+   "order": 430,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ماذا يعني O(n)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-431",
+   "order": 431,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ماذا يعني O(n²)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-432",
+   "order": 432,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تقارن خوارزميتين؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-433",
+   "order": 433,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما البحث الخطي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-434",
+   "order": 434,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما البحث الثنائي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-435",
+   "order": 435,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "لماذا يحتاج البحث الثنائي بيانات مرتبة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-436",
+   "order": 436,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما ترتيب الفقاعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-437",
+   "order": 437,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما ترتيب الاختيار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-438",
+   "order": 438,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما ترتيب الإدخال؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-439",
+   "order": 439,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الترتيب السريع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-440",
+   "order": 440,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما ترتيب الدمج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-441",
+   "order": 441,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "متى تختار خوارزمية ترتيب جاهزة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-442",
+   "order": 442,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما المكدس (Stack)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-443",
+   "order": 443,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الطابور (Queue)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-444",
+   "order": 444,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما القائمة المرتبطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-445",
+   "order": 445,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما جدول التجزئة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-446",
+   "order": 446,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف يعمل القاموس خلف الكواليس؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-447",
+   "order": 447,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما تصادم التجزئة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-448",
+   "order": 448,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الشجرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-449",
+   "order": 449,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الشجرة الثنائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-450",
+   "order": 450,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما شجرة البحث الثنائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-451",
+   "order": 451,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تجتاز شجرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-452",
+   "order": 452,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الرسم البياني (Graph)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-453",
+   "order": 453,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تمثل رسمًا بيانيًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-454",
+   "order": 454,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما البحث بالعرض أولًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-455",
+   "order": 455,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما البحث بالعمق أولًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-456",
+   "order": 456,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما أقصر مسار في رسم؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-457",
+   "order": 457,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما العودية (Recursion)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-458",
+   "order": 458,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما حالة التوقف في العودية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-459",
+   "order": 459,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تحسب مضروب عدد بالعودية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-460",
+   "order": 460,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما فيبوناتشي؟ ولماذا يبطئ بالعودية الساذجة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-461",
+   "order": 461,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الحفظ المؤقت (Memoization)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-462",
+   "order": 462,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما البرمجة الديناميكية ببساطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-463",
+   "order": 463,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما فرق وسيطر؟ (Divide and Conquer)",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-464",
+   "order": 464,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما الخوارزمية الجشعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-465",
+   "order": 465,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "متى تفشل الخوارزمية الجشعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-466",
+   "order": 466,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما مؤشرا البداية والنهاية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-467",
+   "order": 467,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما النافذة المنزلقة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-468",
+   "order": 468,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما المجموع التراكمي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-469",
+   "order": 469,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تعد تكرارات بكفاءة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-470",
+   "order": 470,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تجد زوجًا مجموعه هدف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-471",
+   "order": 471,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تكشف دورة في قائمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-472",
+   "order": 472,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما كومة الأولوية (Heap)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-473",
+   "order": 473,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "متى تستخدم Heap لأكبر عناصر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-474",
+   "order": 474,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تقيس زمن كودك فعليًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-475",
+   "order": 475,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "لماذا القياس على بيانات صغيرة يخدع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-476",
+   "order": 476,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما مقايضة الزمن والذاكرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-477",
+   "order": 477,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تقرأ حلًا خوارزميًا كتبه غيرك؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-478",
+   "order": 478,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "كيف تختبر خوارزمية بحالات حدية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-479",
+   "order": 479,
+   "stage": 12,
+   "stageTitle": "الخوارزميات وهياكل البيانات المتقدمة",
+   "title": "ما أخطاء الخوارزميات الشائعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-480",
+   "order": 480,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما الاختبار الآلي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-481",
+   "order": 481,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "لماذا لا يكفي التجريب اليدوي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-482",
+   "order": 482,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما اختبار الوحدة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-483",
+   "order": 483,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تكتب أول اختبار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-484",
+   "order": 484,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما التأكيد (Assertion) في الاختبار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-485",
+   "order": 485,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تختبر حالة حدية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-486",
+   "order": 486,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تختبر مدخلًا خاطئًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-487",
+   "order": 487,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما تغطية الاختبارات؟ وحدودها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-488",
+   "order": 488,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما اختبار التكامل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-489",
+   "order": 489,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما المحاكاة (Mock) في الاختبار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-490",
+   "order": 490,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "متى تحاكي خدمة خارجية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-491",
+   "order": 491,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما الانحدار؟ وكيف يمنعه اختبار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-492",
+   "order": 492,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تقرأ فشل اختبار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-493",
+   "order": 493,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما مراجعة الكود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-494",
+   "order": 494,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تراجع كودًا كتبه ذكاء اصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-495",
+   "order": 495,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما قائمة فحص مراجعة الكود؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-496",
+   "order": 496,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما السر في الكود؟ ولماذا لا يرفع؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-497",
+   "order": 497,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تحفظ الأسرار بمتغيرات بيئة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-498",
+   "order": 498,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما كلمة المرور المشفرة بالتجزئة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-499",
+   "order": 499,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "لماذا لا تخزن كلمة المرور كما هي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-500",
+   "order": 500,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما المصادقة والتفويض؟ والفرق بينهما؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-501",
+   "order": 501,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما حقن التعليمات في تطبيقات الذكاء؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-502",
+   "order": 502,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما التحقق من المدخلات أمنيًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-503",
+   "order": 503,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما تشفير البيانات أثناء النقل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-504",
+   "order": 504,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما تشفير البيانات أثناء التخزين؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-505",
+   "order": 505,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما أقل صلاحية لازمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-506",
+   "order": 506,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تحدث المكتبات بأمان؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-507",
+   "order": 507,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما ثغرة مكتبة قديمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-508",
+   "order": 508,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تسجل أحداثًا دون كشف أسرار؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-509",
+   "order": 509,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما النسخ الاحتياطي والاستعادة في الأمن؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-510",
+   "order": 510,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما خطة الاستجابة لحادث أمني؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-511",
+   "order": 511,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تسمي متغيرات ودوال بوضوح؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-512",
+   "order": 512,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما الكود الميت؟ ولماذا يحذف؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-513",
+   "order": 513,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما إعادة الهيكلة الآمنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-514",
+   "order": 514,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "متى تعيد كتابة جزء بدل ترقيعه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-515",
+   "order": 515,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما التوثيق الذي يحتاجه مشروعك فعلًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-516",
+   "order": 516,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "كيف تقيس جودة كود دون أرقام خادعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-517",
+   "order": 517,
+   "stage": 13,
+   "stageTitle": "الاختبار والأمن وجودة البرمجيات",
+   "title": "ما أخطاء الأمن الشائعة عند المبتدئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-518",
+   "order": 518,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما النشر (Deployment)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-519",
+   "order": 519,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما بيئة التطوير وبيئة الإنتاج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-520",
+   "order": 520,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تجهز تطبيقًا للنشر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-521",
+   "order": 521,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما Docker؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-522",
+   "order": 522,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما صورة Docker وحاويتها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-523",
+   "order": 523,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تكتب Dockerfile بسيطًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-524",
+   "order": 524,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تشغل حاوية محليًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-525",
+   "order": 525,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما متغيرات البيئة في الإنتاج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-526",
+   "order": 526,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تراقب تطبيقًا بعد نشره؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-527",
+   "order": 527,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما سجلات الإنتاج؟ وكيف تقرأها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-528",
+   "order": 528,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما التنبيه عند فشل الخدمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-529",
+   "order": 529,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما النسخ الاحتياطي في الإنتاج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-530",
+   "order": 530,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تستعيد خدمة بعد عطل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-531",
+   "order": 531,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما التوسع العمودي والأفقي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-532",
+   "order": 532,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما موازنة الحمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-533",
+   "order": 533,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما التخزين المؤقت في الإنتاج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-534",
+   "order": 534,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما قائمة الانتظار للمهام الخلفية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-535",
+   "order": 535,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "متى تنفذ مهمة في الخلفية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-536",
+   "order": 536,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما الجدولة الدورية للمهام؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-537",
+   "order": 537,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تقدر تكلفة تشغيل تطبيق؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-538",
+   "order": 538,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تمنع انفجار تكلفة API؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-539",
+   "order": 539,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما نموذج اللغة الكبير ببساطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-540",
+   "order": 540,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف يعمل البرومبت؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-541",
+   "order": 541,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما البرومبت النظامي؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-542",
+   "order": 542,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما المخرجات المهيكلة من نموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-543",
+   "order": 543,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تختار نموذجًا لمهمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-544",
+   "order": 544,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما RAG ببساطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-545",
+   "order": 545,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "متى تحتاج RAG ومتى لا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-546",
+   "order": 546,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما التضمين (Embedding)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-547",
+   "order": 547,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما تقطيع المستندات للبحث؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-548",
+   "order": 548,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تسند إجابة نموذج إلى مصدر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-549",
+   "order": 549,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما الوكيل (Agent)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-550",
+   "order": 550,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما الفرق بين سير عمل ثابت ووكيل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-551",
+   "order": 551,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما أداة الوكيل؟ وكيف تصممها؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-552",
+   "order": 552,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما MCP ببساطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-553",
+   "order": 553,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تضع حدود توقف لوكيل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-554",
+   "order": 554,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تقيم جودة إجابات نموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-555",
+   "order": 555,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما مجموعة تقييم (Evals)؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-556",
+   "order": 556,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تراجع كود وكيل قبل اعتماده؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-557",
+   "order": 557,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما مشروع تخرج متكامل؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-558",
+   "order": 558,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تخطط مشروعًا من فكرة إلى نشر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-559",
+   "order": 559,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تقسم مشروعًا إلى مراحل صغيرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-560",
+   "order": 560,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تعرض مشروعك وتوثقه؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-561",
+   "order": 561,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تختار تخصصك التالي بعد الأساسيات؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-562",
+   "order": 562,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما خطة تعلم مستمرة بعد هذا البرنامج؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-563",
+   "order": 563,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تبني معرض أعمال برمجيًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-564",
+   "order": 564,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تستعد لمقابلة برمجية؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-565",
+   "order": 565,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تقرأ كود مشروع مفتوح المصدر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-566",
+   "order": 566,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "كيف تساهم في مشروع مفتوح المصدر؟",
+   "status": "planned"
+  },
+  {
+   "id": "lesson-567",
+   "order": 567,
+   "stage": 14,
+   "stageTitle": "النشر والتشغيل والتوسع التخصصي",
+   "title": "ما الخطوة التالية بعد إتمام البرنامج؟",
+   "status": "planned"
+  }
+ ]
+}

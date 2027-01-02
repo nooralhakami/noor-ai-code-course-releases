@@ -1,0 +1,1566 @@
+{
+ "contentVersion": 1,
+ "updatedAt": "2027-01-02",
+ "title": "كورس الذكاء الاصطناعي (AI) — الدروس الذرية",
+ "totalStages": 10,
+ "totalLessons": 188,
+ "availableLessons": 0,
+ "stages": [
+  {
+   "stage": 1,
+   "title": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "lessonCount": 20
+  },
+  {
+   "stage": 2,
+   "title": "البيانات والتمثيل الرقمي",
+   "lessonCount": 18
+  },
+  {
+   "stage": 3,
+   "title": "مفاهيم التعلم الآلي الأساسية",
+   "lessonCount": 20
+  },
+  {
+   "stage": 4,
+   "title": "الشبكات العصبية والتعلم العميق",
+   "lessonCount": 20
+  },
+  {
+   "stage": 5,
+   "title": "النماذج اللغوية الكبيرة (LLMs)",
+   "lessonCount": 18
+  },
+  {
+   "stage": 6,
+   "title": "هندسة الأوامر (Prompt Engineering)",
+   "lessonCount": 18
+  },
+  {
+   "stage": 7,
+   "title": "الاسترجاع المعزز والتضمينات (RAG)",
+   "lessonCount": 20
+  },
+  {
+   "stage": 8,
+   "title": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "lessonCount": 18
+  },
+  {
+   "stage": 9,
+   "title": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "lessonCount": 18
+  },
+  {
+   "stage": 10,
+   "title": "النشر والتشغيل والتكلفة والإنتاج",
+   "lessonCount": 18
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ai-lesson-001",
+   "order": 1,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما هو الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-002",
+   "order": 2,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "كيف يختلف الذكاء الاصطناعي عن البرمجة التقليدية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-003",
+   "order": 3,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما الفرق بين الذكاء الاصطناعي الضيق والعام؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-004",
+   "order": 4,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما هي أبرز تطبيقات الذكاء الاصطناعي في حياتنا اليومية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-005",
+   "order": 5,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما المقصود بالتعلم الآلي (Machine Learning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-006",
+   "order": 6,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما المقصود بالتعلم العميق (Deep Learning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-007",
+   "order": 7,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما العلاقة بين الذكاء الاصطناعي والتعلم الآلي والتعلم العميق؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-008",
+   "order": 8,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما هو الذكاء الاصطناعي التوليدي (Generative AI)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-009",
+   "order": 9,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "كيف غيّرت البيانات الحديثة قدرات الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-010",
+   "order": 10,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما دور القدرة الحاسوبية (GPU) في تدريب النماذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-011",
+   "order": 11,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما المقصود بالنموذج (Model) في الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-012",
+   "order": 12,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما الفرق بين تدريب النموذج وتشغيله (Inference)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-013",
+   "order": 13,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما هي أبرز مراحل تاريخ الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-014",
+   "order": 14,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "لماذا لا يمتلك الذكاء الاصطناعي فهمًا بشريًا حقيقيًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-015",
+   "order": 15,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما المقصود بالتحيز (Bias) في أنظمة الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-016",
+   "order": 16,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما هي أبرز قيود الذكاء الاصطناعي اليوم؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-017",
+   "order": 17,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما الفرق بين الأتمتة التقليدية والذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-018",
+   "order": 18,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "كيف نقيّم إن كانت المشكلة تحتاج ذكاءً اصطناعيًا فعلًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-019",
+   "order": 19,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما هي أبرز تخصصات ومسارات العمل في مجال الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-020",
+   "order": 20,
+   "stage": 1,
+   "stageTitle": "أساسيات الذكاء الاصطناعي وتاريخه",
+   "title": "ما القاعدة الذهبية لاستخدام الذكاء الاصطناعي بأمان وموثوقية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-021",
+   "order": 21,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "لماذا تُعد البيانات وقود الذكاء الاصطناعي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-022",
+   "order": 22,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما الفرق بين البيانات المهيكلة وغير المهيكلة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-023",
+   "order": 23,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما هي مجموعة البيانات (Dataset)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-024",
+   "order": 24,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما هي الميزات (Features) والتصنيفات (Labels)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-025",
+   "order": 25,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما المقصود بتنظيف البيانات (Data Cleaning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-026",
+   "order": 26,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "كيف تؤثر البيانات المفقودة على جودة النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-027",
+   "order": 27,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "لماذا نقسّم البيانات إلى تدريب وتحقق واختبار؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-028",
+   "order": 28,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما هي البيانات المتوازنة وغير المتوازنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-029",
+   "order": 29,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "كيف تُحوَّل النصوص إلى أرقام يفهمها النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-030",
+   "order": 30,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "كيف تُحوَّل الصور إلى مصفوفات أرقام؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-031",
+   "order": 31,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "كيف يُحوَّل الصوت إلى بيانات رقمية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-032",
+   "order": 32,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما هي القيم المتطرفة (Outliers) ولماذا تهم؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-033",
+   "order": 33,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما المقصود بتطبيع البيانات (Normalization)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-034",
+   "order": 34,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما المقصود بخصوصية البيانات وإخفاء الهوية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-035",
+   "order": 35,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما هي جودة البيانات وكيف تُقاس؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-036",
+   "order": 36,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما الفرق بين البيانات الاصطناعية والبيانات الحقيقية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-037",
+   "order": 37,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "ما هو تسرب البيانات (Data Leakage)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-038",
+   "order": 38,
+   "stage": 2,
+   "stageTitle": "البيانات والتمثيل الرقمي",
+   "title": "كيف يؤثر حجم البيانات وتنوعها على التعميم؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-039",
+   "order": 39,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو التعلم الخاضع للإشراف (Supervised Learning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-040",
+   "order": 40,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو التعلم غير الخاضع للإشراف (Unsupervised Learning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-041",
+   "order": 41,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو التعلم المعزز (Reinforcement Learning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-042",
+   "order": 42,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما الفرق بين التصنيف (Classification) والانحدار (Regression)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-043",
+   "order": 43,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو العنقدة (Clustering) ومتى يُستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-044",
+   "order": 44,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هي دالة الخسارة (Loss Function)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-045",
+   "order": 45,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "كيف يتعلم النموذج من أخطائه خطوة بخطوة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-046",
+   "order": 46,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما المقصود بالانحدار التدريجي (Gradient Descent)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-047",
+   "order": 47,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو معدل التعلم (Learning Rate)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-048",
+   "order": 48,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هي المشكلة المسماة Overfitting؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-049",
+   "order": 49,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هي المشكلة المسماة Underfitting؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-050",
+   "order": 50,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "كيف نكتشف الفرق بين الحفظ والتعميم في النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-051",
+   "order": 51,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو التحقق المتقاطع (Cross-Validation)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-052",
+   "order": 52,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هي مصفوفة الالتباس (Confusion Matrix)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-053",
+   "order": 53,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما الفرق بين الدقة (Accuracy) والاستدعاء (Recall)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-054",
+   "order": 54,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هو مقياس F1 ومتى نستخدمه؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-055",
+   "order": 55,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هي أشجار القرار (Decision Trees)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-056",
+   "order": 56,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما هي الغابة العشوائية (Random Forest)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-057",
+   "order": 57,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما المقصود بتقليل الأبعاد (Dimensionality Reduction)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-058",
+   "order": 58,
+   "stage": 3,
+   "stageTitle": "مفاهيم التعلم الآلي الأساسية",
+   "title": "ما خطوات بناء دورة مشروع تعلم آلي بسيطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-059",
+   "order": 59,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي الخلية العصبية الاصطناعية (Perceptron)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-060",
+   "order": 60,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي الأوزان (Weights) والانحياز (Bias) في الشبكة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-061",
+   "order": 61,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما دور دالة التنشيط (Activation Function)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-062",
+   "order": 62,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "كيف تتكوّن الشبكة العصبية من طبقات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-063",
+   "order": 63,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما الفرق بين الطبقة الخفية وطبقة الإدخال والإخراج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-064",
+   "order": 64,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما المقصود بالانتشار الأمامي (Forward Propagation)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-065",
+   "order": 65,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما المقصود بالانتشار العكسي (Backpropagation)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-066",
+   "order": 66,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي الدفعة (Batch) والحقبة (Epoch)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-067",
+   "order": 67,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي تقنية Dropout لمنع الإفراط في التدريب؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-068",
+   "order": 68,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي الشبكات العصبية الالتفافية (CNN) للصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-069",
+   "order": 69,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي الشبكات العصبية المتكررة (RNN) للتسلسلات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-070",
+   "order": 70,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما سبب ضعف RNN في النصوص الطويلة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-071",
+   "order": 71,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي آلية الانتباه (Attention) ببساطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-072",
+   "order": 72,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هو الانتباه الذاتي (Self-Attention)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-073",
+   "order": 73,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي معمارية المحولات (Transformer)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-074",
+   "order": 74,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "لماذا تفوقت معمارية Transformer في اللغة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-075",
+   "order": 75,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما المقصود بنقل التعلم (Transfer Learning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-076",
+   "order": 76,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما الفرق بين التدريب من الصفر والضبط الدقيق؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-077",
+   "order": 77,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما المقصود بالنماذج متعددة الوسائط (Multimodal)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-078",
+   "order": 78,
+   "stage": 4,
+   "stageTitle": "الشبكات العصبية والتعلم العميق",
+   "title": "ما هي أبرز أطر بناء الشبكات العصبية مثل PyTorch؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-079",
+   "order": 79,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هو النموذج اللغوي الكبير (LLM)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-080",
+   "order": 80,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "كيف تتوقع النماذج اللغوية الكلمة التالية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-081",
+   "order": 81,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي الرموز النصية (Tokens) وكيف يقرؤها النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-082",
+   "order": 82,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما العلاقة بين عدد الرموز والتكلفة والسرعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-083",
+   "order": 83,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي نافذة السياق (Context Window)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-084",
+   "order": 84,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ماذا يحدث عندما يتجاوز النص نافذة السياق؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-085",
+   "order": 85,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي التضمينات النصية (Embeddings)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-086",
+   "order": 86,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "كيف يقيس النموذج تشابه المعاني بين جملتين؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-087",
+   "order": 87,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي درجة الحرارة (Temperature) في توليد النصوص؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-088",
+   "order": 88,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هما معاملا Top-P وTop-K؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-089",
+   "order": 89,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي مرحلة ما قبل التدريب (Pre-training)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-090",
+   "order": 90,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي مرحلة التدريب على التعليمات (Instruction Tuning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-091",
+   "order": 91,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هو التعلم المعزز بالتغذية الراجعة البشرية (RLHF)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-092",
+   "order": 92,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما سبب ظاهرة الهلوسة (Hallucination) في النماذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-093",
+   "order": 93,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما الفرق بين النماذج المغلقة والمفتوحة المصدر؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-094",
+   "order": 94,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما الفرق بين النموذج الصغير (SLM) والنموذج الكبير؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-095",
+   "order": 95,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما المقصود بالتكميم (Quantization) لتشغيل النماذج محليًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-096",
+   "order": 96,
+   "stage": 5,
+   "stageTitle": "النماذج اللغوية الكبيرة (LLMs)",
+   "title": "ما هي نماذج الاستدلال (Reasoning Models)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-097",
+   "order": 97,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما هي هندسة الأوامر (Prompt Engineering)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-098",
+   "order": 98,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما العناصر الأساسية لأمر احترافي واضح؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-099",
+   "order": 99,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف يساعد تحديد الدور (Role) في تحسين الإجابة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-100",
+   "order": 100,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "لماذا نوضح السياق والقيود داخل الأمر؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-101",
+   "order": 101,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما هو الأمر المباشر (Zero-shot Prompting)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-102",
+   "order": 102,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما هو التعلم بالأمثلة القليلة (Few-shot Prompting)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-103",
+   "order": 103,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما هي سلسلة التفكير (Chain-of-Thought)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-104",
+   "order": 104,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نطلب مخرجات بصيغة JSON منظمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-105",
+   "order": 105,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نقسم مهمة معقدة إلى سلسلة أوامر (Prompt Chaining)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-106",
+   "order": 106,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما دور رسالة النظام (System Prompt)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-107",
+   "order": 107,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نقلل الهلوسة باستخدام قواعد التحقق والمصادر؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-108",
+   "order": 108,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نستخدم الفواصل لتحديد النص المدخل بوضوح؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-109",
+   "order": 109,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما الفرق بين الطلب الغامض والطلب القابل للقياس؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-110",
+   "order": 110,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نحسن الأمر بالتكرار والتحليل (Iterative Refinement)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-111",
+   "order": 111,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما هي قوالب الأوامر (Prompt Templates) وإعادة استخدامها؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-112",
+   "order": 112,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نضبط نبرة وطول ومستوى لغة الإجابة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-113",
+   "order": 113,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "ما الأخطاء الشائعة التي تضعف جودة الأوامر؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-114",
+   "order": 114,
+   "stage": 6,
+   "stageTitle": "هندسة الأوامر (Prompt Engineering)",
+   "title": "كيف نختبر الأمر على حالات متعددة قبل الاعتماد؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-115",
+   "order": 115,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هي تقنية RAG ولماذا نحتاجها؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-116",
+   "order": 116,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف تتغلب RAG على محدودية معرفة النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-117",
+   "order": 117,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما الفرق بين RAG والضبط الدقيق (Fine-Tuning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-118",
+   "order": 118,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هي خطوات بناء مسار RAG كامل؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-119",
+   "order": 119,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نُحمّل المستندات وننظفها قبل الفهرسة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-120",
+   "order": 120,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هو تقسيم النصوص (Chunking) ولماذا يؤثر على الدقة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-121",
+   "order": 121,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نختار حجم المقطع (Chunk Size) والتداخل (Overlap)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-122",
+   "order": 122,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هي قواعد البيانات المتجهة (Vector Databases)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-123",
+   "order": 123,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف يعمل البحث الدلالي (Semantic Search)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-124",
+   "order": 124,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما الفرق بين البحث بالكلمات المفتاحية والبحث الدلالي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-125",
+   "order": 125,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هو البحث الهجين (Hybrid Search)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-126",
+   "order": 126,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما دور إعادة الترتيب (Reranking) بعد الاسترجاع؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-127",
+   "order": 127,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نحقن المقاطع المسترجعة في أمر النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-128",
+   "order": 128,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نضيف الاستشهادات والمصادر لكل إجابة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-129",
+   "order": 129,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نمنع الإجابة إذا لم يوجد سند في المستندات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-130",
+   "order": 130,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هي البيانات الوصفية (Metadata Filtering) في RAG؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-131",
+   "order": 131,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نحدّث فهرس المستندات عند تغيير الملفات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-132",
+   "order": 132,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "ما هي أبرز أخطاء RAG الشائعة وكيف نعالجها؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-133",
+   "order": 133,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "كيف نقيس جودة الاسترجاع وجودة التوليد في RAG؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-134",
+   "order": 134,
+   "stage": 7,
+   "stageTitle": "الاسترجاع المعزز والتضمينات (RAG)",
+   "title": "متى تصبح تقنية GraphRAG أو البحث المتقدم ضرورية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-135",
+   "order": 135,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هو وكيل الذكاء الاصطناعي (AI Agent)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-136",
+   "order": 136,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما الفرق بين روبوت المحادثة والوكيل الذاتي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-137",
+   "order": 137,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هو استدعاء الأدوات (Tool / Function Calling)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-138",
+   "order": 138,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "كيف يقرر النموذج أي أداة يستدعي ومتى؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-139",
+   "order": 139,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هي المخرجات المهيكلة (Structured Outputs) مع الأدوات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-140",
+   "order": 140,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هي حلقة التفكير والتنفيذ (ReAct)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-141",
+   "order": 141,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هي الذاكرة قصيرة وطويلة المدى في الوكلاء؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-142",
+   "order": 142,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هو التخطيط وتفكيك الأهداف (Planning) في الوكيل؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-143",
+   "order": 143,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هو بروتوكول MCP لتوصيل الأدوات بالوكلاء؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-144",
+   "order": 144,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "كيف نبني تكاملًا آمنًا مع واجهات برمجة خارجية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-145",
+   "order": 145,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هو التنسيق بين عدة وكلاء (Multi-Agent Systems)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-146",
+   "order": 146,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "متى يكفي سير عمل ثابت بدل وكيل حر؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-147",
+   "order": 147,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما أهمية وجود حدود لمحاولات الوكيل (Max Steps)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-148",
+   "order": 148,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما المقصود بمراجعة الإنسان في الحلقة (Human-in-the-Loop)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-149",
+   "order": 149,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "كيف نتعامل مع فشل أداة أثناء عمل الوكيل؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-150",
+   "order": 150,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "كيف نسجل خطوات الوكيل لمراجعتها وتصحيحها؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-151",
+   "order": 151,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "ما هي مخاطر إعطاء الوكيل صلاحيات كتابة وحذف؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-152",
+   "order": 152,
+   "stage": 8,
+   "stageTitle": "الوكلاء والأدوات والأتمتة (AI Agents)",
+   "title": "كيف نبني وكيلًا عمليًا موثوقًا لمهمة محددة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-153",
+   "order": 153,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "لماذا لا يكفي التجريب العشوائي لتقييم تطبيق AI؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-154",
+   "order": 154,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي مجموعة الاختبار الذهبية (Golden Eval Set)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-155",
+   "order": 155,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما الفرق بين التقييم الآلي والتقييم البشري؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-156",
+   "order": 156,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نستخدم نموذجًا لتقييم نموذج آخر (LLM-as-a-Judge)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-157",
+   "order": 157,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نقيس نسبة الهلوسة والالتزام بالمصدر؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-158",
+   "order": 158,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي هجمة حقن الأوامر (Prompt Injection)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-159",
+   "order": 159,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نحمي التطبيق من تسريب البيانات الحساسة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-160",
+   "order": 160,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هو التسميم بالبيانات أو الأوامر غير المباشرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-161",
+   "order": 161,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي الحواجز الوقائية (Guardrails) في المدخلات والمخرجات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-162",
+   "order": 162,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نطبّق مبدأ أقل صلاحية ممكنة لأدوات AI؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-163",
+   "order": 163,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي قائمة مخاطر OWASP لتطبيقات النماذج اللغوية؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-164",
+   "order": 164,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نتحقق من صحة الروابط والحزم التي يقترحها النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-165",
+   "order": 165,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي المراقبة والتتبع (Observability & Tracing) لتطبيقات AI؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-166",
+   "order": 166,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نرصد انحراف الجودة بعد النشر (Drift)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-167",
+   "order": 167,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي الاعتبارات الأخلاقية وحقوق الملكية في المحتوى المولّد؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-168",
+   "order": 168,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نصمم تجربة مستخدم شفافة عند الشك أو الخطأ؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-169",
+   "order": 169,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "ما هي خطة الاستجابة عند تعطل مزود النموذج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-170",
+   "order": 170,
+   "stage": 9,
+   "stageTitle": "التقييم والجودة والأمان في الذكاء الاصطناعي",
+   "title": "كيف نكتب معيار قبول واضح قبل إطلاق ميزة AI؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-171",
+   "order": 171,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما الفرق بين النموذج التجريبي ونظام AI في الإنتاج؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-172",
+   "order": 172,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نحسب تكلفة الرموز (Token Cost) قبل الإطلاق؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-173",
+   "order": 173,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نختار النموذج المناسب بين الجودة والسرعة والتكلفة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-174",
+   "order": 174,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما هو التوجيه الذكي بين النماذج (Model Routing)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-175",
+   "order": 175,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف يقلل التخزين المؤقت (Caching) التكلفة وزمن الاستجابة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-176",
+   "order": 176,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما هو البث المباشر للرد (Streaming) ولماذا يحسّن التجربة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-177",
+   "order": 177,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نتعامل مع حدود الاستخدام وأخطاء 429؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-178",
+   "order": 178,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما هي استراتيجية إعادة المحاولة الآمنة (Exponential Backoff)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-179",
+   "order": 179,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نضيف نموذجًا احتياطيًا (Fallback) عند تعطل الأساسي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-180",
+   "order": 180,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما هي إدارة الإصدارات للأوامر والنماذج والبيانات؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-181",
+   "order": 181,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نحمي مفاتيح API في الخادم ولا نكشفها في الواجهة؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-182",
+   "order": 182,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما أهمية تحديد سقف إنفاق يومي أو شهري (Budgets)؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-183",
+   "order": 183,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نحسّن زمن الاستجابة (Latency) في تطبيقات AI؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-184",
+   "order": 184,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "متى نختار التشغيل السحابي ومتى نختار المحلي؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-185",
+   "order": 185,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نستخدم الحاويات (Containers) لنشر خدمات AI باستقرار؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-186",
+   "order": 186,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "ما هي اختبارات التكامل الآلية قبل نشر أي تحديث AI؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-187",
+   "order": 187,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نجمع ملاحظات المستخدمين لتحسين النظام باستمرار؟",
+   "status": "planned"
+  },
+  {
+   "id": "ai-lesson-188",
+   "order": 188,
+   "stage": 10,
+   "stageTitle": "النشر والتشغيل والتكلفة والإنتاج",
+   "title": "كيف نبني خطة إطلاق تدريجي (Rollout) لميزة ذكاء اصطناعي؟",
+   "status": "planned"
+  }
+ ]
+}
