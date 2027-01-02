@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 24,
+  "contentVersion": 25,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -400,6 +400,31 @@
         "sizeBytes": 8148941,
         "durationSeconds": 84,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 16 (84 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-17",
+      "order": 17,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما المعالجة (المنطق) داخل البرنامج؟",
+      "subtitle": "كل العمليات التي يجريها البرنامج على البيانات بطريقة يحددها المبرمج",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-17.json",
+      "sha256": "058e2830fa4bbc4785b8de1fb555af2cbe8e6b1e3804f1dff721fb5334037a07",
+      "sizeBytes": 13376,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 15697300,
+      "video": {
+        "title": "ما المعالجة (المنطق) داخل البرنامج؟",
+        "url": "https://drive.google.com/uc?export=download&id=1rG7PAsBimMaLGRGS9VSiJyLYi6KN5Vff",
+        "sha256": "f51b6aacaf8bcf788712e09fdf6d982b3d28faf05395763bc10e7435397e64a1",
+        "sizeBytes": 15697300,
+        "durationSeconds": 80,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 17 (80 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }

@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-17",
+  "order": 17,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 17",
+  "title": "ما المعالجة (المنطق) داخل البرنامج؟",
+  "subtitle": "كل العمليات التي يجريها البرنامج على البيانات بطريقة يحددها المبرمج",
+  "goal": "فهم ما المعالجة (المنطق) داخل البرنامج: هي كل العمليات التي يجريها البرنامج على البيانات بعد حصوله عليها، كالجمع والطرح والمقارنة والترتيب والتحليل واتخاذ القرار، وهي معالجة طلبات المستخدم بطريقة يحددها المبرمج، إذ يعالج المعالج المعلومات باتباع البرنامج الذي يخبره ماذا عليه فعله.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما المعالجة (المنطق) داخل البرنامج",
+      "paragraphs": [
+        "بعد أن يحصل البرنامج على البيانات تبدأ المعالجة، وهي كل العمليات التي يجريها البرنامج على البيانات، قد تكون جمعًا أو طرحًا أو مقارنة أو ترتيبًا أو تحليلًا أو اتخاذ قرار، المهم أن البرنامج يفعل شيئًا بالبيانات، فالبرمجة ببساطة هي معالجة طلبات المستخدم بطريقة يحددها المبرمج، ويقوم المعالج بمعالجة المعلومات عبر اتباع برنامج يخبره ماذا عليه فعله ثم تخرج النتيجة."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "بعد أن يحصل البرنامج على البيانات تبدأ المعالجة، وهي كل العمليات التي يجريها البرنامج على البيانات.",
+        "قد تكون المعالجة جمعًا أو طرحًا أو مقارنة أو ترتيبًا أو تحليلًا أو اتخاذ قرار، المهم أن البرنامج يفعل شيئًا بالبيانات.",
+        "البرمجة ببساطة هي معالجة طلبات المستخدم بطريقة يحددها المبرمج.",
+        "المعالج يعالج المعلومات باتباع برنامج يخبره ماذا عليه فعله، ثم تخرج النتيجة."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما المعالجة داخل البرنامج؟",
+      "options": [
+        "كل العمليات التي يجريها البرنامج على البيانات.",
+        "استقبال البيانات فقط.",
+        "عرض النتيجة فقط."
+      ],
+      "correctIndex": 0,
+      "explanation": "المعالجة هي كل العمليات التي يجريها البرنامج على البيانات بعد حصوله عليها."
+    },
+    {
+      "id": 2,
+      "question": "أي مما يلي من أمثلة المعالجة؟",
+      "options": [
+        "الجمع والمقارنة والترتيب واتخاذ القرار.",
+        "ضغط زر فقط دون أي عملية.",
+        "إطفاء الشاشة."
+      ],
+      "correctIndex": 0,
+      "explanation": "قد تكون المعالجة جمعًا أو طرحًا أو مقارنة أو ترتيبًا أو تحليلًا أو اتخاذ قرار."
+    },
+    {
+      "id": 3,
+      "question": "من يحدد طريقة معالجة طلبات المستخدم؟",
+      "options": [
+        "المبرمج.",
+        "الشاشة.",
+        "المستخدم وحده دون برنامج."
+      ],
+      "correctIndex": 0,
+      "explanation": "البرمجة هي معالجة طلبات المستخدم بطريقة يحددها المبرمج، والمعالج يتبع البرنامج."
+    }
+  ],
+  "video": {
+    "title": "ما المعالجة (المنطق) داخل البرنامج؟",
+    "url": "https://drive.google.com/uc?export=download&id=1rG7PAsBimMaLGRGS9VSiJyLYi6KN5Vff",
+    "sha256": "f51b6aacaf8bcf788712e09fdf6d982b3d28faf05395763bc10e7435397e64a1",
+    "sizeBytes": 15697300,
+    "durationSeconds": 80,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 17 (80 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "بعد",
+        "startMs": 0,
+        "endMs": 795,
+        "startChar": 0,
+        "endChar": 3
+      },
+      {
+        "word": "أن",
+        "startMs": 795,
+        "endMs": 1325,
+        "startChar": 4,
+        "endChar": 6
+      },
+      {
+        "word": "يحصل",
+        "startMs": 1325,
+        "endMs": 2384,
+        "startChar": 7,
+        "endChar": 11
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 2384,
+        "endMs": 4503,
+        "startChar": 12,
+        "endChar": 20
+      },
+      {
+        "word": "على",
+        "startMs": 4503,
+        "endMs": 5298,
+        "startChar": 21,
+        "endChar": 24
+      },
+      {
+        "word": "البيانات",
+        "startMs": 5298,
+        "endMs": 7417,
+        "startChar": 25,
+        "endChar": 33
+      },
+      {
+        "word": "تبدأ",
+        "startMs": 7417,
+        "endMs": 8477,
+        "startChar": 34,
+        "endChar": 38
+      },
+      {
+        "word": "المعالجة،",
+        "startMs": 8477,
+        "endMs": 10861,
+        "startChar": 39,
+        "endChar": 48
+      },
+      {
+        "word": "وهي",
+        "startMs": 10861,
+        "endMs": 11656,
+        "startChar": 49,
+        "endChar": 52
+      },
+      {
+        "word": "كل",
+        "startMs": 11656,
+        "endMs": 12185,
+        "startChar": 53,
+        "endChar": 55
+      },
+      {
+        "word": "العمليات",
+        "startMs": 12185,
+        "endMs": 14305,
+        "startChar": 56,
+        "endChar": 64
+      },
+      {
+        "word": "التي",
+        "startMs": 14305,
+        "endMs": 15364,
+        "startChar": 65,
+        "endChar": 69
+      },
+      {
+        "word": "يجريها",
+        "startMs": 15364,
+        "endMs": 16954,
+        "startChar": 70,
+        "endChar": 76
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 16954,
+        "endMs": 19073,
+        "startChar": 77,
+        "endChar": 85
+      },
+      {
+        "word": "على",
+        "startMs": 19073,
+        "endMs": 19868,
+        "startChar": 86,
+        "endChar": 89
+      },
+      {
+        "word": "البيانات،",
+        "startMs": 19868,
+        "endMs": 22252,
+        "startChar": 90,
+        "endChar": 99
+      },
+      {
+        "word": "قد",
+        "startMs": 22252,
+        "endMs": 22781,
+        "startChar": 100,
+        "endChar": 102
+      },
+      {
+        "word": "تكون",
+        "startMs": 22781,
+        "endMs": 23841,
+        "startChar": 103,
+        "endChar": 107
+      },
+      {
+        "word": "جمعًا",
+        "startMs": 23841,
+        "endMs": 25166,
+        "startChar": 108,
+        "endChar": 113
+      },
+      {
+        "word": "أو",
+        "startMs": 25166,
+        "endMs": 25695,
+        "startChar": 114,
+        "endChar": 116
+      },
+      {
+        "word": "طرحًا",
+        "startMs": 25695,
+        "endMs": 27020,
+        "startChar": 117,
+        "endChar": 122
+      },
+      {
+        "word": "أو",
+        "startMs": 27020,
+        "endMs": 27550,
+        "startChar": 123,
+        "endChar": 125
+      },
+      {
+        "word": "مقارنة",
+        "startMs": 27550,
+        "endMs": 29139,
+        "startChar": 126,
+        "endChar": 132
+      },
+      {
+        "word": "أو",
+        "startMs": 29139,
+        "endMs": 29669,
+        "startChar": 133,
+        "endChar": 135
+      },
+      {
+        "word": "ترتيبًا",
+        "startMs": 29669,
+        "endMs": 31523,
+        "startChar": 136,
+        "endChar": 143
+      },
+      {
+        "word": "أو",
+        "startMs": 31523,
+        "endMs": 32053,
+        "startChar": 144,
+        "endChar": 146
+      },
+      {
+        "word": "تحليلًا",
+        "startMs": 32053,
+        "endMs": 33907,
+        "startChar": 147,
+        "endChar": 154
+      },
+      {
+        "word": "أو",
+        "startMs": 33907,
+        "endMs": 34437,
+        "startChar": 155,
+        "endChar": 157
+      },
+      {
+        "word": "اتخاذ",
+        "startMs": 34437,
+        "endMs": 35762,
+        "startChar": 158,
+        "endChar": 163
+      },
+      {
+        "word": "قرار،",
+        "startMs": 35762,
+        "endMs": 37086,
+        "startChar": 164,
+        "endChar": 169
+      },
+      {
+        "word": "المهم",
+        "startMs": 37086,
+        "endMs": 38411,
+        "startChar": 170,
+        "endChar": 175
+      },
+      {
+        "word": "أن",
+        "startMs": 38411,
+        "endMs": 38940,
+        "startChar": 176,
+        "endChar": 178
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 38940,
+        "endMs": 41060,
+        "startChar": 179,
+        "endChar": 187
+      },
+      {
+        "word": "يفعل",
+        "startMs": 41060,
+        "endMs": 42119,
+        "startChar": 188,
+        "endChar": 192
+      },
+      {
+        "word": "شيئًا",
+        "startMs": 42119,
+        "endMs": 43444,
+        "startChar": 193,
+        "endChar": 198
+      },
+      {
+        "word": "بالبيانات،",
+        "startMs": 43444,
+        "endMs": 46093,
+        "startChar": 199,
+        "endChar": 209
+      },
+      {
+        "word": "فالبرمجة",
+        "startMs": 46093,
+        "endMs": 48212,
+        "startChar": 210,
+        "endChar": 218
+      },
+      {
+        "word": "ببساطة",
+        "startMs": 48212,
+        "endMs": 49801,
+        "startChar": 219,
+        "endChar": 225
+      },
+      {
+        "word": "هي",
+        "startMs": 49801,
+        "endMs": 50331,
+        "startChar": 226,
+        "endChar": 228
+      },
+      {
+        "word": "معالجة",
+        "startMs": 50331,
+        "endMs": 51921,
+        "startChar": 229,
+        "endChar": 235
+      },
+      {
+        "word": "طلبات",
+        "startMs": 51921,
+        "endMs": 53245,
+        "startChar": 236,
+        "endChar": 241
+      },
+      {
+        "word": "المستخدم",
+        "startMs": 53245,
+        "endMs": 55364,
+        "startChar": 242,
+        "endChar": 250
+      },
+      {
+        "word": "بطريقة",
+        "startMs": 55364,
+        "endMs": 56954,
+        "startChar": 251,
+        "endChar": 257
+      },
+      {
+        "word": "يحددها",
+        "startMs": 56954,
+        "endMs": 58543,
+        "startChar": 258,
+        "endChar": 264
+      },
+      {
+        "word": "المبرمج،",
+        "startMs": 58543,
+        "endMs": 60662,
+        "startChar": 265,
+        "endChar": 273
+      },
+      {
+        "word": "ويقوم",
+        "startMs": 60662,
+        "endMs": 61987,
+        "startChar": 274,
+        "endChar": 279
+      },
+      {
+        "word": "المعالج",
+        "startMs": 61987,
+        "endMs": 63841,
+        "startChar": 280,
+        "endChar": 287
+      },
+      {
+        "word": "بمعالجة",
+        "startMs": 63841,
+        "endMs": 65695,
+        "startChar": 288,
+        "endChar": 295
+      },
+      {
+        "word": "المعلومات",
+        "startMs": 65695,
+        "endMs": 68079,
+        "startChar": 296,
+        "endChar": 305
+      },
+      {
+        "word": "عبر",
+        "startMs": 68079,
+        "endMs": 68874,
+        "startChar": 306,
+        "endChar": 309
+      },
+      {
+        "word": "اتباع",
+        "startMs": 68874,
+        "endMs": 70199,
+        "startChar": 310,
+        "endChar": 315
+      },
+      {
+        "word": "برنامج",
+        "startMs": 70199,
+        "endMs": 71788,
+        "startChar": 316,
+        "endChar": 322
+      },
+      {
+        "word": "يخبره",
+        "startMs": 71788,
+        "endMs": 73113,
+        "startChar": 323,
+        "endChar": 328
+      },
+      {
+        "word": "ماذا",
+        "startMs": 73113,
+        "endMs": 74172,
+        "startChar": 329,
+        "endChar": 333
+      },
+      {
+        "word": "عليه",
+        "startMs": 74172,
+        "endMs": 75232,
+        "startChar": 334,
+        "endChar": 338
+      },
+      {
+        "word": "فعله",
+        "startMs": 75232,
+        "endMs": 76291,
+        "startChar": 339,
+        "endChar": 343
+      },
+      {
+        "word": "ثم",
+        "startMs": 76291,
+        "endMs": 76821,
+        "startChar": 344,
+        "endChar": 346
+      },
+      {
+        "word": "تخرج",
+        "startMs": 76821,
+        "endMs": 77881,
+        "startChar": 347,
+        "endChar": 351
+      },
+      {
+        "word": "النتيجة.",
+        "startMs": 77881,
+        "endMs": 80000,
+        "startChar": 352,
+        "endChar": 360
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

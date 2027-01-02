@@ -1,10 +1,10 @@
 {
- "contentVersion": 24,
+ "contentVersion": 25,
  "updatedAt": "2027-01-02",
  "title": "كورس الكود وAI — الدروس الصغيرة",
  "totalStages": 14,
  "totalLessons": 567,
- "availableLessons": 16,
+ "availableLessons": 17,
  "stages": [
   {
    "stage": 1,
@@ -308,7 +308,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما المعالجة (المنطق) داخل البرنامج؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-17.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1rG7PAsBimMaLGRGS9VSiJyLYi6KN5Vff",
+   "sizeBytes": 15697300,
+   "durationSec": 80,
+   "summary": "بعد أن يحصل البرنامج على البيانات تبدأ المعالجة، وهي كل العمليات التي يجريها البرنامج على البيانات، قد تكون جمعًا أو طرحًا أو مقارنة أو ترتيبًا أو تحليلًا أو اتخاذ قرار، المهم أن البرنامج يفعل شيئًا بالبيانات، فالبرمجة ببساطة هي معالجة طلبات المستخدم بطريقة يحددها المبرمج، ويقوم المعالج بمعالجة المعلومات عبر اتباع برنامج يخبره ماذا عليه فعله ثم تخرج النتيجة.",
+   "sha256": "f51b6aacaf8bcf788712e09fdf6d982b3d28faf05395763bc10e7435397e64a1"
   },
   {
    "id": "lesson-018",
