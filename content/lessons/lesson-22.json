@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-22",
+  "order": 22,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 22",
+  "title": "ما الملف؟ وكيف يميزه الحاسوب؟",
+  "subtitle": "حاوية معلومات يميزها الاسم والامتداد والمسار",
+  "goal": "فهم ما الملف وكيف يميزه الحاسوب: الملف حاوية للمعلومات كملف الأوراق الذي يحفظها، وعند إنشائه تعطيه اسمًا يعبر عن محتواه، وامتداده يدل على نوع البيانات داخله والبرنامج الذي يفتحه، ومساره عنوانه الذي يعرف به الحاسوب أي ملف بالضبط.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما الملف وكيف يميزه الحاسوب",
+      "paragraphs": [
+        "الملف حاوية للمعلومات يشبه ملف الأوراق الذي تضع داخله الأوراق لتحفظها فكل فردة واحدة ملف والمعلومات هي الأوراق الموجودة داخلها، وعند إنشاء أي ملف تعطيه اسمًا يعبر عن المحتوى داخله لسهولة التنظيم حتى لا تتوه بين مجموعة كبيرة من الملفات، والملفات تأتي بأنواع كثيرة منها النصوص والصور والفيديوهات ويعبر عن نوع الملف بالامتداد الذي يدل على نوع البيانات داخل الملف ومسؤول أيضًا عن البرنامج الذي سيتعامل معه ويفتحه، أما مسار الملف فهو العنوان الذي يعرف به الحاسوب أي ملف بالضبط ويتكون من القرص والمجلد الموجود داخله الملف واسم الملف نفسه."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الملف حاوية للمعلومات، يشبه ملف الأوراق الذي تضع داخله الأوراق لتحفظها، والمعلومات هي الأوراق داخلها.",
+        "عند إنشاء أي ملف تعطيه اسمًا، والمهم أن يعبر الاسم عن المحتوى داخل الملف لسهولة التنظيم وعدم التيه بين الملفات.",
+        "الملفات أنواع كثيرة منها النصوص والصور والفيديوهات، ويعبر عن نوع الملف بالامتداد الذي يدل على نوع البيانات والبرنامج الذي يفتحه.",
+        "مسار الملف هو عنوانه الذي يعرف به الحاسوب أي ملف بالضبط، ويتكون من القرص والمجلد الموجود داخله الملف واسم الملف نفسه."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "correctIndex": 0,
+      "explanation": "الملف حاوية معلومات، والمعلومات هي الأوراق الموجودة داخلها.",
+      "options": [
+        "حاوية للمعلومات كملف الأوراق الذي يحفظها.",
+        "برنامج يفتح الصور فقط.",
+        "قرص التخزين نفسه."
+      ],
+      "question": "ما الملف؟"
+    },
+    {
+      "id": 2,
+      "correctIndex": 1,
+      "explanation": "الامتداد يعبر عن نوع الملف ومسؤول عن البرنامج الذي يتعامل معه ويفتحه.",
+      "options": [
+        "على مكان الملف فقط.",
+        "على نوع البيانات داخل الملف والبرنامج الذي يفتحه.",
+        "على اسم صاحب الحاسوب."
+      ],
+      "question": "على ماذا يدل امتداد الملف؟"
+    },
+    {
+      "id": 3,
+      "correctIndex": 0,
+      "explanation": "المسار عنوان الملف ويتكون من القرص والمجلد واسم الملف نفسه.",
+      "options": [
+        "عنوان يعرف به الحاسوب أي ملف بالضبط.",
+        "اسم يعبر عن المحتوى فقط.",
+        "نوع البيانات داخل الملف."
+      ],
+      "question": "ما مسار الملف؟"
+    }
+  ],
+  "video": {
+    "title": "ما الملف؟ وكيف يميزه الحاسوب؟",
+    "url": "https://drive.google.com/uc?export=download&id=1kH1T1hKsRDaAjJaXqvF6TGFvJ08GPEPs",
+    "sha256": "6f4bb09a61f7f4f7539fdaf92dd8ee65578338c31d64d9048c9aa9c2efc4c3f4",
+    "sizeBytes": 35978214,
+    "durationSeconds": 126,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 22 (126 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الملف",
+        "startMs": 0,
+        "endMs": 1422,
+        "startChar": 0,
+        "endChar": 5
+      },
+      {
+        "word": "حاوية",
+        "startMs": 1422,
+        "endMs": 2844,
+        "startChar": 6,
+        "endChar": 11
+      },
+      {
+        "word": "للمعلومات",
+        "startMs": 2844,
+        "endMs": 5404,
+        "startChar": 12,
+        "endChar": 21
+      },
+      {
+        "word": "يشبه",
+        "startMs": 5404,
+        "endMs": 6542,
+        "startChar": 22,
+        "endChar": 26
+      },
+      {
+        "word": "ملف",
+        "startMs": 6542,
+        "endMs": 7395,
+        "startChar": 27,
+        "endChar": 30
+      },
+      {
+        "word": "الأوراق",
+        "startMs": 7395,
+        "endMs": 9386,
+        "startChar": 31,
+        "endChar": 38
+      },
+      {
+        "word": "الذي",
+        "startMs": 9386,
+        "endMs": 10524,
+        "startChar": 39,
+        "endChar": 43
+      },
+      {
+        "word": "تضع",
+        "startMs": 10524,
+        "endMs": 11377,
+        "startChar": 44,
+        "endChar": 47
+      },
+      {
+        "word": "داخله",
+        "startMs": 11377,
+        "endMs": 12799,
+        "startChar": 48,
+        "endChar": 53
+      },
+      {
+        "word": "الأوراق",
+        "startMs": 12799,
+        "endMs": 14790,
+        "startChar": 54,
+        "endChar": 61
+      },
+      {
+        "word": "لتحفظها",
+        "startMs": 14790,
+        "endMs": 16781,
+        "startChar": 62,
+        "endChar": 69
+      },
+      {
+        "word": "فكل",
+        "startMs": 16781,
+        "endMs": 17634,
+        "startChar": 70,
+        "endChar": 73
+      },
+      {
+        "word": "فردة",
+        "startMs": 17634,
+        "endMs": 18772,
+        "startChar": 74,
+        "endChar": 78
+      },
+      {
+        "word": "واحدة",
+        "startMs": 18772,
+        "endMs": 20194,
+        "startChar": 79,
+        "endChar": 84
+      },
+      {
+        "word": "ملف",
+        "startMs": 20194,
+        "endMs": 21047,
+        "startChar": 85,
+        "endChar": 88
+      },
+      {
+        "word": "والمعلومات",
+        "startMs": 21047,
+        "endMs": 23892,
+        "startChar": 89,
+        "endChar": 99
+      },
+      {
+        "word": "هي",
+        "startMs": 23892,
+        "endMs": 24460,
+        "startChar": 100,
+        "endChar": 102
+      },
+      {
+        "word": "الأوراق",
+        "startMs": 24460,
+        "endMs": 26451,
+        "startChar": 103,
+        "endChar": 110
+      },
+      {
+        "word": "الموجودة",
+        "startMs": 26451,
+        "endMs": 28727,
+        "startChar": 111,
+        "endChar": 119
+      },
+      {
+        "word": "داخلها،",
+        "startMs": 28727,
+        "endMs": 30718,
+        "startChar": 120,
+        "endChar": 127
+      },
+      {
+        "word": "وعند",
+        "startMs": 30718,
+        "endMs": 31856,
+        "startChar": 128,
+        "endChar": 132
+      },
+      {
+        "word": "إنشاء",
+        "startMs": 31856,
+        "endMs": 33278,
+        "startChar": 133,
+        "endChar": 138
+      },
+      {
+        "word": "أي",
+        "startMs": 33278,
+        "endMs": 33847,
+        "startChar": 139,
+        "endChar": 141
+      },
+      {
+        "word": "ملف",
+        "startMs": 33847,
+        "endMs": 34700,
+        "startChar": 142,
+        "endChar": 145
+      },
+      {
+        "word": "تعطيه",
+        "startMs": 34700,
+        "endMs": 36122,
+        "startChar": 146,
+        "endChar": 151
+      },
+      {
+        "word": "اسمًا",
+        "startMs": 36122,
+        "endMs": 37544,
+        "startChar": 152,
+        "endChar": 157
+      },
+      {
+        "word": "يعبر",
+        "startMs": 37544,
+        "endMs": 38682,
+        "startChar": 158,
+        "endChar": 162
+      },
+      {
+        "word": "عن",
+        "startMs": 38682,
+        "endMs": 39251,
+        "startChar": 163,
+        "endChar": 165
+      },
+      {
+        "word": "المحتوى",
+        "startMs": 39251,
+        "endMs": 41242,
+        "startChar": 166,
+        "endChar": 173
+      },
+      {
+        "word": "داخله",
+        "startMs": 41242,
+        "endMs": 42664,
+        "startChar": 174,
+        "endChar": 179
+      },
+      {
+        "word": "لسهولة",
+        "startMs": 42664,
+        "endMs": 44370,
+        "startChar": 180,
+        "endChar": 186
+      },
+      {
+        "word": "التنظيم",
+        "startMs": 44370,
+        "endMs": 46361,
+        "startChar": 187,
+        "endChar": 194
+      },
+      {
+        "word": "حتى",
+        "startMs": 46361,
+        "endMs": 47214,
+        "startChar": 195,
+        "endChar": 198
+      },
+      {
+        "word": "لا",
+        "startMs": 47214,
+        "endMs": 47783,
+        "startChar": 199,
+        "endChar": 201
+      },
+      {
+        "word": "تتوه",
+        "startMs": 47783,
+        "endMs": 48921,
+        "startChar": 202,
+        "endChar": 206
+      },
+      {
+        "word": "بين",
+        "startMs": 48921,
+        "endMs": 49774,
+        "startChar": 207,
+        "endChar": 210
+      },
+      {
+        "word": "مجموعة",
+        "startMs": 49774,
+        "endMs": 51481,
+        "startChar": 211,
+        "endChar": 217
+      },
+      {
+        "word": "كبيرة",
+        "startMs": 51481,
+        "endMs": 52903,
+        "startChar": 218,
+        "endChar": 223
+      },
+      {
+        "word": "من",
+        "startMs": 52903,
+        "endMs": 53472,
+        "startChar": 224,
+        "endChar": 226
+      },
+      {
+        "word": "الملفات،",
+        "startMs": 53472,
+        "endMs": 55747,
+        "startChar": 227,
+        "endChar": 235
+      },
+      {
+        "word": "والملفات",
+        "startMs": 55747,
+        "endMs": 58023,
+        "startChar": 236,
+        "endChar": 244
+      },
+      {
+        "word": "تأتي",
+        "startMs": 58023,
+        "endMs": 59160,
+        "startChar": 245,
+        "endChar": 249
+      },
+      {
+        "word": "بأنواع",
+        "startMs": 59160,
+        "endMs": 60867,
+        "startChar": 250,
+        "endChar": 256
+      },
+      {
+        "word": "كثيرة",
+        "startMs": 60867,
+        "endMs": 62289,
+        "startChar": 257,
+        "endChar": 262
+      },
+      {
+        "word": "منها",
+        "startMs": 62289,
+        "endMs": 63427,
+        "startChar": 263,
+        "endChar": 267
+      },
+      {
+        "word": "النصوص",
+        "startMs": 63427,
+        "endMs": 65133,
+        "startChar": 268,
+        "endChar": 274
+      },
+      {
+        "word": "والصور",
+        "startMs": 65133,
+        "endMs": 66840,
+        "startChar": 275,
+        "endChar": 281
+      },
+      {
+        "word": "والفيديوهات",
+        "startMs": 66840,
+        "endMs": 69968,
+        "startChar": 282,
+        "endChar": 293
+      },
+      {
+        "word": "ويعبر",
+        "startMs": 69968,
+        "endMs": 71391,
+        "startChar": 294,
+        "endChar": 299
+      },
+      {
+        "word": "عن",
+        "startMs": 71391,
+        "endMs": 71959,
+        "startChar": 300,
+        "endChar": 302
+      },
+      {
+        "word": "نوع",
+        "startMs": 71959,
+        "endMs": 72813,
+        "startChar": 303,
+        "endChar": 306
+      },
+      {
+        "word": "الملف",
+        "startMs": 72813,
+        "endMs": 74235,
+        "startChar": 307,
+        "endChar": 312
+      },
+      {
+        "word": "بالامتداد",
+        "startMs": 74235,
+        "endMs": 76795,
+        "startChar": 313,
+        "endChar": 322
+      },
+      {
+        "word": "الذي",
+        "startMs": 76795,
+        "endMs": 77932,
+        "startChar": 323,
+        "endChar": 327
+      },
+      {
+        "word": "يدل",
+        "startMs": 77932,
+        "endMs": 78786,
+        "startChar": 328,
+        "endChar": 331
+      },
+      {
+        "word": "على",
+        "startMs": 78786,
+        "endMs": 79639,
+        "startChar": 332,
+        "endChar": 335
+      },
+      {
+        "word": "نوع",
+        "startMs": 79639,
+        "endMs": 80492,
+        "startChar": 336,
+        "endChar": 339
+      },
+      {
+        "word": "البيانات",
+        "startMs": 80492,
+        "endMs": 82767,
+        "startChar": 340,
+        "endChar": 348
+      },
+      {
+        "word": "داخل",
+        "startMs": 82767,
+        "endMs": 83905,
+        "startChar": 349,
+        "endChar": 353
+      },
+      {
+        "word": "الملف",
+        "startMs": 83905,
+        "endMs": 85327,
+        "startChar": 354,
+        "endChar": 359
+      },
+      {
+        "word": "ومسؤول",
+        "startMs": 85327,
+        "endMs": 87034,
+        "startChar": 360,
+        "endChar": 366
+      },
+      {
+        "word": "أيضًا",
+        "startMs": 87034,
+        "endMs": 88456,
+        "startChar": 367,
+        "endChar": 372
+      },
+      {
+        "word": "عن",
+        "startMs": 88456,
+        "endMs": 89025,
+        "startChar": 373,
+        "endChar": 375
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 89025,
+        "endMs": 91300,
+        "startChar": 376,
+        "endChar": 384
+      },
+      {
+        "word": "الذي",
+        "startMs": 91300,
+        "endMs": 92438,
+        "startChar": 385,
+        "endChar": 389
+      },
+      {
+        "word": "سيتعامل",
+        "startMs": 92438,
+        "endMs": 94429,
+        "startChar": 390,
+        "endChar": 397
+      },
+      {
+        "word": "معه",
+        "startMs": 94429,
+        "endMs": 95282,
+        "startChar": 398,
+        "endChar": 401
+      },
+      {
+        "word": "ويفتحه،",
+        "startMs": 95282,
+        "endMs": 97273,
+        "startChar": 402,
+        "endChar": 409
+      },
+      {
+        "word": "أما",
+        "startMs": 97273,
+        "endMs": 98126,
+        "startChar": 410,
+        "endChar": 413
+      },
+      {
+        "word": "مسار",
+        "startMs": 98126,
+        "endMs": 99264,
+        "startChar": 414,
+        "endChar": 418
+      },
+      {
+        "word": "الملف",
+        "startMs": 99264,
+        "endMs": 100686,
+        "startChar": 419,
+        "endChar": 424
+      },
+      {
+        "word": "فهو",
+        "startMs": 100686,
+        "endMs": 101540,
+        "startChar": 425,
+        "endChar": 428
+      },
+      {
+        "word": "العنوان",
+        "startMs": 101540,
+        "endMs": 103530,
+        "startChar": 429,
+        "endChar": 436
+      },
+      {
+        "word": "الذي",
+        "startMs": 103530,
+        "endMs": 104668,
+        "startChar": 437,
+        "endChar": 441
+      },
+      {
+        "word": "يعرف",
+        "startMs": 104668,
+        "endMs": 105806,
+        "startChar": 442,
+        "endChar": 446
+      },
+      {
+        "word": "به",
+        "startMs": 105806,
+        "endMs": 106375,
+        "startChar": 447,
+        "endChar": 449
+      },
+      {
+        "word": "الحاسوب",
+        "startMs": 106375,
+        "endMs": 108366,
+        "startChar": 450,
+        "endChar": 457
+      },
+      {
+        "word": "أي",
+        "startMs": 108366,
+        "endMs": 108935,
+        "startChar": 458,
+        "endChar": 460
+      },
+      {
+        "word": "ملف",
+        "startMs": 108935,
+        "endMs": 109788,
+        "startChar": 461,
+        "endChar": 464
+      },
+      {
+        "word": "بالضبط",
+        "startMs": 109788,
+        "endMs": 111494,
+        "startChar": 465,
+        "endChar": 471
+      },
+      {
+        "word": "ويتكون",
+        "startMs": 111494,
+        "endMs": 113201,
+        "startChar": 472,
+        "endChar": 478
+      },
+      {
+        "word": "من",
+        "startMs": 113201,
+        "endMs": 113770,
+        "startChar": 479,
+        "endChar": 481
+      },
+      {
+        "word": "القرص",
+        "startMs": 113770,
+        "endMs": 115192,
+        "startChar": 482,
+        "endChar": 487
+      },
+      {
+        "word": "والمجلد",
+        "startMs": 115192,
+        "endMs": 117183,
+        "startChar": 488,
+        "endChar": 495
+      },
+      {
+        "word": "الموجود",
+        "startMs": 117183,
+        "endMs": 119174,
+        "startChar": 496,
+        "endChar": 503
+      },
+      {
+        "word": "داخله",
+        "startMs": 119174,
+        "endMs": 120596,
+        "startChar": 504,
+        "endChar": 509
+      },
+      {
+        "word": "الملف",
+        "startMs": 120596,
+        "endMs": 122018,
+        "startChar": 510,
+        "endChar": 515
+      },
+      {
+        "word": "واسم",
+        "startMs": 122018,
+        "endMs": 123156,
+        "startChar": 516,
+        "endChar": 520
+      },
+      {
+        "word": "الملف",
+        "startMs": 123156,
+        "endMs": 124578,
+        "startChar": 521,
+        "endChar": 526
+      },
+      {
+        "word": "نفسه.",
+        "startMs": 124578,
+        "endMs": 126000,
+        "startChar": 527,
+        "endChar": 532
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

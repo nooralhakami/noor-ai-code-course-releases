@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 29,
+  "contentVersion": 30,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -525,6 +525,31 @@
         "sizeBytes": 10422314,
         "durationSeconds": 127,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 21 (127 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-22",
+      "order": 22,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما الملف؟ وكيف يميزه الحاسوب؟",
+      "subtitle": "حاوية معلومات يميزها الاسم والامتداد والمسار",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-22.json",
+      "sha256": "16026e1e2264f894596095b728c85d071077a2f497a5770d6172f1d8897ad5fb",
+      "sizeBytes": 18183,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 35978214,
+      "video": {
+        "title": "ما الملف؟ وكيف يميزه الحاسوب؟",
+        "url": "https://drive.google.com/uc?export=download&id=1kH1T1hKsRDaAjJaXqvF6TGFvJ08GPEPs",
+        "sha256": "6f4bb09a61f7f4f7539fdaf92dd8ee65578338c31d64d9048c9aa9c2efc4c3f4",
+        "sizeBytes": 35978214,
+        "durationSeconds": 126,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 22 (126 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }
