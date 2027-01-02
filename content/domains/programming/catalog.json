@@ -1,10 +1,10 @@
 {
- "contentVersion": 25,
+ "contentVersion": 26,
  "updatedAt": "2027-01-02",
  "title": "كورس الكود وAI — الدروس الصغيرة",
  "totalStages": 14,
  "totalLessons": 567,
- "availableLessons": 17,
+ "availableLessons": 18,
  "stages": [
   {
    "stage": 1,
@@ -322,7 +322,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما البيانات المحفوظة في البرنامج؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-18.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1DbCEZJe0CVjlbimyaDpntcTi_DHSNHYa",
+   "sizeBytes": 26704721,
+   "durationSec": 94,
+   "summary": "البرنامج يحتاج حفظ البيانات التي أدخلتها، كالرقمين قبل عملية الجمع، ليستخدمها ثم يعرض النتيجة، والمتغيرات طريقة لحفظ المعلومات والقيم واسترجاعها واستخدامها أثناء تشغيل البرنامج، فكل صندوق محفوظ فيه قيمة رقم أو حرف أو كلمة أو حالة مثل عدد النقاط والوقت واسم المستخدم، والمتغير مساحة تخزين لها اسم مميز ونضع داخلها بيانات نقدر نستخدمها بعد ذلك.",
+   "sha256": "b8ed290ac77461250e0128a1b95bc4d60b27f4d142849254f3d1a60f1f57ff99"
   },
   {
    "id": "lesson-019",

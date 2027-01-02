@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-18",
+  "order": 18,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 18",
+  "title": "ما البيانات المحفوظة في البرنامج؟",
+  "subtitle": "قيم يحفظها البرنامج في مساحات تخزين مسماة ليستخدمها أثناء التشغيل",
+  "goal": "فهم ما البيانات المحفوظة في البرنامج: هي المعلومات والقيم التي يحتاج البرنامج حفظها ليستخدمها أثناء التشغيل، كالرقمين المدخلين قبل الجمع وعدد النقاط والوقت واسم المستخدم، وتحفظ في متغيرات هي مساحات تخزين لها اسم مميز وفيها بيانات نستخدمها بعد ذلك.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما البيانات المحفوظة في البرنامج",
+      "paragraphs": [
+        "البرنامج يحتاج حفظ البيانات التي أدخلتها، كالرقمين قبل عملية الجمع، ليستخدمها ثم يعرض النتيجة، والمتغيرات طريقة لحفظ المعلومات والقيم واسترجاعها واستخدامها أثناء تشغيل البرنامج، فكل صندوق محفوظ فيه قيمة رقم أو حرف أو كلمة أو حالة مثل عدد النقاط والوقت واسم المستخدم، والمتغير مساحة تخزين لها اسم مميز ونضع داخلها بيانات نقدر نستخدمها بعد ذلك."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "البرنامج يحتاج حفظ البيانات التي أدخلتها، كالرقمين قبل عملية الجمع، ليستخدمها ثم يعرض النتيجة.",
+        "المتغيرات طريقة لحفظ المعلومات والقيم واسترجاعها واستخدامها أثناء تشغيل البرنامج.",
+        "كل صندوق محفوظ فيه قيمة: رقم أو حرف أو كلمة أو حالة، مثل عدد النقاط والوقت واسم المستخدم.",
+        "المتغير مساحة تخزين لها اسم مميز ونضع داخلها بيانات نقدر نستخدمها بعد ذلك."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "لماذا يحفظ البرنامج البيانات؟",
+      "options": [
+        "ليستخدمها أثناء التشغيل ثم يعرض النتيجة.",
+        "ليخفيها عن المستخدم.",
+        "لأنه لا يحتاجها."
+      ],
+      "correctIndex": 0,
+      "explanation": "البرنامج يحفظ القيم كالرقمين المدخلين ليستخدمهما في الجمع ثم يعرض النتيجة."
+    },
+    {
+      "id": 2,
+      "question": "أي مما يلي مثال على بيانات محفوظة في البرنامج؟",
+      "options": [
+        "عدد النقاط والوقت واسم المستخدم.",
+        "لون غلاف الحاسوب.",
+        "اسم الشركة المصنعة للشاشة."
+      ],
+      "correctIndex": 0,
+      "explanation": "من القيم المحفوظة عدد النقاط والوقت واسم المستخدم، وهي رقم أو حرف أو كلمة أو حالة."
+    },
+    {
+      "id": 3,
+      "question": "ما المتغير الذي تحفظ فيه البيانات؟",
+      "options": [
+        "مساحة تخزين لها اسم مميز وفيها بيانات نستخدمها بعد ذلك.",
+        "زر في لوحة المفاتيح.",
+        "نتيجة تظهر مرة واحدة ولا تحفظ."
+      ],
+      "correctIndex": 0,
+      "explanation": "المتغير مساحة تخزين لها اسم مميز ونضع داخلها بيانات نقدر نستخدمها بعد ذلك."
+    }
+  ],
+  "video": {
+    "title": "ما البيانات المحفوظة في البرنامج؟",
+    "url": "https://drive.google.com/uc?export=download&id=1DbCEZJe0CVjlbimyaDpntcTi_DHSNHYa",
+    "sha256": "b8ed290ac77461250e0128a1b95bc4d60b27f4d142849254f3d1a60f1f57ff99",
+    "sizeBytes": 26704721,
+    "durationSeconds": 94,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 18 (94 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "البرنامج",
+        "startMs": 0,
+        "endMs": 2611,
+        "startChar": 0,
+        "endChar": 8
+      },
+      {
+        "word": "يحتاج",
+        "startMs": 2611,
+        "endMs": 4243,
+        "startChar": 9,
+        "endChar": 14
+      },
+      {
+        "word": "حفظ",
+        "startMs": 4243,
+        "endMs": 5222,
+        "startChar": 15,
+        "endChar": 18
+      },
+      {
+        "word": "البيانات",
+        "startMs": 5222,
+        "endMs": 7833,
+        "startChar": 19,
+        "endChar": 27
+      },
+      {
+        "word": "التي",
+        "startMs": 7833,
+        "endMs": 9139,
+        "startChar": 28,
+        "endChar": 32
+      },
+      {
+        "word": "أدخلتها،",
+        "startMs": 9139,
+        "endMs": 11750,
+        "startChar": 33,
+        "endChar": 41
+      },
+      {
+        "word": "كالرقمين",
+        "startMs": 11750,
+        "endMs": 14361,
+        "startChar": 42,
+        "endChar": 50
+      },
+      {
+        "word": "قبل",
+        "startMs": 14361,
+        "endMs": 15340,
+        "startChar": 51,
+        "endChar": 54
+      },
+      {
+        "word": "عملية",
+        "startMs": 15340,
+        "endMs": 16972,
+        "startChar": 55,
+        "endChar": 60
+      },
+      {
+        "word": "الجمع،",
+        "startMs": 16972,
+        "endMs": 18931,
+        "startChar": 61,
+        "endChar": 67
+      },
+      {
+        "word": "ليستخدمها",
+        "startMs": 18931,
+        "endMs": 21868,
+        "startChar": 68,
+        "endChar": 77
+      },
+      {
+        "word": "ثم",
+        "startMs": 21868,
+        "endMs": 22521,
+        "startChar": 78,
+        "endChar": 80
+      },
+      {
+        "word": "يعرض",
+        "startMs": 22521,
+        "endMs": 23826,
+        "startChar": 81,
+        "endChar": 85
+      },
+      {
+        "word": "النتيجة،",
+        "startMs": 23826,
+        "endMs": 26438,
+        "startChar": 86,
+        "endChar": 94
+      },
+      {
+        "word": "والمتغيرات",
+        "startMs": 26438,
+        "endMs": 29701,
+        "startChar": 95,
+        "endChar": 105
+      },
+      {
+        "word": "طريقة",
+        "startMs": 29701,
+        "endMs": 31333,
+        "startChar": 106,
+        "endChar": 111
+      },
+      {
+        "word": "لحفظ",
+        "startMs": 31333,
+        "endMs": 32639,
+        "startChar": 112,
+        "endChar": 116
+      },
+      {
+        "word": "المعلومات",
+        "startMs": 32639,
+        "endMs": 35576,
+        "startChar": 117,
+        "endChar": 126
+      },
+      {
+        "word": "والقيم",
+        "startMs": 35576,
+        "endMs": 37535,
+        "startChar": 127,
+        "endChar": 133
+      },
+      {
+        "word": "واسترجاعها",
+        "startMs": 37535,
+        "endMs": 40799,
+        "startChar": 134,
+        "endChar": 144
+      },
+      {
+        "word": "واستخدامها",
+        "startMs": 40799,
+        "endMs": 44063,
+        "startChar": 145,
+        "endChar": 155
+      },
+      {
+        "word": "أثناء",
+        "startMs": 44063,
+        "endMs": 45694,
+        "startChar": 156,
+        "endChar": 161
+      },
+      {
+        "word": "تشغيل",
+        "startMs": 45694,
+        "endMs": 47326,
+        "startChar": 162,
+        "endChar": 167
+      },
+      {
+        "word": "البرنامج،",
+        "startMs": 47326,
+        "endMs": 50264,
+        "startChar": 168,
+        "endChar": 177
+      },
+      {
+        "word": "فكل",
+        "startMs": 50264,
+        "endMs": 51243,
+        "startChar": 178,
+        "endChar": 181
+      },
+      {
+        "word": "صندوق",
+        "startMs": 51243,
+        "endMs": 52875,
+        "startChar": 182,
+        "endChar": 187
+      },
+      {
+        "word": "محفوظ",
+        "startMs": 52875,
+        "endMs": 54507,
+        "startChar": 188,
+        "endChar": 193
+      },
+      {
+        "word": "فيه",
+        "startMs": 54507,
+        "endMs": 55486,
+        "startChar": 194,
+        "endChar": 197
+      },
+      {
+        "word": "قيمة",
+        "startMs": 55486,
+        "endMs": 56792,
+        "startChar": 198,
+        "endChar": 202
+      },
+      {
+        "word": "رقم",
+        "startMs": 56792,
+        "endMs": 57771,
+        "startChar": 203,
+        "endChar": 206
+      },
+      {
+        "word": "أو",
+        "startMs": 57771,
+        "endMs": 58424,
+        "startChar": 207,
+        "endChar": 209
+      },
+      {
+        "word": "حرف",
+        "startMs": 58424,
+        "endMs": 59403,
+        "startChar": 210,
+        "endChar": 213
+      },
+      {
+        "word": "أو",
+        "startMs": 59403,
+        "endMs": 60056,
+        "startChar": 214,
+        "endChar": 216
+      },
+      {
+        "word": "كلمة",
+        "startMs": 60056,
+        "endMs": 61361,
+        "startChar": 217,
+        "endChar": 221
+      },
+      {
+        "word": "أو",
+        "startMs": 61361,
+        "endMs": 62014,
+        "startChar": 222,
+        "endChar": 224
+      },
+      {
+        "word": "حالة",
+        "startMs": 62014,
+        "endMs": 63319,
+        "startChar": 225,
+        "endChar": 229
+      },
+      {
+        "word": "مثل",
+        "startMs": 63319,
+        "endMs": 64299,
+        "startChar": 230,
+        "endChar": 233
+      },
+      {
+        "word": "عدد",
+        "startMs": 64299,
+        "endMs": 65278,
+        "startChar": 234,
+        "endChar": 237
+      },
+      {
+        "word": "النقاط",
+        "startMs": 65278,
+        "endMs": 67236,
+        "startChar": 238,
+        "endChar": 244
+      },
+      {
+        "word": "والوقت",
+        "startMs": 67236,
+        "endMs": 69194,
+        "startChar": 245,
+        "endChar": 251
+      },
+      {
+        "word": "واسم",
+        "startMs": 69194,
+        "endMs": 70500,
+        "startChar": 252,
+        "endChar": 256
+      },
+      {
+        "word": "المستخدم،",
+        "startMs": 70500,
+        "endMs": 73438,
+        "startChar": 257,
+        "endChar": 266
+      },
+      {
+        "word": "والمتغير",
+        "startMs": 73438,
+        "endMs": 76049,
+        "startChar": 267,
+        "endChar": 275
+      },
+      {
+        "word": "مساحة",
+        "startMs": 76049,
+        "endMs": 77681,
+        "startChar": 276,
+        "endChar": 281
+      },
+      {
+        "word": "تخزين",
+        "startMs": 77681,
+        "endMs": 79312,
+        "startChar": 282,
+        "endChar": 287
+      },
+      {
+        "word": "لها",
+        "startMs": 79312,
+        "endMs": 80292,
+        "startChar": 288,
+        "endChar": 291
+      },
+      {
+        "word": "اسم",
+        "startMs": 80292,
+        "endMs": 81271,
+        "startChar": 292,
+        "endChar": 295
+      },
+      {
+        "word": "مميز",
+        "startMs": 81271,
+        "endMs": 82576,
+        "startChar": 296,
+        "endChar": 300
+      },
+      {
+        "word": "ونضع",
+        "startMs": 82576,
+        "endMs": 83882,
+        "startChar": 301,
+        "endChar": 305
+      },
+      {
+        "word": "داخلها",
+        "startMs": 83882,
+        "endMs": 85840,
+        "startChar": 306,
+        "endChar": 312
+      },
+      {
+        "word": "بيانات",
+        "startMs": 85840,
+        "endMs": 87799,
+        "startChar": 313,
+        "endChar": 319
+      },
+      {
+        "word": "نقدر",
+        "startMs": 87799,
+        "endMs": 89104,
+        "startChar": 320,
+        "endChar": 324
+      },
+      {
+        "word": "نستخدمها",
+        "startMs": 89104,
+        "endMs": 91715,
+        "startChar": 325,
+        "endChar": 333
+      },
+      {
+        "word": "بعد",
+        "startMs": 91715,
+        "endMs": 92694,
+        "startChar": 334,
+        "endChar": 337
+      },
+      {
+        "word": "ذلك.",
+        "startMs": 92694,
+        "endMs": 94000,
+        "startChar": 338,
+        "endChar": 342
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "domainsVersion": 10,
+ "domainsVersion": 11,
  "updatedAt": "2027-01-02",
  "defaultDomainId": "programming",
  "masterAccessPolicy": {
@@ -21,7 +21,7 @@
    "accentHex": "#2563EB",
    "totalStages": 14,
    "totalLessons": 567,
-   "availableLessons": 17,
+   "availableLessons": 18,
    "status": "active",
    "catalogAsset": "curriculum_567.json",
    "catalogUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/programming/catalog.json",

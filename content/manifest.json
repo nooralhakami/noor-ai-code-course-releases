@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 25,
+  "contentVersion": 26,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -425,6 +425,31 @@
         "sizeBytes": 15697300,
         "durationSeconds": 80,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 17 (80 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-18",
+      "order": 18,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما البيانات المحفوظة في البرنامج؟",
+      "subtitle": "قيم يحفظها البرنامج في مساحات تخزين مسماة ليستخدمها أثناء التشغيل",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-18.json",
+      "sha256": "1a758450431c8ea7884f7b88853f27f199edf736c651293aa2f630702a3a3cf3",
+      "sizeBytes": 12809,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 26704721,
+      "video": {
+        "title": "ما البيانات المحفوظة في البرنامج؟",
+        "url": "https://drive.google.com/uc?export=download&id=1DbCEZJe0CVjlbimyaDpntcTi_DHSNHYa",
+        "sha256": "b8ed290ac77461250e0128a1b95bc4d60b27f4d142849254f3d1a60f1f57ff99",
+        "sizeBytes": 26704721,
+        "durationSeconds": 94,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 18 (94 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }
