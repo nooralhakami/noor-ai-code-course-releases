@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 32,
+  "contentVersion": 33,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -600,6 +600,31 @@
         "sizeBytes": 8806954,
         "durationSeconds": 129,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 24 (129 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-25",
+      "order": 25,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "كيف يفكر المبرمج في حل مشكلة؟",
+      "subtitle": "يفهم المشكلة أولًا والكود آخر مرحلة",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-25.json",
+      "sha256": "7de564c4ffbf54c28b960c16e8e7dee9589230335ec29c1715e3c67c979cdafc",
+      "sizeBytes": 21726,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 24942274,
+      "video": {
+        "title": "كيف يفكر المبرمج في حل مشكلة؟",
+        "url": "https://drive.google.com/uc?export=download&id=1-4kIX_U4NjWYrnC2VERBhSzjxx2MIEHl",
+        "sha256": "6e3b4a33a0c6005c34a9a582a903e0d048edd7a5471b4988de4ac1a85e5862b9",
+        "sizeBytes": 24942274,
+        "durationSeconds": 104,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 25 (104 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }

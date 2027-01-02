@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-25",
+  "order": 25,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 25",
+  "title": "كيف يفكر المبرمج في حل مشكلة؟",
+  "subtitle": "يفهم المشكلة أولًا والكود آخر مرحلة",
+  "goal": "فهم كيف يفكر المبرمج في حل مشكلة: البرمجة تفكير منطقي لا مجرد كتابة أوامر، يفهم المطلوب بدقة قبل الكود كرسمة البيت قبل بنائه، ويحلل المشكلة ويفكر في منطق الحل، فالكود آخر مرحلة وليس أول خطوة.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "كيف يفكر المبرمج في حل مشكلة",
+      "paragraphs": [
+        "البرمجة ليست مجرد كتابة أوامر بل هي فن التفكير المنطقي لحل مشكلة ما، فعندما تكتب كودًا أنت تقول للحاسوب افعل كذا ثم كذا لكن إن لم تكن فكرتك واضحة لن يستطيع فهمك، وحل المشكلات هو القدرة على فهم ما يطلب منك بدقة ثم تقسيمه إلى خطوات واضحة وأخيرًا تحويلها إلى كود، وأكبر غلطة للمبتدئ أنه يفتح محرر الكود ويبدأ يكتب على طول كأنك تبني بيتًا من غير رسمة ولا خطة فستهدم وتعيد كثيرًا، فالتفكير قبل الكتابة هو الرسمة التي توفر وقتًا ومجهودًا، والمبرمج الحقيقي لا يبدأ بكتابة الكود بل يفهم الفكرة والمشكلة ويحللها ويقسمها خطوات صغيرة ثم يفكر في المنطق الذي سيجعل الحل يعمل، لأن الكود بالنسبة له آخر مرحلة في الشغل وليس أول خطوة."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "البرمجة ليست مجرد كتابة أوامر، بل فن التفكير المنطقي لحل مشكلة ما.",
+        "إن لم تكن فكرتك واضحة لن يستطيع الحاسوب فهمك، فافهم ما يطلب منك بدقة أولًا.",
+        "أكبر غلطة للمبتدئ أن يبدأ الكود على طول، كمن يبني بيتًا من غير رسمة ولا خطة فيهدم ويعيد كثيرًا.",
+        "المبرمج الحقيقي يفهم المشكلة ويحللها ويفكر في منطق الحل، فالكود آخر مرحلة وليس أول خطوة."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "كيف يفكر المبرمج في حل مشكلة؟",
+      "options": [
+        "يفهم المطلوب بدقة ويفكر في منطق الحل قبل الكود.",
+        "يفتح محرر الكود ويكتب على طول.",
+        "يحفظ أوامر كثيرة ثم ينسخ حلًا جاهزًا."
+      ],
+      "correctIndex": 0,
+      "explanation": "البرمجة تفكير منطقي: فهم المطلوب بدقة ثم خطوات واضحة ثم تحويلها إلى كود."
+    },
+    {
+      "id": 2,
+      "question": "لماذا لا يبدأ المبرمج بالكود مباشرة؟",
+      "options": [
+        "لأن الكود لا يحتاج إلى تفكير.",
+        "كمن يبني بيتًا من غير رسمة فيهدم ويعيد كثيرًا.",
+        "لأن محرر الكود يفتح في النهاية فقط."
+      ],
+      "correctIndex": 1,
+      "explanation": "التفكير قبل الكتابة هو الرسمة والخطة التي توفر وقتًا ومجهودًا."
+    },
+    {
+      "id": 3,
+      "question": "ما مكان الكود في عمل المبرمج الحقيقي؟",
+      "options": [
+        "أول خطوة عندما يرى المشكلة.",
+        "بديل عن فهم المشكلة وتحليلها.",
+        "آخر مرحلة بعد فهم المشكلة والتفكير في منطق الحل."
+      ],
+      "correctIndex": 2,
+      "explanation": "المبرمج يفهم ويحلل ويفكر في المنطق أولًا، فالكود آخر مرحلة وليس أول خطوة."
+    }
+  ],
+  "video": {
+    "title": "كيف يفكر المبرمج في حل مشكلة؟",
+    "url": "https://drive.google.com/uc?export=download&id=1-4kIX_U4NjWYrnC2VERBhSzjxx2MIEHl",
+    "sha256": "6e3b4a33a0c6005c34a9a582a903e0d048edd7a5471b4988de4ac1a85e5862b9",
+    "sizeBytes": 24942274,
+    "durationSeconds": 104,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 25 (104 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "البرمجة",
+        "startMs": 0,
+        "endMs": 1447,
+        "startChar": 0,
+        "endChar": 7
+      },
+      {
+        "word": "ليست",
+        "startMs": 1447,
+        "endMs": 2274,
+        "startChar": 8,
+        "endChar": 12
+      },
+      {
+        "word": "مجرد",
+        "startMs": 2274,
+        "endMs": 3101,
+        "startChar": 13,
+        "endChar": 17
+      },
+      {
+        "word": "كتابة",
+        "startMs": 3101,
+        "endMs": 4135,
+        "startChar": 18,
+        "endChar": 23
+      },
+      {
+        "word": "أوامر",
+        "startMs": 4135,
+        "endMs": 5169,
+        "startChar": 24,
+        "endChar": 29
+      },
+      {
+        "word": "بل",
+        "startMs": 5169,
+        "endMs": 5583,
+        "startChar": 30,
+        "endChar": 32
+      },
+      {
+        "word": "هي",
+        "startMs": 5583,
+        "endMs": 5996,
+        "startChar": 33,
+        "endChar": 35
+      },
+      {
+        "word": "فن",
+        "startMs": 5996,
+        "endMs": 6410,
+        "startChar": 36,
+        "endChar": 38
+      },
+      {
+        "word": "التفكير",
+        "startMs": 6410,
+        "endMs": 7857,
+        "startChar": 39,
+        "endChar": 46
+      },
+      {
+        "word": "المنطقي",
+        "startMs": 7857,
+        "endMs": 9304,
+        "startChar": 47,
+        "endChar": 54
+      },
+      {
+        "word": "لحل",
+        "startMs": 9304,
+        "endMs": 9924,
+        "startChar": 55,
+        "endChar": 58
+      },
+      {
+        "word": "مشكلة",
+        "startMs": 9924,
+        "endMs": 10958,
+        "startChar": 59,
+        "endChar": 64
+      },
+      {
+        "word": "ما،",
+        "startMs": 10958,
+        "endMs": 11579,
+        "startChar": 65,
+        "endChar": 68
+      },
+      {
+        "word": "فعندما",
+        "startMs": 11579,
+        "endMs": 12819,
+        "startChar": 69,
+        "endChar": 75
+      },
+      {
+        "word": "تكتب",
+        "startMs": 12819,
+        "endMs": 13646,
+        "startChar": 76,
+        "endChar": 80
+      },
+      {
+        "word": "كودًا",
+        "startMs": 13646,
+        "endMs": 14680,
+        "startChar": 81,
+        "endChar": 86
+      },
+      {
+        "word": "أنت",
+        "startMs": 14680,
+        "endMs": 15300,
+        "startChar": 87,
+        "endChar": 90
+      },
+      {
+        "word": "تقول",
+        "startMs": 15300,
+        "endMs": 16127,
+        "startChar": 91,
+        "endChar": 95
+      },
+      {
+        "word": "للحاسوب",
+        "startMs": 16127,
+        "endMs": 17575,
+        "startChar": 96,
+        "endChar": 103
+      },
+      {
+        "word": "افعل",
+        "startMs": 17575,
+        "endMs": 18402,
+        "startChar": 104,
+        "endChar": 108
+      },
+      {
+        "word": "كذا",
+        "startMs": 18402,
+        "endMs": 19022,
+        "startChar": 109,
+        "endChar": 112
+      },
+      {
+        "word": "ثم",
+        "startMs": 19022,
+        "endMs": 19435,
+        "startChar": 113,
+        "endChar": 115
+      },
+      {
+        "word": "كذا",
+        "startMs": 19435,
+        "endMs": 20056,
+        "startChar": 116,
+        "endChar": 119
+      },
+      {
+        "word": "لكن",
+        "startMs": 20056,
+        "endMs": 20676,
+        "startChar": 120,
+        "endChar": 123
+      },
+      {
+        "word": "إن",
+        "startMs": 20676,
+        "endMs": 21089,
+        "startChar": 124,
+        "endChar": 126
+      },
+      {
+        "word": "لم",
+        "startMs": 21089,
+        "endMs": 21503,
+        "startChar": 127,
+        "endChar": 129
+      },
+      {
+        "word": "تكن",
+        "startMs": 21503,
+        "endMs": 22123,
+        "startChar": 130,
+        "endChar": 133
+      },
+      {
+        "word": "فكرتك",
+        "startMs": 22123,
+        "endMs": 23157,
+        "startChar": 134,
+        "endChar": 139
+      },
+      {
+        "word": "واضحة",
+        "startMs": 23157,
+        "endMs": 24191,
+        "startChar": 140,
+        "endChar": 145
+      },
+      {
+        "word": "لن",
+        "startMs": 24191,
+        "endMs": 24604,
+        "startChar": 146,
+        "endChar": 148
+      },
+      {
+        "word": "يستطيع",
+        "startMs": 24604,
+        "endMs": 25845,
+        "startChar": 149,
+        "endChar": 155
+      },
+      {
+        "word": "فهمك،",
+        "startMs": 25845,
+        "endMs": 26879,
+        "startChar": 156,
+        "endChar": 161
+      },
+      {
+        "word": "وحل",
+        "startMs": 26879,
+        "endMs": 27499,
+        "startChar": 162,
+        "endChar": 165
+      },
+      {
+        "word": "المشكلات",
+        "startMs": 27499,
+        "endMs": 29153,
+        "startChar": 166,
+        "endChar": 174
+      },
+      {
+        "word": "هو",
+        "startMs": 29153,
+        "endMs": 29567,
+        "startChar": 175,
+        "endChar": 177
+      },
+      {
+        "word": "القدرة",
+        "startMs": 29567,
+        "endMs": 30807,
+        "startChar": 178,
+        "endChar": 184
+      },
+      {
+        "word": "على",
+        "startMs": 30807,
+        "endMs": 31427,
+        "startChar": 185,
+        "endChar": 188
+      },
+      {
+        "word": "فهم",
+        "startMs": 31427,
+        "endMs": 32048,
+        "startChar": 189,
+        "endChar": 192
+      },
+      {
+        "word": "ما",
+        "startMs": 32048,
+        "endMs": 32461,
+        "startChar": 193,
+        "endChar": 195
+      },
+      {
+        "word": "يطلب",
+        "startMs": 32461,
+        "endMs": 33288,
+        "startChar": 196,
+        "endChar": 200
+      },
+      {
+        "word": "منك",
+        "startMs": 33288,
+        "endMs": 33909,
+        "startChar": 201,
+        "endChar": 204
+      },
+      {
+        "word": "بدقة",
+        "startMs": 33909,
+        "endMs": 34736,
+        "startChar": 205,
+        "endChar": 209
+      },
+      {
+        "word": "ثم",
+        "startMs": 34736,
+        "endMs": 35149,
+        "startChar": 210,
+        "endChar": 212
+      },
+      {
+        "word": "تقسيمه",
+        "startMs": 35149,
+        "endMs": 36390,
+        "startChar": 213,
+        "endChar": 219
+      },
+      {
+        "word": "إلى",
+        "startMs": 36390,
+        "endMs": 37010,
+        "startChar": 220,
+        "endChar": 223
+      },
+      {
+        "word": "خطوات",
+        "startMs": 37010,
+        "endMs": 38044,
+        "startChar": 224,
+        "endChar": 229
+      },
+      {
+        "word": "واضحة",
+        "startMs": 38044,
+        "endMs": 39078,
+        "startChar": 230,
+        "endChar": 235
+      },
+      {
+        "word": "وأخيرًا",
+        "startMs": 39078,
+        "endMs": 40525,
+        "startChar": 236,
+        "endChar": 243
+      },
+      {
+        "word": "تحويلها",
+        "startMs": 40525,
+        "endMs": 41972,
+        "startChar": 244,
+        "endChar": 251
+      },
+      {
+        "word": "إلى",
+        "startMs": 41972,
+        "endMs": 42592,
+        "startChar": 252,
+        "endChar": 255
+      },
+      {
+        "word": "كود،",
+        "startMs": 42592,
+        "endMs": 43419,
+        "startChar": 256,
+        "endChar": 260
+      },
+      {
+        "word": "وأكبر",
+        "startMs": 43419,
+        "endMs": 44453,
+        "startChar": 261,
+        "endChar": 266
+      },
+      {
+        "word": "غلطة",
+        "startMs": 44453,
+        "endMs": 45280,
+        "startChar": 267,
+        "endChar": 271
+      },
+      {
+        "word": "للمبتدئ",
+        "startMs": 45280,
+        "endMs": 46728,
+        "startChar": 272,
+        "endChar": 279
+      },
+      {
+        "word": "أنه",
+        "startMs": 46728,
+        "endMs": 47348,
+        "startChar": 280,
+        "endChar": 283
+      },
+      {
+        "word": "يفتح",
+        "startMs": 47348,
+        "endMs": 48175,
+        "startChar": 284,
+        "endChar": 288
+      },
+      {
+        "word": "محرر",
+        "startMs": 48175,
+        "endMs": 49002,
+        "startChar": 289,
+        "endChar": 293
+      },
+      {
+        "word": "الكود",
+        "startMs": 49002,
+        "endMs": 50036,
+        "startChar": 294,
+        "endChar": 299
+      },
+      {
+        "word": "ويبدأ",
+        "startMs": 50036,
+        "endMs": 51070,
+        "startChar": 300,
+        "endChar": 305
+      },
+      {
+        "word": "يكتب",
+        "startMs": 51070,
+        "endMs": 51897,
+        "startChar": 306,
+        "endChar": 310
+      },
+      {
+        "word": "على",
+        "startMs": 51897,
+        "endMs": 52517,
+        "startChar": 311,
+        "endChar": 314
+      },
+      {
+        "word": "طول",
+        "startMs": 52517,
+        "endMs": 53137,
+        "startChar": 315,
+        "endChar": 318
+      },
+      {
+        "word": "كأنك",
+        "startMs": 53137,
+        "endMs": 53964,
+        "startChar": 319,
+        "endChar": 323
+      },
+      {
+        "word": "تبني",
+        "startMs": 53964,
+        "endMs": 54791,
+        "startChar": 324,
+        "endChar": 328
+      },
+      {
+        "word": "بيتًا",
+        "startMs": 54791,
+        "endMs": 55825,
+        "startChar": 329,
+        "endChar": 334
+      },
+      {
+        "word": "من",
+        "startMs": 55825,
+        "endMs": 56239,
+        "startChar": 335,
+        "endChar": 337
+      },
+      {
+        "word": "غير",
+        "startMs": 56239,
+        "endMs": 56859,
+        "startChar": 338,
+        "endChar": 341
+      },
+      {
+        "word": "رسمة",
+        "startMs": 56859,
+        "endMs": 57686,
+        "startChar": 342,
+        "endChar": 346
+      },
+      {
+        "word": "ولا",
+        "startMs": 57686,
+        "endMs": 58306,
+        "startChar": 347,
+        "endChar": 350
+      },
+      {
+        "word": "خطة",
+        "startMs": 58306,
+        "endMs": 58926,
+        "startChar": 351,
+        "endChar": 354
+      },
+      {
+        "word": "فستهدم",
+        "startMs": 58926,
+        "endMs": 60167,
+        "startChar": 355,
+        "endChar": 361
+      },
+      {
+        "word": "وتعيد",
+        "startMs": 60167,
+        "endMs": 61201,
+        "startChar": 362,
+        "endChar": 367
+      },
+      {
+        "word": "كثيرًا،",
+        "startMs": 61201,
+        "endMs": 62648,
+        "startChar": 368,
+        "endChar": 375
+      },
+      {
+        "word": "فالتفكير",
+        "startMs": 62648,
+        "endMs": 64302,
+        "startChar": 376,
+        "endChar": 384
+      },
+      {
+        "word": "قبل",
+        "startMs": 64302,
+        "endMs": 64922,
+        "startChar": 385,
+        "endChar": 388
+      },
+      {
+        "word": "الكتابة",
+        "startMs": 64922,
+        "endMs": 66370,
+        "startChar": 389,
+        "endChar": 396
+      },
+      {
+        "word": "هو",
+        "startMs": 66370,
+        "endMs": 66783,
+        "startChar": 397,
+        "endChar": 399
+      },
+      {
+        "word": "الرسمة",
+        "startMs": 66783,
+        "endMs": 68024,
+        "startChar": 400,
+        "endChar": 406
+      },
+      {
+        "word": "التي",
+        "startMs": 68024,
+        "endMs": 68851,
+        "startChar": 407,
+        "endChar": 411
+      },
+      {
+        "word": "توفر",
+        "startMs": 68851,
+        "endMs": 69678,
+        "startChar": 412,
+        "endChar": 416
+      },
+      {
+        "word": "وقتًا",
+        "startMs": 69678,
+        "endMs": 70712,
+        "startChar": 417,
+        "endChar": 422
+      },
+      {
+        "word": "ومجهودًا،",
+        "startMs": 70712,
+        "endMs": 72573,
+        "startChar": 423,
+        "endChar": 432
+      },
+      {
+        "word": "والمبرمج",
+        "startMs": 72573,
+        "endMs": 74227,
+        "startChar": 433,
+        "endChar": 441
+      },
+      {
+        "word": "الحقيقي",
+        "startMs": 74227,
+        "endMs": 75674,
+        "startChar": 442,
+        "endChar": 449
+      },
+      {
+        "word": "لا",
+        "startMs": 75674,
+        "endMs": 76087,
+        "startChar": 450,
+        "endChar": 452
+      },
+      {
+        "word": "يبدأ",
+        "startMs": 76087,
+        "endMs": 76915,
+        "startChar": 453,
+        "endChar": 457
+      },
+      {
+        "word": "بكتابة",
+        "startMs": 76915,
+        "endMs": 78155,
+        "startChar": 458,
+        "endChar": 464
+      },
+      {
+        "word": "الكود",
+        "startMs": 78155,
+        "endMs": 79189,
+        "startChar": 465,
+        "endChar": 470
+      },
+      {
+        "word": "بل",
+        "startMs": 79189,
+        "endMs": 79602,
+        "startChar": 471,
+        "endChar": 473
+      },
+      {
+        "word": "يفهم",
+        "startMs": 79602,
+        "endMs": 80429,
+        "startChar": 474,
+        "endChar": 478
+      },
+      {
+        "word": "الفكرة",
+        "startMs": 80429,
+        "endMs": 81670,
+        "startChar": 479,
+        "endChar": 485
+      },
+      {
+        "word": "والمشكلة",
+        "startMs": 81670,
+        "endMs": 83324,
+        "startChar": 486,
+        "endChar": 494
+      },
+      {
+        "word": "ويحللها",
+        "startMs": 83324,
+        "endMs": 84771,
+        "startChar": 495,
+        "endChar": 502
+      },
+      {
+        "word": "ويقسمها",
+        "startMs": 84771,
+        "endMs": 86219,
+        "startChar": 503,
+        "endChar": 510
+      },
+      {
+        "word": "خطوات",
+        "startMs": 86219,
+        "endMs": 87252,
+        "startChar": 511,
+        "endChar": 516
+      },
+      {
+        "word": "صغيرة",
+        "startMs": 87252,
+        "endMs": 88286,
+        "startChar": 517,
+        "endChar": 522
+      },
+      {
+        "word": "ثم",
+        "startMs": 88286,
+        "endMs": 88700,
+        "startChar": 523,
+        "endChar": 525
+      },
+      {
+        "word": "يفكر",
+        "startMs": 88700,
+        "endMs": 89527,
+        "startChar": 526,
+        "endChar": 530
+      },
+      {
+        "word": "في",
+        "startMs": 89527,
+        "endMs": 89940,
+        "startChar": 531,
+        "endChar": 533
+      },
+      {
+        "word": "المنطق",
+        "startMs": 89940,
+        "endMs": 91181,
+        "startChar": 534,
+        "endChar": 540
+      },
+      {
+        "word": "الذي",
+        "startMs": 91181,
+        "endMs": 92008,
+        "startChar": 541,
+        "endChar": 545
+      },
+      {
+        "word": "سيجعل",
+        "startMs": 92008,
+        "endMs": 93042,
+        "startChar": 546,
+        "endChar": 551
+      },
+      {
+        "word": "الحل",
+        "startMs": 93042,
+        "endMs": 93869,
+        "startChar": 552,
+        "endChar": 556
+      },
+      {
+        "word": "يعمل،",
+        "startMs": 93869,
+        "endMs": 94903,
+        "startChar": 557,
+        "endChar": 562
+      },
+      {
+        "word": "لأن",
+        "startMs": 94903,
+        "endMs": 95523,
+        "startChar": 563,
+        "endChar": 566
+      },
+      {
+        "word": "الكود",
+        "startMs": 95523,
+        "endMs": 96557,
+        "startChar": 567,
+        "endChar": 572
+      },
+      {
+        "word": "بالنسبة",
+        "startMs": 96557,
+        "endMs": 98004,
+        "startChar": 573,
+        "endChar": 580
+      },
+      {
+        "word": "له",
+        "startMs": 98004,
+        "endMs": 98417,
+        "startChar": 581,
+        "endChar": 583
+      },
+      {
+        "word": "آخر",
+        "startMs": 98417,
+        "endMs": 99038,
+        "startChar": 584,
+        "endChar": 587
+      },
+      {
+        "word": "مرحلة",
+        "startMs": 99038,
+        "endMs": 100072,
+        "startChar": 588,
+        "endChar": 593
+      },
+      {
+        "word": "في",
+        "startMs": 100072,
+        "endMs": 100485,
+        "startChar": 594,
+        "endChar": 596
+      },
+      {
+        "word": "الشغل",
+        "startMs": 100485,
+        "endMs": 101519,
+        "startChar": 597,
+        "endChar": 602
+      },
+      {
+        "word": "وليس",
+        "startMs": 101519,
+        "endMs": 102346,
+        "startChar": 603,
+        "endChar": 607
+      },
+      {
+        "word": "أول",
+        "startMs": 102346,
+        "endMs": 102966,
+        "startChar": 608,
+        "endChar": 611
+      },
+      {
+        "word": "خطوة.",
+        "startMs": 102966,
+        "endMs": 104000,
+        "startChar": 612,
+        "endChar": 617
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}
