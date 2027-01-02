@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 3,
+  "contentVersion": 1,
+  "updatedAt": "2027-01-02",
+  "accessPolicy": {
+    "freeLessonsCount": 7,
+    "lockAfterLesson": 7,
+    "scope": "domain",
+    "verificationScheme": "pbkdf2-hmac-sha256",
+    "iterations": 100000,
+    "saltHex": "ad05e427061dcb60c76ebf30cae8d673",
+    "codeHashHex": "aebc8b43cd427d635a284ecdc5899cf48168da154b8ca3b876c20a24faf40ef3"
+  },
+  "lessons": []
+}

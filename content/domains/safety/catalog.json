@@ -1,0 +1,2162 @@
+{
+ "contentVersion": 1,
+ "updatedAt": "2027-01-02",
+ "title": "كورس السلامة والصحة المهنية (OHS) — الدروس الذرية",
+ "totalStages": 14,
+ "totalLessons": 260,
+ "availableLessons": 0,
+ "stages": [
+  {
+   "stage": 1,
+   "title": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "lessonCount": 18
+  },
+  {
+   "stage": 2,
+   "title": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "lessonCount": 20
+  },
+  {
+   "stage": 3,
+   "title": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "lessonCount": 18
+  },
+  {
+   "stage": 4,
+   "title": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "lessonCount": 20
+  },
+  {
+   "stage": 5,
+   "title": "العمل على ارتفاعات والسقالات والسلالم",
+   "lessonCount": 20
+  },
+  {
+   "stage": 6,
+   "title": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "lessonCount": 18
+  },
+  {
+   "stage": 7,
+   "title": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "lessonCount": 20
+  },
+  {
+   "stage": 8,
+   "title": "السلامة من الحريق والإخلاء والطوارئ",
+   "lessonCount": 20
+  },
+  {
+   "stage": 9,
+   "title": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "lessonCount": 18
+  },
+  {
+   "stage": 10,
+   "title": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "lessonCount": 20
+  },
+  {
+   "stage": 11,
+   "title": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "lessonCount": 18
+  },
+  {
+   "stage": 12,
+   "title": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "lessonCount": 16
+  },
+  {
+   "stage": 13,
+   "title": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "lessonCount": 18
+  },
+  {
+   "stage": 14,
+   "title": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "lessonCount": 16
+  }
+ ],
+ "lessons": [
+  {
+   "id": "safety-lesson-001",
+   "order": 1,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بالسلامة والصحة المهنية (OHS)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-002",
+   "order": 2,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما الفرق بين السلامة المهنية والصحة المهنية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-003",
+   "order": 3,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما هي أهداف السلامة والصحة المهنية الرئيسية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-004",
+   "order": 4,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ماذا يعني مفهوم الخطر (Hazard)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-005",
+   "order": 5,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ماذا يعني مفهوم المخاطرة (Risk)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-006",
+   "order": 6,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما الفرق بين الخطر (Hazard) والمخاطرة (Risk)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-007",
+   "order": 7,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بالتعرض للخطر (Exposure)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-008",
+   "order": 8,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بالحادث (Incident) في بيئة العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-009",
+   "order": 9,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بإصابة العمل (Occupational Injury)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-010",
+   "order": 10,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بالمرض المهني (Occupational Disease)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-011",
+   "order": 11,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بالحادث الوشيك (Near Miss)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-012",
+   "order": 12,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما الفرق بين التصرف غير الآمن (Unsafe Act) والظرف غير الآمن (Unsafe Condition)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-013",
+   "order": 13,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما هي الأسباب الأخلاقية للالتزام بالسلامة المهنية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-014",
+   "order": 14,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما هي الأسباب القانونية للالتزام بالسلامة المهنية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-015",
+   "order": 15,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما هي الأسباب المالية لتطبيق السلامة المهنية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-016",
+   "order": 16,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما هي التكاليف المباشرة لحوادث العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-017",
+   "order": 17,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما هي التكاليف غير المباشرة لحوادث العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-018",
+   "order": 18,
+   "stage": 1,
+   "stageTitle": "مدخل إلى السلامة والصحة المهنية ومفاهيم الخطر والمخاطرة",
+   "title": "ما المقصود بثقافة السلامة (Safety Culture) داخل المنشأة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-019",
+   "order": 19,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما هي الفئات الأساسية للمخاطر في بيئة العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-020",
+   "order": 20,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر الفيزيائية (Physical Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-021",
+   "order": 21,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر الكيميائية (Chemical Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-022",
+   "order": 22,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر البيولوجية (Biological Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-023",
+   "order": 23,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر الميكانيكية (Mechanical Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-024",
+   "order": 24,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر الكهربائية (Electrical Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-025",
+   "order": 25,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر الإرجونومية (Ergonomic Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-026",
+   "order": 26,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالمخاطر النفسية والاجتماعية في العمل (Psychosocial Hazards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-027",
+   "order": 27,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "كيف نُحدد المخاطر من خلال الملاحظة الميدانية (Workplace Inspection)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-028",
+   "order": 28,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "كيف تساعد سجلات الحوادث السابقة في اكتشاف المخاطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-029",
+   "order": 29,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بتقييم المخاطر (Risk Assessment)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-030",
+   "order": 30,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما هي الخطوات الخمس لتقييم المخاطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-031",
+   "order": 31,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بالاحتمالية (Likelihood) في تقييم المخاطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-032",
+   "order": 32,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بشدة الأثر (Severity) في تقييم المخاطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-033",
+   "order": 33,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "كيف تُحسب درجة المخاطرة باستخدام مصفوفة المخاطر (Risk Matrix)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-034",
+   "order": 34,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما الفرق بين المخاطرة الأولية (Initial Risk) والمخاطرة المتبقية (Residual Risk)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-035",
+   "order": 35,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما المقصود بتسلسل الضوابط (Hierarchy of Controls)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-036",
+   "order": 36,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "كيف يعمل الإلغاء (Elimination) والاستبدال (Substitution) كأعلى مستويات الضبط؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-037",
+   "order": 37,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "ما الفرق بين الضوابط الهندسية (Engineering Controls) والضوابط الإدارية (Administrative Controls)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-038",
+   "order": 38,
+   "stage": 2,
+   "stageTitle": "تحديد المخاطر وتقييمها وتسلسل الضوابط",
+   "title": "متى يجب مراجعة وتحديث تقييم المخاطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-039",
+   "order": 39,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما المقصود بمعدات الوقاية الشخصية (PPE)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-040",
+   "order": 40,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "لماذا تُعد معدات الوقاية الشخصية خط الدفاع الأخير؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-041",
+   "order": 41,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "متى يصبح ارتداء خوذة السلامة (Safety Helmet) إلزاميًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-042",
+   "order": 42,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما الفرق بين فئات خوذات السلامة حسب الحماية الكهربائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-043",
+   "order": 43,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "كيف نختار نظارات السلامة (Safety Glasses) المناسبة للمهمة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-044",
+   "order": 44,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "متى نستخدم واقي الوجه (Face Shield) بدل نظارة السلامة وحدها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-045",
+   "order": 45,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "متى نحتاج إلى حماية السمع (Hearing Protection)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-046",
+   "order": 46,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما الفرق بين سدادات الأذن (Earplugs) وأغطية الأذن (Earmuffs)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-047",
+   "order": 47,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما أنواع القفازات الواقية حسب نوع الخطر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-048",
+   "order": 48,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "كيف نختار حذاء السلامة (Safety Footwear) المناسب؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-049",
+   "order": 49,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "متى نستخدم الكمامات الواقية من الجسيمات (Particulate Respirators) مثل N95؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-050",
+   "order": 50,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما الفرق بين الكمامات المرشِّحة وأجهزة التنفس المزوَّدة بالهواء (SCBA)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-051",
+   "order": 51,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما المقصود باختبار ملاءمة جهاز التنفس (Fit Test)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-052",
+   "order": 52,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "متى نحتاج إلى الملابس المقاومة للهب أو المواد الكيميائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-053",
+   "order": 53,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "كيف نفحص معدات الوقاية الشخصية قبل كل استخدام؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-054",
+   "order": 54,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "كيف نُخزّن معدات الوقاية الشخصية ونحافظ عليها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-055",
+   "order": 55,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "متى يجب استبعاد واستبدال معدة الوقاية الشخصية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-056",
+   "order": 56,
+   "stage": 3,
+   "stageTitle": "معدات الوقاية الشخصية (PPE) واختيارها وفحصها",
+   "title": "ما هي مسؤوليات العامل وصاحب العمل تجاه معدات الوقاية الشخصية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-057",
+   "order": 57,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هو الخطر الكهربائي الرئيسي على جسم الإنسان؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-058",
+   "order": 58,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما الفرق بين التيار المتردد (AC) والتيار المستمر (DC) من حيث الخطورة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-059",
+   "order": 59,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "كيف يؤثر مقدار التيار الكهربائي (ملي أمبير) على جسم الإنسان؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-060",
+   "order": 60,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما المقصود بالصدمة الكهربائية (Electric Shock)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-061",
+   "order": 61,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما المقصود بالقوس الكهربائي (Arc Flash)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-062",
+   "order": 62,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما المقصود بالانفجار القوسي (Arc Blast)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-063",
+   "order": 63,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي الحروق الكهربائية وكيف تحدث؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-064",
+   "order": 64,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي أكثر المخاطر الكهربائية شيوعًا في مواقع العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-065",
+   "order": 65,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما وظيفة التأريض الكهربائي (Grounding)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-066",
+   "order": 66,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما وظيفة قاطع التسرب الأرضي (GFCI / RCD)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-067",
+   "order": 67,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما المقصود بالعزل المزدوج (Double Insulation) للأدوات الكهربائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-068",
+   "order": 68,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي حدود الاقتراب الآمنة من الخطوط الكهربائية الهوائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-069",
+   "order": 69,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي علامات تلف الأسلاك والمقابس التي توجب منع استخدامها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-070",
+   "order": 70,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما المقصود بنظام الإغلاق والتوسيم (LOTO — Lockout/Tagout)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-071",
+   "order": 71,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "متى يكون تطبيق إجراءات العزل الآمن (LOTO) إلزاميًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-072",
+   "order": 72,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي الخطوات المتسلسلة لتنفيذ العزل الآمن (LOTO)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-073",
+   "order": 73,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما المقصود بالتحقق من انعدام الطاقة (Zero Energy State)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-074",
+   "order": 74,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما الفرق بين القفل الشخصي (Lock) وبطاقة التحذير (Tag)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-075",
+   "order": 75,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي إجراءات إزالة القفل في حال غياب صاحبه؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-076",
+   "order": 76,
+   "stage": 4,
+   "stageTitle": "السلامة الكهربائية والعزل الآمن (LOTO)",
+   "title": "ما هي قواعد السلامة عند العمل قرب اللوحات الكهربائية النشطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-077",
+   "order": 77,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما المقصود بالعمل على ارتفاعات (Working at Height) وفق المعايير الشائعة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-078",
+   "order": 78,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي أبرز مخاطر العمل على ارتفاعات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-079",
+   "order": 79,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما المقصود بتسلسل الوقاية من السقوط (Fall Protection Hierarchy)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-080",
+   "order": 80,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما الفرق بين منع السقوط (Fall Prevention) وإيقاف السقوط (Fall Arrest)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-081",
+   "order": 81,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي مواصفات درابزين الحماية (Guardrail System) القياسي؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-082",
+   "order": 82,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي مكونات نظام إيقاف السقوط الشخصي (PFAS)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-083",
+   "order": 83,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "كيف نختار نقطة التثبيت (Anchor Point) الآمنة للحزام؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-084",
+   "order": 84,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "كيف نرتدي حزام السلامة كامل الجسم (Full Body Harness) بشكل صحيح؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-085",
+   "order": 85,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما المقصود بحساب مسافة السقوط الحر (Fall Clearance)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-086",
+   "order": 86,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما المقصود بصدمة التعليق (Suspension Trauma) بعد السقوط؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-087",
+   "order": 87,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي متطلبات خطة الإنقاذ عند العمل على ارتفاعات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-088",
+   "order": 88,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي الأنواع الشائعة للسلالم المحمولة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-089",
+   "order": 89,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما المقصود بقاعدة 4 إلى 1 لتثبيت السلم الممتد؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-090",
+   "order": 90,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما المقصود بقاعدة ثلاث نقاط اتصال (Three-Point Contact) على السلم؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-091",
+   "order": 91,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي الأجزاء الأساسية للسقالة الأنبوبية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-092",
+   "order": 92,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي شروط القاعدة والأرضية الآمنة قبل تركيب السقالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-093",
+   "order": 93,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي بطاقات فحص السقالات (الأخضر والأصفر والأحمر)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-094",
+   "order": 94,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "من هو الشخص المختص (Competent Person) المخوّل بفحص السقالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-095",
+   "order": 95,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "ما هي قواعد استخدام منصات العمل المرتفعة المتحركة (MEWPs)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-096",
+   "order": 96,
+   "stage": 5,
+   "stageTitle": "العمل على ارتفاعات والسقالات والسلالم",
+   "title": "كيف نمنع مخاطر سقوط الأدوات والمواد من الارتفاعات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-097",
+   "order": 97,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هو تعريف المكان المحصور (Confined Space)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-098",
+   "order": 98,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما الفرق بين المكان المحصور والمكان المحصور الذي يتطلب تصريحًا (Permit-Required)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-099",
+   "order": 99,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي أبرز الأمثلة على الأماكن المحصورة في المواقع الصناعية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-100",
+   "order": 100,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي المخاطر الجوية (Atmospheric Hazards) في الأماكن المحصورة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-101",
+   "order": 101,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي النسبة الآمنة للأكسجين داخل المكان المحصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-102",
+   "order": 102,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هو خطر الغازات القابلة للاشتعال (LEL) داخل المكان المحصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-103",
+   "order": 103,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي أبرز الغازات السامة الشائعة في الأماكن المحصورة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-104",
+   "order": 104,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي المخاطر الفيزيائية والميكانيكية داخل الأماكن المحصورة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-105",
+   "order": 105,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما المقصود بخطر الطمر أو الابتلاع (Engulfment Hazard)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-106",
+   "order": 106,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "كيف نُجري اختبار الغازات قبل دخول المكان المحصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-107",
+   "order": 107,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "لماذا يجب اختبار الهواء عند مستويات متعددة داخل المكان المحصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-108",
+   "order": 108,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما أهمية التهوية الميكانيكية (Ventilation) للمكان المحصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-109",
+   "order": 109,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هو دور المراقب الخارجي (Standby Person / Attendant)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-110",
+   "order": 110,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي مسؤوليات الشخص الداخل (Entrant)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-111",
+   "order": 111,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي مسؤوليات مشرف الدخول (Entry Supervisor)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-112",
+   "order": 112,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي وسائل الاتصال المعتمدة مع العامل داخل المكان المحصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-113",
+   "order": 113,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "لماذا يُمنع الدخول العشوائي لإنقاذ زميل فاقد الوعي في مكان محصور؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-114",
+   "order": 114,
+   "stage": 6,
+   "stageTitle": "العمل في الأماكن المحصورة (Confined Spaces)",
+   "title": "ما هي العناصر الأساسية لخطة الإنقاذ في الأماكن المحصورة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-115",
+   "order": 115,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما المقصود بالمادة الكيميائية الخطرة (Hazardous Chemical)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-116",
+   "order": 116,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي طرق دخول المواد الكيميائية إلى جسم الإنسان؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-117",
+   "order": 117,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما الفرق بين الأثر الحاد (Acute Effect) والأثر المزمن (Chronic Effect)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-118",
+   "order": 118,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما المقصود بنظام توصيل المعلومات عن المخاطر (HazCom)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-119",
+   "order": 119,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هو النظام العالمي المنسق لتصنيف المواد الكيميائية (GHS)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-120",
+   "order": 120,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي أبرز رموز الخطر (Pictograms) التسعة في نظام GHS؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-121",
+   "order": 121,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما الفرق بين كلمتي التنبيه «خطر» (Danger) و«تحذير» (Warning)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-122",
+   "order": 122,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي المعلومات الإلزامية على ملصق العبوة الكيميائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-123",
+   "order": 123,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي نشرة بيانات السلامة (SDS — Safety Data Sheet)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-124",
+   "order": 124,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي الأقسام الستة عشر لنشرة بيانات السلامة (SDS)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-125",
+   "order": 125,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "أين نجد إرشادات الإسعاف الأولي وإطفاء الحريق داخل نشرة SDS؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-126",
+   "order": 126,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما المقصود بحدود التعرض المهني (PEL / TLV)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-127",
+   "order": 127,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هو مفهوم التخزين المتوافق للمواد الكيميائية (Chemical Compatibility)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-128",
+   "order": 128,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي مخاطر خلط المواد غير المتوافقة مثل الكلور والأمونيا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-129",
+   "order": 129,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما وظيفة أحواض الاحتواء الثانوي (Secondary Containment)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-130",
+   "order": 130,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "كيف نُخزّن المواد القابلة للاشتعال بأمان؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-131",
+   "order": 131,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي خطوات الاستجابة الأولية لانسكاب مادة كيميائية (Spill Response)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-132",
+   "order": 132,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "ما هي محتويات طقم التعامل مع الانسكابات (Spill Kit)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-133",
+   "order": 133,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "متى نحتاج إلى محطة غسل العيون ودش الطوارئ (Eyewash & Safety Shower)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-134",
+   "order": 134,
+   "stage": 7,
+   "stageTitle": "المواد الكيميائية والخطرة (HazCom / GHS / SDS)",
+   "title": "كيف نُتلف النفايات الكيميائية الخطرة بطريقة آمنة ونظامية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-135",
+   "order": 135,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما المقصود بمثلث الحريق (Fire Triangle)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-136",
+   "order": 136,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما المقصود برباعي الحريق (Fire Tetrahedron)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-137",
+   "order": 137,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "كيف تنتقل الحرارة مسببة انتشار الحريق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-138",
+   "order": 138,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي فئة حرائق المواد الصلبة العادية (Class A)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-139",
+   "order": 139,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي فئة حرائق السوائل والغازات القابلة للاشتعال (Class B)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-140",
+   "order": 140,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي فئة حرائق التجهيزات الكهربائية الحية (Class C / Electrical)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-141",
+   "order": 141,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي فئة حرائق المعادن القابلة للاشتعال (Class D)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-142",
+   "order": 142,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي فئة حرائق زيوت ودهون المطابخ (Class K / F)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-143",
+   "order": 143,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي أنواع طفايات الحريق اليدوية واستخدام كل نوع؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-144",
+   "order": 144,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "لماذا يُمنع استخدام الماء لإطفاء حرائق الزيوت أو الكهرباء الحية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-145",
+   "order": 145,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي قاعدة PASS لاستخدام طفاية الحريق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-146",
+   "order": 146,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "متى يجب التوقف عن محاولة الإطفاء والمغادرة فورًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-147",
+   "order": 147,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "كيف نفحص طفاية الحريق دوريًا للتأكد من جاهزيتها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-148",
+   "order": 148,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هو الفرق بين أنظمة الكشف المبكر عن الحريق وأنظمة الإطفاء؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-149",
+   "order": 149,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي متطلبات مسالك الهروب ومخارج الطوارئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-150",
+   "order": 150,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما أهمية إشارات الإخلاء المضيئة ومخطط الطوارئ؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-151",
+   "order": 151,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي خطوات الإخلاء الآمن عند سماع إنذار الحريق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-152",
+   "order": 152,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هي وظيفة نقطة التجمع (Assembly Point) وكيف تُختار؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-153",
+   "order": 153,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "ما هو دور مسؤول الإخلاء (Fire Warden)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-154",
+   "order": 154,
+   "stage": 8,
+   "stageTitle": "السلامة من الحريق والإخلاء والطوارئ",
+   "title": "كم مرة يجب تنفيذ تمارين الإخلاء الوهمية (Fire Drills) وما الهدف منها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-155",
+   "order": 155,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي الأهداف الأساسية للإسعافات الأولية في موقع العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-156",
+   "order": 156,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما المقصود بتأمين المشهد قبل الاقتراب من المصاب؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-157",
+   "order": 157,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي خطوات التقييم الأولي للمصاب (DRABC)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-158",
+   "order": 158,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "كيف نُبلغ فرق الطوارئ والإسعاف بمعلومات دقيقة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-159",
+   "order": 159,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "متى يكون المصاب بحاجة إلى إنعاش قلبي رئوي (CPR)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-160",
+   "order": 160,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي المبادئ الأساسية لاستخدام جهاز الصدمات الآلي (AED)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-161",
+   "order": 161,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي وضعية الإفاقة (Recovery Position) ومتى تُستخدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-162",
+   "order": 162,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "كيف نُوقف النزيف الشديد مبدئيًا بطريقة آمنة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-163",
+   "order": 163,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "كيف نتعامل مع الجروح السطحية لمنع التلوث؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-164",
+   "order": 164,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما الفرق بين الحروق من الدرجة الأولى والثانية والثالثة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-165",
+   "order": 165,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هو الإسعاف الأولي الصحيح للحروق الحرارية البسيطة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-166",
+   "order": 166,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هو الإسعاف الأولي للحروق الكيميائية في الجلد أو العين؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-167",
+   "order": 167,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "كيف نتصرف عند الاشتباه بوجود كسر أو إصابة عمود فقري؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-168",
+   "order": 168,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي علامات الصدمة الطبية (Shock) وكيف نُسعف المصاب مبدئيًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-169",
+   "order": 169,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "كيف نتعامل مع حالات الاختناق الجزئي أو الكلي للبالغين؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-170",
+   "order": 170,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي علامات الإجهاد الحراري وضربة الشمس في مواقع العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-171",
+   "order": 171,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "كيف نحمي المسعف من مخاطر العدوى المنقولة بالدم؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-172",
+   "order": 172,
+   "stage": 9,
+   "stageTitle": "أساسيات الإسعافات الأولية في بيئة العمل",
+   "title": "ما هي المحتويات الأساسية لحقيبة الإسعافات الأولية في موقع العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-173",
+   "order": 173,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي أبرز المخاطر الميكانيكية في الآلات والمعدات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-174",
+   "order": 174,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما المقصود بنقاط الانحشار والسحق والقطع (Pinch & Nip Points)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-175",
+   "order": 175,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي وظيفة حواجز حماية الآلات (Machine Guarding)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-176",
+   "order": 176,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما الفرق بين الحواجز الثابتة والمتشابكة (Interlocked Guards)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-177",
+   "order": 177,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما وظيفة أزرار التوقف الطارئ (Emergency Stop)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-178",
+   "order": 178,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي قواعد السلامة عند استخدام العدد اليدوية (Hand Tools)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-179",
+   "order": 179,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي قواعد السلامة عند استخدام العدد الكهربائية المحمولة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-180",
+   "order": 180,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي مخاطر المناشير والجلاخات (Angle Grinders) وكيف نضبطها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-181",
+   "order": 181,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما المقصود بأعمال الرفع الميكانيكي (Lifting Operations)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-182",
+   "order": 182,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي خطة الرفع (Lifting Plan) ومتى تكون إلزامية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-183",
+   "order": 183,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما المقصود بالحمل التشغيلي الآمن (SWL / WLL)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-184",
+   "order": 184,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي أنواع الرافعات الشائعة في المواقع الصناعية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-185",
+   "order": 185,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي أدوات التصبين والرفع (Slings, Shackles, Hooks)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-186",
+   "order": 186,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "كيف نفحص أحبال وسلاسل الرفع قبل الاستخدام؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-187",
+   "order": 187,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "كيف تؤثر زاوية الحبال (Sling Angle) على قدرة الرفع؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-188",
+   "order": 188,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي مهام رجل الإشارة (Rigger / Signalman)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-189",
+   "order": 189,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "لماذا يُمنع الوقوف أو المرور أسفل الحمل المعلق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-190",
+   "order": 190,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي مخاطر الرياح والأرض غير المستوية على الرافعات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-191",
+   "order": 191,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "ما هي قواعد السلامة الأساسية لقيادة الرافعة الشوكية (Forklift)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-192",
+   "order": 192,
+   "stage": 10,
+   "stageTitle": "سلامة الآلات والمعدات وأعمال الرفع والرافعات",
+   "title": "كيف نُرتب مسارات المشاة لفصلهم عن حركة المعدات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-193",
+   "order": 193,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي «المخاطر الأربع القاتلة» (Fatal Four) في قطاع الإنشاءات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-194",
+   "order": 194,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي شروط تخطيط وتنظيم موقع العمل الإنشائي (Site Housekeeping)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-195",
+   "order": 195,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما أهمية فصل مناطق العمل عن حركة الجمهور والمركبات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-196",
+   "order": 196,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما المقصود بأعمال الحفر والخنادق (Excavation & Trenching)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-197",
+   "order": 197,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "لماذا يُعد انهيار التربة أخطر حوادث أعمال الحفر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-198",
+   "order": 198,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي طرق حماية جوانب الحفر (Sloping, Shoring, Shielding)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-199",
+   "order": 199,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي المسافة الآمنة لتخزين ناتج الحفر بعيدًا عن حافة الخندق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-200",
+   "order": 200,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "كيف نتحقق من وجود المرافق الأرضية (كهرباء، مياه، غاز) قبل الحفر؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-201",
+   "order": 201,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "متى يتطلب الحفر اختبار هواء باعتباره مكانًا محصورًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-202",
+   "order": 202,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي متطلبات وسائل الدخول والخروج الآمنة من الخنادق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-203",
+   "order": 203,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي مخاطر أعمال الهدم (Demolition) وكيف نخطط لها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-204",
+   "order": 204,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي قواعد السلامة عند التعامل مع الخرسانة المبللة والحديد؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-205",
+   "order": 205,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي مخاطر العمل الساخن (Hot Work) مثل اللحام والقطع في المواقع؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-206",
+   "order": 206,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي مهام مراقب الحريق (Fire Watch) أثناء وبعد العمل الساخن؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-207",
+   "order": 207,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "كيف نُخزّن أسطوانات الغاز المضغوط (الأكسجين والأسيتيلين) بأمان؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-208",
+   "order": 208,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي مخاطر سقوط الأجسام (Struck-By Hazards) في المواقع متعددة الطوابق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-209",
+   "order": 209,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "كيف نُقلل مخاطر الغبار والسيليكا في الأعمال الإنشائية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-210",
+   "order": 210,
+   "stage": 11,
+   "stageTitle": "السلامة الإنشائية وأعمال الحفر والمواقع",
+   "title": "ما هي إجراءات السلامة الأساسية أثناء تقلبات الطقس والأمطار والرياح الشديدة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-211",
+   "order": 211,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما المقصود بعلم الإرجونوميكس (Ergonomics) في بيئة العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-212",
+   "order": 212,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي الاضطرابات العضلية الهيكلية المرتبطة بالعمل (MSDs)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-213",
+   "order": 213,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي الطريقة الآمنة لرفع الأحمال يدويًا (Manual Handling)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-214",
+   "order": 214,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "كيف نُرتب محطة العمل المكتبية للوقاية من آلام الظهر والرقبة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-215",
+   "order": 215,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي مخاطر الأعمال المتكررة وكيف نخفف أثرها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-216",
+   "order": 216,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما المقصود بمخاطر الضوضاء المهنية (Occupational Noise)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-217",
+   "order": 217,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "عند أي مستوى ديسيبل يبدأ خطر فقدان السمع التدريجي؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-218",
+   "order": 218,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي مخاطر الاهتزازات اليدوية والجسمية (HAV / WBV)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-219",
+   "order": 219,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي أهمية الإضاءة السليمة في منع الأخطاء والحوادث؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-220",
+   "order": 220,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي مخاطر الإجهاد الحراري في المناخ الحار؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-221",
+   "order": 221,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي إجراءات قرار منع العمل تحت أشعة الشمس في السعودية وضوابط الراحة والترطيب؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-222",
+   "order": 222,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي مخاطر العمل في البيئات الباردة جدًا (Cold Stress)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-223",
+   "order": 223,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي أهمية جودة الهواء الداخلي والتهوية (IAQ)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-224",
+   "order": 224,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما المقصود بالفحص الطبي الدوري للعاملين في المهن الخطرة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-225",
+   "order": 225,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "كيف تؤثر ساعات العمل الطويلة والإجهاد (Fatigue) على معدل الحوادث؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-226",
+   "order": 226,
+   "stage": 12,
+   "stageTitle": "الصحة المهنية وبيئة العمل والإرجونوميكس",
+   "title": "ما هي عناصر دعم الصحة النفسية وتقليل ضغوط العمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-227",
+   "order": 227,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما المقصود بنظام تصاريح العمل (PTW — Permit to Work)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-228",
+   "order": 228,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي الأعمال التي تتطلب تصريح عمل إلزاميًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-229",
+   "order": 229,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي خطوات إصدار تصريح العمل وإغلاقه رسميًا؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-230",
+   "order": 230,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما المقصود بتحليل سلامة المهمة (JSA / JHA)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-231",
+   "order": 231,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "كيف نُعد اجتماع ما قبل العمل (Toolbox Talk) بفعالية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-232",
+   "order": 232,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي عناصر سياسة السلامة والصحة المهنية الفعالة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-233",
+   "order": 233,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "كيف تُوزع الأدوار والمسؤوليات بين الإدارة والمشرفين والعاملين؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-234",
+   "order": 234,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي مؤشرات الأداء الاستباقية (Leading Indicators) في السلامة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-235",
+   "order": 235,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي مؤشرات الأداء اللاحقة (Lagging Indicators) في السلامة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-236",
+   "order": 236,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما الفرق بين التفتيش الدوري (Inspection) والتدقيق (Audit)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-237",
+   "order": 237,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "لماذا نحقق في الحوادث الوشيكة كما نحقق في الإصابات؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-238",
+   "order": 238,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي الخطوات الفورية بعد وقوع حادث عمل؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-239",
+   "order": 239,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "كيف نجمع الأدلة والشهادات دون إلقاء اللوم الشخصي؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-240",
+   "order": 240,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما المقصود بتحليل السبب الجذري (Root Cause Analysis)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-241",
+   "order": 241,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "كيف نطبق أسلوب «الأسئلة الخمسة لماذا» (5 Whys) في التحقيق؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-242",
+   "order": 242,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما الفرق بين السبب المباشر والسبب الجذري للحادث؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-243",
+   "order": 243,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "كيف نصيغ إجراءات تصحيحية ووقائية (CAPA) قابلة للقياس؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-244",
+   "order": 244,
+   "stage": 13,
+   "stageTitle": "إدارة السلامة وتصاريح العمل والتحقيق في الحوادث",
+   "title": "ما هي عناصر تقرير التحقيق المهني في الحادث؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-245",
+   "order": 245,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هو نظام إدارة السلامة والصحة المهنية (ISO 45001:2018)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-246",
+   "order": 246,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "كيف يعمل إطار خطط–نفّذ–تحقق–صحّح (PDCA) داخل ISO 45001؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-247",
+   "order": 247,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما دور مشاركة العاملين وتشاورهم في ISO 45001؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-248",
+   "order": 248,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي أبرز متطلبات نظام العمل السعودي في السلامة والصحة المهنية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-249",
+   "order": 249,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هو دور المجلس الوطني للسلامة والصحة المهنية (NCOSH) في المملكة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-250",
+   "order": 250,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي أبرز متطلبات لائحة إدارة السلامة والصحة المهنية السعودية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-251",
+   "order": 251,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "كيف ترتبط اشتراطات الدفاع المدني وكود البناء السعودي (SBC) بالسلامة المهنية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-252",
+   "order": 252,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي أبرز ضوابط التبليغ عن حوادث العمل والأمراض المهنية في السعودية؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-253",
+   "order": 253,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي وكالة OSHA الأمريكية وما نطاق معاييرها (29 CFR 1910 / 1926)؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-254",
+   "order": 254,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي مؤسسة IOSH وما أبرز شهاداتها؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-255",
+   "order": 255,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي هيئة NEBOSH وما الفرق بين شهادة IGC ودبلومة السلامة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-256",
+   "order": 256,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما الفرق العملي بين OSHA وIOSH وNEBOSH عند اختيار مسارك المهني؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-257",
+   "order": 257,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "كيف يتدرج المسار المهني من فني سلامة إلى مشرف ثم مهندس أو مدير سلامة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-258",
+   "order": 258,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي المسؤوليات اليومية الأساسية لمشرف السلامة المحترف؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-259",
+   "order": 259,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "ما هي المهارات القيادية والتواصلية اللازمة لمهندس السلامة؟",
+   "status": "planned"
+  },
+  {
+   "id": "safety-lesson-260",
+   "order": 260,
+   "stage": 14,
+   "stageTitle": "الاحتراف وأنظمة الإدارة واللوائح السعودية والشهادات (ISO 45001 / NEBOSH / IOSH / OSHA / NCOSH)",
+   "title": "كيف يبني أخصائي السلامة خطة تطوير مهني مستمر (CPD)؟",
+   "status": "planned"
+  }
+ ]
+}

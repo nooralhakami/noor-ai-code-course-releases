@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "domainsVersion": 3,
+  "domainsVersion": 4,
   "updatedAt": "2027-01-02",
   "defaultDomainId": "programming",
   "domains": [
@@ -17,7 +17,16 @@
       "catalogAsset": "curriculum_567.json",
       "catalogUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/programming/catalog.json",
       "manifestUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/manifest.json",
-      "legacyUnprefixedStorage": true
+      "legacyUnprefixedStorage": true,
+      "accessPolicy": {
+        "freeLessonsCount": 7,
+        "lockAfterLesson": 7,
+        "scope": "domain",
+        "verificationScheme": "pbkdf2-hmac-sha256",
+        "iterations": 100000,
+        "saltHex": "c2b97a68cd0f76f00bb87f803010f1f2",
+        "codeHashHex": "0b408b46c2ab6bfd8d33421fba45a95a3a09a1e32b0c6d58f6b940673db81bd1"
+      }
     },
     {
       "id": "ai",
@@ -32,7 +41,40 @@
       "catalogAsset": "curriculum_ai_188.json",
       "catalogUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/ai/catalog.json",
       "manifestUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/ai/manifest.json",
-      "legacyUnprefixedStorage": false
+      "legacyUnprefixedStorage": false,
+      "accessPolicy": {
+        "freeLessonsCount": 7,
+        "lockAfterLesson": 7,
+        "scope": "domain",
+        "verificationScheme": "pbkdf2-hmac-sha256",
+        "iterations": 100000,
+        "saltHex": "79242ee7cb545c148f5df7c1bd114461",
+        "codeHashHex": "efc77e750114b881bf36ed94349168787c9d58b985cf2c3bd82599f3bc60f71a"
+      }
+    },
+    {
+      "id": "safety",
+      "title": "السلامة والصحة المهنية",
+      "subtitle": "260 درسًا ذريًا في 14 مرحلة من الأساسيات حتى الاحتراف والمعايير السعودية والدولية",
+      "iconKey": "safety",
+      "accentHex": "#059669",
+      "totalStages": 14,
+      "totalLessons": 260,
+      "availableLessons": 0,
+      "status": "active",
+      "catalogAsset": "curriculum_safety.json",
+      "catalogUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/safety/catalog.json",
+      "manifestUrl": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/domains/safety/manifest.json",
+      "legacyUnprefixedStorage": false,
+      "accessPolicy": {
+        "freeLessonsCount": 7,
+        "lockAfterLesson": 7,
+        "scope": "domain",
+        "verificationScheme": "pbkdf2-hmac-sha256",
+        "iterations": 100000,
+        "saltHex": "ad05e427061dcb60c76ebf30cae8d673",
+        "codeHashHex": "aebc8b43cd427d635a284ecdc5899cf48168da154b8ca3b876c20a24faf40ef3"
+      }
     }
   ]
 }
