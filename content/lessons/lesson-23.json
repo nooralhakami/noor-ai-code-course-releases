@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-23",
+  "order": 23,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 23",
+  "title": "ما المجلد؟ وكيف تنظم الملفات؟",
+  "subtitle": "حاوية للملفات تنظمها ومجلد داخل مجلد",
+  "goal": "فهم ما المجلد وكيف تنظم الملفات: المجلد حاوية للملفات نفسها لا للبيانات، تضع داخله أكثر من ملف وتنظم بالطريقة التي تناسبك، ويمكن تخزين مجلد داخل مجلد آخر، وتبقى مرتبًا بأن تكون كل حاجة في مكانها المعروف كالسنة وداخلها الشهر.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما المجلد وكيف تنظم الملفات",
+      "paragraphs": [
+        "المجلد حاوية لكنه ليس للبيانات بل للملفات نفسها، فتضع داخل المجلد أكثر من ملف وتنظم بالطريقة التي تناسبك، فالمجلدات تضع داخلها ملفات والملفات تضع داخلها بيانات، ويمكنك وضع الملفات داخل المجلدات وليس العكس، فالمجلد هو المكان الذي نضع فيه مقاطع الفيديو والصور والنصوص والبرامج ويمكن أيضًا تخزين مجلد داخل مجلد آخر، والمهم أن تبقى مرتبًا فكل حاجة تعرف ما هي ولها شغل معين ولا ترمي أي حاجة في أي حاجة، كأن تعمل مجلدًا لشغل معين وداخله مجلد السنة وداخلها مجلد الشهر فيكون كل شغلك منظمًا ومرتبًا وتعرف كيف تشتغل."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "المجلد حاوية، لكنه ليس للبيانات بل للملفات نفسها: تضع داخله أكثر من ملف وتنظم بالطريقة التي تناسبك.",
+        "المجلدات تضع داخلها ملفات، والملفات تضع داخلها بيانات، فالملفات داخل المجلدات وليس العكس.",
+        "المجلد مكان نضع فيه مقاطع الفيديو والصور والنصوص والبرامج، ويمكن أيضًا تخزين مجلد داخل مجلد آخر.",
+        "التنظيم أن تبقى مرتبًا: كل حاجة تعرف ما هي ولها شغل معين ولا ترمي أي حاجة في أي حاجة، كالسنة وداخلها الشهر."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما المجلد؟",
+      "options": [
+        "حاوية للملفات نفسها تنظمها بالطريقة التي تناسبك.",
+        "حاوية للبيانات داخل ملف واحد فقط.",
+        "برنامج يفتح الصور والفيديو."
+      ],
+      "correctIndex": 0,
+      "explanation": "المجلد حاوية للملفات نفسها، تضع داخله أكثر من ملف وتنظمها كما يناسبك."
+    },
+    {
+      "id": 2,
+      "question": "أي ترتيب هو الصحيح؟",
+      "options": [
+        "المجلد داخل الملف دائمًا.",
+        "الملفات داخل المجلدات، ويمكن مجلد داخل مجلد آخر.",
+        "البيانات داخل المجلد دون ملفات."
+      ],
+      "correctIndex": 1,
+      "explanation": "تضع الملفات داخل المجلدات وليس العكس، ويمكن تخزين مجلد داخل مجلد آخر."
+    },
+    {
+      "id": 3,
+      "question": "كيف تنظم ملفاتك؟",
+      "options": [
+        "ترمي كل حاجة في أي حاجة.",
+        "تترك كل الملفات في مكان واحد دون ترتيب.",
+        "كل حاجة في مكانها المعروف، كالسنة وداخلها الشهر."
+      ],
+      "correctIndex": 2,
+      "explanation": "التنظيم أن تعرف كل حاجة ومكانها، كمجلد السنة وداخله الشهر، فيبقى شغلك مرتبًا."
+    }
+  ],
+  "video": {
+    "title": "ما المجلد؟ وكيف تنظم الملفات؟",
+    "url": "https://drive.google.com/uc?export=download&id=1bzQZi5n8QLiTfVUGWG8dt1Rcq_6Ke7wR",
+    "sha256": "660570346bc641199ccfce45af9aa3c01b85cd537cfe1b9e456047b97c41f1ac",
+    "sizeBytes": 16504753,
+    "durationSeconds": 135,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 23 (135 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "المجلد",
+        "startMs": 0,
+        "endMs": 1938,
+        "startChar": 0,
+        "endChar": 6
+      },
+      {
+        "word": "حاوية",
+        "startMs": 1938,
+        "endMs": 3553,
+        "startChar": 7,
+        "endChar": 12
+      },
+      {
+        "word": "لكنه",
+        "startMs": 3553,
+        "endMs": 4844,
+        "startChar": 13,
+        "endChar": 17
+      },
+      {
+        "word": "ليس",
+        "startMs": 4844,
+        "endMs": 5813,
+        "startChar": 18,
+        "endChar": 21
+      },
+      {
+        "word": "للبيانات",
+        "startMs": 5813,
+        "endMs": 8397,
+        "startChar": 22,
+        "endChar": 30
+      },
+      {
+        "word": "بل",
+        "startMs": 8397,
+        "endMs": 9043,
+        "startChar": 31,
+        "endChar": 33
+      },
+      {
+        "word": "للملفات",
+        "startMs": 9043,
+        "endMs": 11304,
+        "startChar": 34,
+        "endChar": 41
+      },
+      {
+        "word": "نفسها،",
+        "startMs": 11304,
+        "endMs": 13242,
+        "startChar": 42,
+        "endChar": 48
+      },
+      {
+        "word": "فتضع",
+        "startMs": 13242,
+        "endMs": 14533,
+        "startChar": 49,
+        "endChar": 53
+      },
+      {
+        "word": "داخل",
+        "startMs": 14533,
+        "endMs": 15825,
+        "startChar": 54,
+        "endChar": 58
+      },
+      {
+        "word": "المجلد",
+        "startMs": 15825,
+        "endMs": 17763,
+        "startChar": 59,
+        "endChar": 65
+      },
+      {
+        "word": "أكثر",
+        "startMs": 17763,
+        "endMs": 19055,
+        "startChar": 66,
+        "endChar": 70
+      },
+      {
+        "word": "من",
+        "startMs": 19055,
+        "endMs": 19701,
+        "startChar": 71,
+        "endChar": 73
+      },
+      {
+        "word": "ملف",
+        "startMs": 19701,
+        "endMs": 20670,
+        "startChar": 74,
+        "endChar": 77
+      },
+      {
+        "word": "وتنظم",
+        "startMs": 20670,
+        "endMs": 22285,
+        "startChar": 78,
+        "endChar": 83
+      },
+      {
+        "word": "بالطريقة",
+        "startMs": 22285,
+        "endMs": 24868,
+        "startChar": 84,
+        "endChar": 92
+      },
+      {
+        "word": "التي",
+        "startMs": 24868,
+        "endMs": 26160,
+        "startChar": 93,
+        "endChar": 97
+      },
+      {
+        "word": "تناسبك،",
+        "startMs": 26160,
+        "endMs": 28421,
+        "startChar": 98,
+        "endChar": 105
+      },
+      {
+        "word": "فالمجلدات",
+        "startMs": 28421,
+        "endMs": 31328,
+        "startChar": 106,
+        "endChar": 115
+      },
+      {
+        "word": "تضع",
+        "startMs": 31328,
+        "endMs": 32297,
+        "startChar": 116,
+        "endChar": 119
+      },
+      {
+        "word": "داخلها",
+        "startMs": 32297,
+        "endMs": 34234,
+        "startChar": 120,
+        "endChar": 126
+      },
+      {
+        "word": "ملفات",
+        "startMs": 34234,
+        "endMs": 35849,
+        "startChar": 127,
+        "endChar": 132
+      },
+      {
+        "word": "والملفات",
+        "startMs": 35849,
+        "endMs": 38433,
+        "startChar": 133,
+        "endChar": 141
+      },
+      {
+        "word": "تضع",
+        "startMs": 38433,
+        "endMs": 39402,
+        "startChar": 142,
+        "endChar": 145
+      },
+      {
+        "word": "داخلها",
+        "startMs": 39402,
+        "endMs": 41340,
+        "startChar": 146,
+        "endChar": 152
+      },
+      {
+        "word": "بيانات،",
+        "startMs": 41340,
+        "endMs": 43600,
+        "startChar": 153,
+        "endChar": 160
+      },
+      {
+        "word": "ويمكنك",
+        "startMs": 43600,
+        "endMs": 45538,
+        "startChar": 161,
+        "endChar": 167
+      },
+      {
+        "word": "وضع",
+        "startMs": 45538,
+        "endMs": 46507,
+        "startChar": 168,
+        "endChar": 171
+      },
+      {
+        "word": "الملفات",
+        "startMs": 46507,
+        "endMs": 48768,
+        "startChar": 172,
+        "endChar": 179
+      },
+      {
+        "word": "داخل",
+        "startMs": 48768,
+        "endMs": 50060,
+        "startChar": 180,
+        "endChar": 184
+      },
+      {
+        "word": "المجلدات",
+        "startMs": 50060,
+        "endMs": 52644,
+        "startChar": 185,
+        "endChar": 193
+      },
+      {
+        "word": "وليس",
+        "startMs": 52644,
+        "endMs": 53935,
+        "startChar": 194,
+        "endChar": 198
+      },
+      {
+        "word": "العكس،",
+        "startMs": 53935,
+        "endMs": 55873,
+        "startChar": 199,
+        "endChar": 205
+      },
+      {
+        "word": "فالمجلد",
+        "startMs": 55873,
+        "endMs": 58134,
+        "startChar": 206,
+        "endChar": 213
+      },
+      {
+        "word": "هو",
+        "startMs": 58134,
+        "endMs": 58780,
+        "startChar": 214,
+        "endChar": 216
+      },
+      {
+        "word": "المكان",
+        "startMs": 58780,
+        "endMs": 60718,
+        "startChar": 217,
+        "endChar": 223
+      },
+      {
+        "word": "الذي",
+        "startMs": 60718,
+        "endMs": 62010,
+        "startChar": 224,
+        "endChar": 228
+      },
+      {
+        "word": "نضع",
+        "startMs": 62010,
+        "endMs": 62978,
+        "startChar": 229,
+        "endChar": 232
+      },
+      {
+        "word": "فيه",
+        "startMs": 62978,
+        "endMs": 63947,
+        "startChar": 233,
+        "endChar": 236
+      },
+      {
+        "word": "مقاطع",
+        "startMs": 63947,
+        "endMs": 65562,
+        "startChar": 237,
+        "endChar": 242
+      },
+      {
+        "word": "الفيديو",
+        "startMs": 65562,
+        "endMs": 67823,
+        "startChar": 243,
+        "endChar": 250
+      },
+      {
+        "word": "والصور",
+        "startMs": 67823,
+        "endMs": 69761,
+        "startChar": 251,
+        "endChar": 257
+      },
+      {
+        "word": "والنصوص",
+        "startMs": 69761,
+        "endMs": 72022,
+        "startChar": 258,
+        "endChar": 265
+      },
+      {
+        "word": "والبرامج",
+        "startMs": 72022,
+        "endMs": 74605,
+        "startChar": 266,
+        "endChar": 274
+      },
+      {
+        "word": "ويمكن",
+        "startMs": 74605,
+        "endMs": 76220,
+        "startChar": 275,
+        "endChar": 280
+      },
+      {
+        "word": "أيضًا",
+        "startMs": 76220,
+        "endMs": 77835,
+        "startChar": 281,
+        "endChar": 286
+      },
+      {
+        "word": "تخزين",
+        "startMs": 77835,
+        "endMs": 79450,
+        "startChar": 287,
+        "endChar": 292
+      },
+      {
+        "word": "مجلد",
+        "startMs": 79450,
+        "endMs": 80742,
+        "startChar": 293,
+        "endChar": 297
+      },
+      {
+        "word": "داخل",
+        "startMs": 80742,
+        "endMs": 82033,
+        "startChar": 298,
+        "endChar": 302
+      },
+      {
+        "word": "مجلد",
+        "startMs": 82033,
+        "endMs": 83325,
+        "startChar": 303,
+        "endChar": 307
+      },
+      {
+        "word": "آخر،",
+        "startMs": 83325,
+        "endMs": 84617,
+        "startChar": 308,
+        "endChar": 312
+      },
+      {
+        "word": "والمهم",
+        "startMs": 84617,
+        "endMs": 86555,
+        "startChar": 313,
+        "endChar": 319
+      },
+      {
+        "word": "أن",
+        "startMs": 86555,
+        "endMs": 87201,
+        "startChar": 320,
+        "endChar": 322
+      },
+      {
+        "word": "تبقى",
+        "startMs": 87201,
+        "endMs": 88493,
+        "startChar": 323,
+        "endChar": 327
+      },
+      {
+        "word": "مرتبًا",
+        "startMs": 88493,
+        "endMs": 90431,
+        "startChar": 328,
+        "endChar": 334
+      },
+      {
+        "word": "فكل",
+        "startMs": 90431,
+        "endMs": 91400,
+        "startChar": 335,
+        "endChar": 338
+      },
+      {
+        "word": "حاجة",
+        "startMs": 91400,
+        "endMs": 92691,
+        "startChar": 339,
+        "endChar": 343
+      },
+      {
+        "word": "تعرف",
+        "startMs": 92691,
+        "endMs": 93983,
+        "startChar": 344,
+        "endChar": 348
+      },
+      {
+        "word": "ما",
+        "startMs": 93983,
+        "endMs": 94629,
+        "startChar": 349,
+        "endChar": 351
+      },
+      {
+        "word": "هي",
+        "startMs": 94629,
+        "endMs": 95275,
+        "startChar": 352,
+        "endChar": 354
+      },
+      {
+        "word": "ولها",
+        "startMs": 95275,
+        "endMs": 96567,
+        "startChar": 355,
+        "endChar": 359
+      },
+      {
+        "word": "شغل",
+        "startMs": 96567,
+        "endMs": 97536,
+        "startChar": 360,
+        "endChar": 363
+      },
+      {
+        "word": "معين",
+        "startMs": 97536,
+        "endMs": 98828,
+        "startChar": 364,
+        "endChar": 368
+      },
+      {
+        "word": "ولا",
+        "startMs": 98828,
+        "endMs": 99797,
+        "startChar": 369,
+        "endChar": 372
+      },
+      {
+        "word": "ترمي",
+        "startMs": 99797,
+        "endMs": 101089,
+        "startChar": 373,
+        "endChar": 377
+      },
+      {
+        "word": "أي",
+        "startMs": 101089,
+        "endMs": 101734,
+        "startChar": 378,
+        "endChar": 380
+      },
+      {
+        "word": "حاجة",
+        "startMs": 101734,
+        "endMs": 103026,
+        "startChar": 381,
+        "endChar": 385
+      },
+      {
+        "word": "في",
+        "startMs": 103026,
+        "endMs": 103672,
+        "startChar": 386,
+        "endChar": 388
+      },
+      {
+        "word": "أي",
+        "startMs": 103672,
+        "endMs": 104318,
+        "startChar": 389,
+        "endChar": 391
+      },
+      {
+        "word": "حاجة،",
+        "startMs": 104318,
+        "endMs": 105933,
+        "startChar": 392,
+        "endChar": 397
+      },
+      {
+        "word": "كأن",
+        "startMs": 105933,
+        "endMs": 106902,
+        "startChar": 398,
+        "endChar": 401
+      },
+      {
+        "word": "تعمل",
+        "startMs": 106902,
+        "endMs": 108194,
+        "startChar": 402,
+        "endChar": 406
+      },
+      {
+        "word": "مجلدًا",
+        "startMs": 108194,
+        "endMs": 110132,
+        "startChar": 407,
+        "endChar": 413
+      },
+      {
+        "word": "لشغل",
+        "startMs": 110132,
+        "endMs": 111423,
+        "startChar": 414,
+        "endChar": 418
+      },
+      {
+        "word": "معين",
+        "startMs": 111423,
+        "endMs": 112715,
+        "startChar": 419,
+        "endChar": 423
+      },
+      {
+        "word": "وداخله",
+        "startMs": 112715,
+        "endMs": 114653,
+        "startChar": 424,
+        "endChar": 430
+      },
+      {
+        "word": "مجلد",
+        "startMs": 114653,
+        "endMs": 115945,
+        "startChar": 431,
+        "endChar": 435
+      },
+      {
+        "word": "السنة",
+        "startMs": 115945,
+        "endMs": 117560,
+        "startChar": 436,
+        "endChar": 441
+      },
+      {
+        "word": "وداخلها",
+        "startMs": 117560,
+        "endMs": 119821,
+        "startChar": 442,
+        "endChar": 449
+      },
+      {
+        "word": "مجلد",
+        "startMs": 119821,
+        "endMs": 121112,
+        "startChar": 450,
+        "endChar": 454
+      },
+      {
+        "word": "الشهر",
+        "startMs": 121112,
+        "endMs": 122727,
+        "startChar": 455,
+        "endChar": 460
+      },
+      {
+        "word": "فيكون",
+        "startMs": 122727,
+        "endMs": 124342,
+        "startChar": 461,
+        "endChar": 466
+      },
+      {
+        "word": "كل",
+        "startMs": 124342,
+        "endMs": 124988,
+        "startChar": 467,
+        "endChar": 469
+      },
+      {
+        "word": "شغلك",
+        "startMs": 124988,
+        "endMs": 126280,
+        "startChar": 470,
+        "endChar": 474
+      },
+      {
+        "word": "منظمًا",
+        "startMs": 126280,
+        "endMs": 128218,
+        "startChar": 475,
+        "endChar": 481
+      },
+      {
+        "word": "ومرتبًا",
+        "startMs": 128218,
+        "endMs": 130478,
+        "startChar": 482,
+        "endChar": 489
+      },
+      {
+        "word": "وتعرف",
+        "startMs": 130478,
+        "endMs": 132093,
+        "startChar": 490,
+        "endChar": 495
+      },
+      {
+        "word": "كيف",
+        "startMs": 132093,
+        "endMs": 133062,
+        "startChar": 496,
+        "endChar": 499
+      },
+      {
+        "word": "تشتغل.",
+        "startMs": 133062,
+        "endMs": 135000,
+        "startChar": 500,
+        "endChar": 506
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

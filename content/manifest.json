@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 30,
+  "contentVersion": 31,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -550,6 +550,31 @@
         "sizeBytes": 35978214,
         "durationSeconds": 126,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 22 (126 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-23",
+      "order": 23,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما المجلد؟ وكيف تنظم الملفات؟",
+      "subtitle": "حاوية للملفات تنظمها ومجلد داخل مجلد",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-23.json",
+      "sha256": "1623a7eab613d35fcf284f07531f18aba936b5efd5f4da65021f4ba8e4f52d87",
+      "sizeBytes": 17973,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 16504753,
+      "video": {
+        "title": "ما المجلد؟ وكيف تنظم الملفات؟",
+        "url": "https://drive.google.com/uc?export=download&id=1bzQZi5n8QLiTfVUGWG8dt1Rcq_6Ke7wR",
+        "sha256": "660570346bc641199ccfce45af9aa3c01b85cd537cfe1b9e456047b97c41f1ac",
+        "sizeBytes": 16504753,
+        "durationSeconds": 135,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 23 (135 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }
