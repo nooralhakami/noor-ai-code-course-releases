@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-12",
+  "order": 12,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 12",
+  "title": "ما الفرق بين اللغات عالية المستوى ومنخفضة المستوى؟",
+  "subtitle": "قرب اللغة من الإنسان أو من الجهاز",
+  "goal": "التمييز بين اللغات عالية المستوى القريبة من تفكير الإنسان والمنخفضة القريبة من لغة الجهاز في السهولة والتحكم والاستخدام.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 3,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما الفرق بين اللغات عالية المستوى ومنخفضة المستوى",
+      "paragraphs": [
+        "اللغات عالية المستوى قريبة من تفكير الإنسان سهلة واضحة تسرع التطوير وتعمل على أنظمة مختلفة وتدير الذاكرة والأخطاء تلقائيًا، أمثلتها بايثون وجافا وجافا سكريبت للتطبيقات والمواقع والذكاء الاصطناعي، والمنخفضة أقرب إلى لغة الجهاز تتعامل مباشرة مع الذاكرة والسجلات للتحكم الدقيق والأنظمة المدمجة، وكلما صعدنا في هرم المستويات ابتعدنا عن العتاد وتلاشى التحكم فيه، ولغة الآلة أكثرها تحكمًا لكنها صعبة بالواحد والصفر."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "عالية المستوى قريبة من تفكير الإنسان، سهلة واضحة وتسرع التطوير.",
+        "تعمل على أنظمة مختلفة وتدير الذاكرة والأخطاء تلقائيًا.",
+        "منخفضة المستوى أقرب إلى لغة الجهاز وتتعامل مباشرة مع الذاكرة والسجلات.",
+        "كلما صعدنا في هرم المستويات ابتعدنا عن العتاد وتلاشى التحكم فيه."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما صفة اللغات عالية المستوى؟",
+      "options": [
+        "قريبة من تفكير الإنسان سهلة واضحة وتسرع التطوير.",
+        "مكتوبة بالواحد والصفر فقط.",
+        "تتعامل مباشرة مع السجلات دائمًا."
+      ],
+      "correctIndex": 0,
+      "explanation": "عالية المستوى قريبة من تفكير الإنسان سهلة واضحة."
+    },
+    {
+      "id": 2,
+      "question": "أين تستخدم اللغات منخفضة المستوى؟",
+      "options": [
+        "في التحكم الدقيق والأنظمة المدمجة لقربها من الجهاز.",
+        "في كتابة النصوص فقط.",
+        "لا تستخدم أبدًا."
+      ],
+      "correctIndex": 0,
+      "explanation": "المنخفضة أقرب إلى لغة الجهاز للتحكم الدقيق والأنظمة المدمجة."
+    },
+    {
+      "id": 3,
+      "question": "ماذا يحدث كلما صعدنا في هرم المستويات؟",
+      "options": [
+        "نبتعد عن العتاد ويتلاشى التحكم فيه.",
+        "نقترب من العتاد ويزيد التحكم دائمًا.",
+        "لا يتغير شيء."
+      ],
+      "correctIndex": 0,
+      "explanation": "كلما صعدنا ابتعدنا عن العتاد وتلاشى التحكم فيه."
+    }
+  ],
+  "video": {
+    "title": "ما الفرق بين اللغات عالية المستوى ومنخفضة المستوى؟",
+    "url": "https://drive.google.com/uc?export=download&id=1Hal-ZhBr8vhtMLfqI6BLCZMzOotc9QVm",
+    "sha256": "985bd1216c5fda81605e56e62a6d279910ba579ea081b6a27f829e7ae5ff1379",
+    "sizeBytes": 12432860,
+    "durationSeconds": 143,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 12 (143 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "اللغات",
+        "startMs": 0,
+        "endMs": 2441,
+        "startChar": 0,
+        "endChar": 6
+      },
+      {
+        "word": "عالية",
+        "startMs": 2441,
+        "endMs": 4534,
+        "startChar": 7,
+        "endChar": 12
+      },
+      {
+        "word": "المستوى",
+        "startMs": 4534,
+        "endMs": 7324,
+        "startChar": 13,
+        "endChar": 20
+      },
+      {
+        "word": "قريبة",
+        "startMs": 7324,
+        "endMs": 9417,
+        "startChar": 21,
+        "endChar": 26
+      },
+      {
+        "word": "من",
+        "startMs": 9417,
+        "endMs": 10463,
+        "startChar": 27,
+        "endChar": 29
+      },
+      {
+        "word": "تفكير",
+        "startMs": 10463,
+        "endMs": 12556,
+        "startChar": 30,
+        "endChar": 35
+      },
+      {
+        "word": "الإنسان",
+        "startMs": 12556,
+        "endMs": 15346,
+        "startChar": 36,
+        "endChar": 43
+      },
+      {
+        "word": "سهلة",
+        "startMs": 15346,
+        "endMs": 17090,
+        "startChar": 44,
+        "endChar": 48
+      },
+      {
+        "word": "واضحة",
+        "startMs": 17090,
+        "endMs": 19183,
+        "startChar": 49,
+        "endChar": 54
+      },
+      {
+        "word": "تسرع",
+        "startMs": 19183,
+        "endMs": 20927,
+        "startChar": 55,
+        "endChar": 59
+      },
+      {
+        "word": "التطوير",
+        "startMs": 20927,
+        "endMs": 23717,
+        "startChar": 60,
+        "endChar": 67
+      },
+      {
+        "word": "وتعمل",
+        "startMs": 23717,
+        "endMs": 25810,
+        "startChar": 68,
+        "endChar": 73
+      },
+      {
+        "word": "على",
+        "startMs": 25810,
+        "endMs": 27205,
+        "startChar": 74,
+        "endChar": 77
+      },
+      {
+        "word": "أنظمة",
+        "startMs": 27205,
+        "endMs": 29298,
+        "startChar": 78,
+        "endChar": 83
+      },
+      {
+        "word": "مختلفة",
+        "startMs": 29298,
+        "endMs": 31739,
+        "startChar": 84,
+        "endChar": 90
+      },
+      {
+        "word": "وتدير",
+        "startMs": 31739,
+        "endMs": 33832,
+        "startChar": 91,
+        "endChar": 96
+      },
+      {
+        "word": "الذاكرة",
+        "startMs": 33832,
+        "endMs": 36622,
+        "startChar": 97,
+        "endChar": 104
+      },
+      {
+        "word": "والأخطاء",
+        "startMs": 36622,
+        "endMs": 39761,
+        "startChar": 105,
+        "endChar": 113
+      },
+      {
+        "word": "تلقائيًا،",
+        "startMs": 39761,
+        "endMs": 43249,
+        "startChar": 114,
+        "endChar": 123
+      },
+      {
+        "word": "أمثلتها",
+        "startMs": 43249,
+        "endMs": 46039,
+        "startChar": 124,
+        "endChar": 131
+      },
+      {
+        "word": "بايثون",
+        "startMs": 46039,
+        "endMs": 48480,
+        "startChar": 132,
+        "endChar": 138
+      },
+      {
+        "word": "وجافا",
+        "startMs": 48480,
+        "endMs": 50573,
+        "startChar": 139,
+        "endChar": 144
+      },
+      {
+        "word": "وجافا",
+        "startMs": 50573,
+        "endMs": 52666,
+        "startChar": 145,
+        "endChar": 150
+      },
+      {
+        "word": "سكريبت",
+        "startMs": 52666,
+        "endMs": 55107,
+        "startChar": 151,
+        "endChar": 157
+      },
+      {
+        "word": "للتطبيقات",
+        "startMs": 55107,
+        "endMs": 58595,
+        "startChar": 158,
+        "endChar": 167
+      },
+      {
+        "word": "والمواقع",
+        "startMs": 58595,
+        "endMs": 61734,
+        "startChar": 168,
+        "endChar": 176
+      },
+      {
+        "word": "والذكاء",
+        "startMs": 61734,
+        "endMs": 64524,
+        "startChar": 177,
+        "endChar": 184
+      },
+      {
+        "word": "الاصطناعي،",
+        "startMs": 64524,
+        "endMs": 68361,
+        "startChar": 185,
+        "endChar": 195
+      },
+      {
+        "word": "والمنخفضة",
+        "startMs": 68361,
+        "endMs": 71849,
+        "startChar": 196,
+        "endChar": 205
+      },
+      {
+        "word": "أقرب",
+        "startMs": 71849,
+        "endMs": 73593,
+        "startChar": 206,
+        "endChar": 210
+      },
+      {
+        "word": "إلى",
+        "startMs": 73593,
+        "endMs": 74988,
+        "startChar": 211,
+        "endChar": 214
+      },
+      {
+        "word": "لغة",
+        "startMs": 74988,
+        "endMs": 76383,
+        "startChar": 215,
+        "endChar": 218
+      },
+      {
+        "word": "الجهاز",
+        "startMs": 76383,
+        "endMs": 78824,
+        "startChar": 219,
+        "endChar": 225
+      },
+      {
+        "word": "تتعامل",
+        "startMs": 78824,
+        "endMs": 81266,
+        "startChar": 226,
+        "endChar": 232
+      },
+      {
+        "word": "مباشرة",
+        "startMs": 81266,
+        "endMs": 83707,
+        "startChar": 233,
+        "endChar": 239
+      },
+      {
+        "word": "مع",
+        "startMs": 83707,
+        "endMs": 84754,
+        "startChar": 240,
+        "endChar": 242
+      },
+      {
+        "word": "الذاكرة",
+        "startMs": 84754,
+        "endMs": 87544,
+        "startChar": 243,
+        "endChar": 250
+      },
+      {
+        "word": "والسجلات",
+        "startMs": 87544,
+        "endMs": 90683,
+        "startChar": 251,
+        "endChar": 259
+      },
+      {
+        "word": "للتحكم",
+        "startMs": 90683,
+        "endMs": 93124,
+        "startChar": 260,
+        "endChar": 266
+      },
+      {
+        "word": "الدقيق",
+        "startMs": 93124,
+        "endMs": 95566,
+        "startChar": 267,
+        "endChar": 273
+      },
+      {
+        "word": "والأنظمة",
+        "startMs": 95566,
+        "endMs": 98705,
+        "startChar": 274,
+        "endChar": 282
+      },
+      {
+        "word": "المدمجة،",
+        "startMs": 98705,
+        "endMs": 101844,
+        "startChar": 283,
+        "endChar": 291
+      },
+      {
+        "word": "وكلما",
+        "startMs": 101844,
+        "endMs": 103937,
+        "startChar": 292,
+        "endChar": 297
+      },
+      {
+        "word": "صعدنا",
+        "startMs": 103937,
+        "endMs": 106029,
+        "startChar": 298,
+        "endChar": 303
+      },
+      {
+        "word": "في",
+        "startMs": 106029,
+        "endMs": 107076,
+        "startChar": 304,
+        "endChar": 306
+      },
+      {
+        "word": "هرم",
+        "startMs": 107076,
+        "endMs": 108471,
+        "startChar": 307,
+        "endChar": 310
+      },
+      {
+        "word": "المستويات",
+        "startMs": 108471,
+        "endMs": 111959,
+        "startChar": 311,
+        "endChar": 320
+      },
+      {
+        "word": "ابتعدنا",
+        "startMs": 111959,
+        "endMs": 114749,
+        "startChar": 321,
+        "endChar": 328
+      },
+      {
+        "word": "عن",
+        "startMs": 114749,
+        "endMs": 115795,
+        "startChar": 329,
+        "endChar": 331
+      },
+      {
+        "word": "العتاد",
+        "startMs": 115795,
+        "endMs": 118237,
+        "startChar": 332,
+        "endChar": 338
+      },
+      {
+        "word": "وتلاشى",
+        "startMs": 118237,
+        "endMs": 120678,
+        "startChar": 339,
+        "endChar": 345
+      },
+      {
+        "word": "التحكم",
+        "startMs": 120678,
+        "endMs": 123120,
+        "startChar": 346,
+        "endChar": 352
+      },
+      {
+        "word": "فيه،",
+        "startMs": 123120,
+        "endMs": 124863,
+        "startChar": 353,
+        "endChar": 357
+      },
+      {
+        "word": "ولغة",
+        "startMs": 124863,
+        "endMs": 126607,
+        "startChar": 358,
+        "endChar": 362
+      },
+      {
+        "word": "الآلة",
+        "startMs": 126607,
+        "endMs": 128700,
+        "startChar": 363,
+        "endChar": 368
+      },
+      {
+        "word": "أكثرها",
+        "startMs": 128700,
+        "endMs": 131141,
+        "startChar": 369,
+        "endChar": 375
+      },
+      {
+        "word": "تحكمًا",
+        "startMs": 131141,
+        "endMs": 133583,
+        "startChar": 376,
+        "endChar": 382
+      },
+      {
+        "word": "لكنها",
+        "startMs": 133583,
+        "endMs": 135676,
+        "startChar": 383,
+        "endChar": 388
+      },
+      {
+        "word": "صعبة",
+        "startMs": 135676,
+        "endMs": 137420,
+        "startChar": 389,
+        "endChar": 393
+      },
+      {
+        "word": "بالواحد",
+        "startMs": 137420,
+        "endMs": 140210,
+        "startChar": 394,
+        "endChar": 401
+      },
+      {
+        "word": "والصفر.",
+        "startMs": 140210,
+        "endMs": 143000,
+        "startChar": 402,
+        "endChar": 409
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

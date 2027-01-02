@@ -1,10 +1,10 @@
 {
- "contentVersion": 8,
+ "contentVersion": 21,
  "updatedAt": "2027-01-02",
  "title": "كورس الكود وAI — الدروس الصغيرة",
  "totalStages": 14,
  "totalLessons": 567,
- "availableLessons": 8,
+ "availableLessons": 13,
  "stages": [
   {
    "stage": 1,
@@ -196,7 +196,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما هي الخوارزمية؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-09.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1XuHI3VMUi0ZfAWNPTSU07qY1SYxa64q8",
+   "sizeBytes": 24272499,
+   "durationSec": 133,
+   "summary": "الخوارزمية خطوات واضحة مرتبة لحل مشكلة كمثال كوب الشاي، والحاسوب ينفذ حرفيًا فيجب أن تكون كل خطوة دقيقة غير غامضة، ونفس الخطوات تنفذ بالورقة والقلم أو بالكود وتصل إلى النتيجة نفسها كمكعب روبيك، وهي طريقة التفكير والحل والبرنامج ترجمتها إلى كود فنفكر في الحل أولًا ثم نكتب الكود.",
+   "sha256": "681cdfed6a1fe27d0071bd7647f1453ec4bf01201c9d0467db335b9d02dbc3fb"
   },
   {
    "id": "lesson-010",
@@ -204,7 +210,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما هو الكود الزائف (Pseudocode)؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-10.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1LdxpaOZgJXt05K6CPrDWEQH48ttfA9lt",
+   "sizeBytes": 14236587,
+   "durationSec": 144,
+   "summary": "الكود الزائف كود وهمي ليس حقيقيًا، طريقة كتابة خطوات الحل بتعليمات بسيطة منظمة تشبه الكود دون التزام بلغة برمجة معينة وبكلمات واضحة، فتركز على منطق الحل بدل قواعد اللغة، كمثال جمع رقمين من البداية إلى عرض النتيجة، وتمثل به المشكلة قبل كتابة الكود فيسهل عليك الكتابة بعد ذلك.",
+   "sha256": "9d00be187cfc5eeb4667e63af6beea1224e3720f5c0f0deb7f1821874e9c60e4"
   },
   {
    "id": "lesson-011",
@@ -212,7 +224,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "لماذا توجد لغات برمجة كثيرة بدل لغة واحدة؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-11.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1Fo7tpwGJWLBYATc5FYVgtAMMq_x95HZv",
+   "sizeBytes": 15524521,
+   "durationSec": 147,
+   "summary": "توجد لغات برمجة كثيرة لأن كل لغة صممت لغرض معين، كبايثون للتعليم والذكاء الاصطناعي وجافا سكريبت لتفاعل المواقع ولغات للتطبيقات والألعاب والأنظمة، كالأدوات لكل وظيفة أداتها، ومع تطور الحاسوب واحتياجات جديدة ظهرت لغات لحل أنواع مختلفة من المشاكل، فلكل مجال لغته المناسبة ولا توجد لغة تفعل كل شيء.",
+   "sha256": "ec59d66849b9fbc403dcb77095ea5dcfe54dc487c65e4cd7595e4f57e7bb90fe"
   },
   {
    "id": "lesson-012",
@@ -220,7 +238,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما الفرق بين اللغات عالية المستوى ومنخفضة المستوى؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-12.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1Hal-ZhBr8vhtMLfqI6BLCZMzOotc9QVm",
+   "sizeBytes": 12432860,
+   "durationSec": 143,
+   "summary": "اللغات عالية المستوى قريبة من تفكير الإنسان سهلة واضحة تسرع التطوير وتعمل على أنظمة مختلفة وتدير الذاكرة والأخطاء تلقائيًا، أمثلتها بايثون وجافا وجافا سكريبت للتطبيقات والمواقع والذكاء الاصطناعي، والمنخفضة أقرب إلى لغة الجهاز تتعامل مباشرة مع الذاكرة والسجلات للتحكم الدقيق والأنظمة المدمجة، وكلما صعدنا في هرم المستويات ابتعدنا عن العتاد وتلاشى التحكم فيه، ولغة الآلة أكثرها تحكمًا لكنها صعبة بالواحد والصفر.",
+   "sha256": "985bd1216c5fda81605e56e62a6d279910ba579ea081b6a27f829e7ae5ff1379"
   },
   {
    "id": "lesson-013",
@@ -228,7 +252,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما هو الخطأ البرمجي (Bug)؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-13.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1j4FzWUDUFB37r8P5nua26v50DhCs6fUF",
+   "sizeBytes": 24878014,
+   "durationSec": 85,
+   "summary": "الخطأ البرمجي مشكلة تجعل البرنامج يعلق أو ينهار أو لا يعطيك ما تطلبه، وكلمة باج ترجمتها حشرة وسميت كذلك بعد عثة أوقفت حاسوب غريس هوبر سنة 1947، ويوصف الخطأ منطقيًا يعمل فيه التطبيق بنتيجة غير مضبوطة، أو خطأ ترجمة، أو خطأ وقت تشغيل ينهار فيه البرنامج في موضع معين.",
+   "sha256": "8d1e7b3361a6af8945f76ca5975b23174964ee04973120955f66b80c8f0c9771"
   },
   {
    "id": "lesson-014",

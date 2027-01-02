@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-13",
+  "order": 13,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 13",
+  "title": "ما هو الخطأ البرمجي (Bug)؟",
+  "subtitle": "مشكلة تجعل البرنامج لا يعمل كما تريد",
+  "goal": "فهم الخطأ البرمجي (Bug) وأصل تسميته، والتمييز بين الخطأ المنطقي وخطأ الترجمة وخطأ وقت التشغيل.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما هو الخطأ البرمجي (Bug)",
+      "paragraphs": [
+        "الخطأ البرمجي مشكلة تجعل البرنامج يعلق أو ينهار أو لا يعطيك ما تطلبه، وكلمة باج ترجمتها حشرة وسميت كذلك بعد عثة أوقفت حاسوب غريس هوبر سنة 1947، ويوصف الخطأ منطقيًا يعمل فيه التطبيق بنتيجة غير مضبوطة، أو خطأ ترجمة، أو خطأ وقت تشغيل ينهار فيه البرنامج في موضع معين."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الخطأ البرمجي مشكلة تجعل البرنامج يعلق أو ينهار أو لا يعطيك ما تطلبه.",
+        "كلمة باج ترجمتها حشرة، وسميت كذلك بعد عثة أوقفت حاسوب غريس هوبر سنة 1947.",
+        "الخطأ المنطقي: التطبيق يعمل لكن نتيجته غير مضبوطة.",
+        "خطأ وقت التشغيل: ينهار البرنامج في موضع معين أثناء عمله."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما هو الخطأ البرمجي (Bug)؟",
+      "options": [
+        "مشكلة تجعل البرنامج يعلق أو ينهار أو لا يعطيك ما تطلبه.",
+        "ميزة تسرع البرنامج دائمًا.",
+        "اسم لغة برمجة."
+      ],
+      "correctIndex": 0,
+      "explanation": "الخطأ البرمجي مشكلة تمنع البرنامج من العمل كما تريد."
+    },
+    {
+      "id": 2,
+      "question": "ما الخطأ المنطقي؟",
+      "options": [
+        "يعمل التطبيق ويخرج نتيجة غير مضبوطة.",
+        "يتوقف الجهاز عن العمل نهائيًا.",
+        "خطأ في اسم الملف فقط."
+      ],
+      "correctIndex": 0,
+      "explanation": "في الخطأ المنطقي يعمل التطبيق لكن النتيجة غير مضبوطة."
+    },
+    {
+      "id": 3,
+      "question": "ما خطأ وقت التشغيل؟",
+      "options": [
+        "ينهار البرنامج في موضع معين أثناء تشغيله.",
+        "خطأ يظهر قبل كتابة أي كود.",
+        "نتيجة صحيحة دائمًا."
+      ],
+      "correctIndex": 0,
+      "explanation": "خطأ وقت التشغيل ينهار فيه البرنامج في موضع معين."
+    }
+  ],
+  "video": {
+    "title": "ما هو الخطأ البرمجي (Bug)؟",
+    "url": "https://drive.google.com/uc?export=download&id=1j4FzWUDUFB37r8P5nua26v50DhCs6fUF",
+    "sha256": "8d1e7b3361a6af8945f76ca5975b23174964ee04973120955f66b80c8f0c9771",
+    "sizeBytes": 24878014,
+    "durationSeconds": 85,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 13 (85 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الخطأ",
+        "startMs": 0,
+        "endMs": 1932,
+        "startChar": 0,
+        "endChar": 5
+      },
+      {
+        "word": "البرمجي",
+        "startMs": 1932,
+        "endMs": 4508,
+        "startChar": 6,
+        "endChar": 13
+      },
+      {
+        "word": "مشكلة",
+        "startMs": 4508,
+        "endMs": 6439,
+        "startChar": 14,
+        "endChar": 19
+      },
+      {
+        "word": "تجعل",
+        "startMs": 6439,
+        "endMs": 8049,
+        "startChar": 20,
+        "endChar": 24
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 8049,
+        "endMs": 10947,
+        "startChar": 25,
+        "endChar": 33
+      },
+      {
+        "word": "يعلق",
+        "startMs": 10947,
+        "endMs": 12557,
+        "startChar": 34,
+        "endChar": 38
+      },
+      {
+        "word": "أو",
+        "startMs": 12557,
+        "endMs": 13523,
+        "startChar": 39,
+        "endChar": 41
+      },
+      {
+        "word": "ينهار",
+        "startMs": 13523,
+        "endMs": 15455,
+        "startChar": 42,
+        "endChar": 47
+      },
+      {
+        "word": "أو",
+        "startMs": 15455,
+        "endMs": 16420,
+        "startChar": 48,
+        "endChar": 50
+      },
+      {
+        "word": "لا",
+        "startMs": 16420,
+        "endMs": 17386,
+        "startChar": 51,
+        "endChar": 53
+      },
+      {
+        "word": "يعطيك",
+        "startMs": 17386,
+        "endMs": 19318,
+        "startChar": 54,
+        "endChar": 59
+      },
+      {
+        "word": "ما",
+        "startMs": 19318,
+        "endMs": 20284,
+        "startChar": 60,
+        "endChar": 62
+      },
+      {
+        "word": "تطلبه،",
+        "startMs": 20284,
+        "endMs": 22538,
+        "startChar": 63,
+        "endChar": 69
+      },
+      {
+        "word": "وكلمة",
+        "startMs": 22538,
+        "endMs": 24470,
+        "startChar": 70,
+        "endChar": 75
+      },
+      {
+        "word": "باج",
+        "startMs": 24470,
+        "endMs": 25758,
+        "startChar": 76,
+        "endChar": 79
+      },
+      {
+        "word": "ترجمتها",
+        "startMs": 25758,
+        "endMs": 28333,
+        "startChar": 80,
+        "endChar": 87
+      },
+      {
+        "word": "حشرة",
+        "startMs": 28333,
+        "endMs": 29943,
+        "startChar": 88,
+        "endChar": 92
+      },
+      {
+        "word": "وسميت",
+        "startMs": 29943,
+        "endMs": 31875,
+        "startChar": 93,
+        "endChar": 98
+      },
+      {
+        "word": "كذلك",
+        "startMs": 31875,
+        "endMs": 33485,
+        "startChar": 99,
+        "endChar": 103
+      },
+      {
+        "word": "بعد",
+        "startMs": 33485,
+        "endMs": 34773,
+        "startChar": 104,
+        "endChar": 107
+      },
+      {
+        "word": "عثة",
+        "startMs": 34773,
+        "endMs": 36061,
+        "startChar": 108,
+        "endChar": 111
+      },
+      {
+        "word": "أوقفت",
+        "startMs": 36061,
+        "endMs": 37992,
+        "startChar": 112,
+        "endChar": 117
+      },
+      {
+        "word": "حاسوب",
+        "startMs": 37992,
+        "endMs": 39924,
+        "startChar": 118,
+        "endChar": 123
+      },
+      {
+        "word": "غريس",
+        "startMs": 39924,
+        "endMs": 41534,
+        "startChar": 124,
+        "endChar": 128
+      },
+      {
+        "word": "هوبر",
+        "startMs": 41534,
+        "endMs": 43144,
+        "startChar": 129,
+        "endChar": 133
+      },
+      {
+        "word": "سنة",
+        "startMs": 43144,
+        "endMs": 44432,
+        "startChar": 134,
+        "endChar": 137
+      },
+      {
+        "word": "1947،",
+        "startMs": 44432,
+        "endMs": 46364,
+        "startChar": 138,
+        "endChar": 143
+      },
+      {
+        "word": "ويوصف",
+        "startMs": 46364,
+        "endMs": 48295,
+        "startChar": 144,
+        "endChar": 149
+      },
+      {
+        "word": "الخطأ",
+        "startMs": 48295,
+        "endMs": 50227,
+        "startChar": 150,
+        "endChar": 155
+      },
+      {
+        "word": "منطقيًا",
+        "startMs": 50227,
+        "endMs": 52803,
+        "startChar": 156,
+        "endChar": 163
+      },
+      {
+        "word": "يعمل",
+        "startMs": 52803,
+        "endMs": 54413,
+        "startChar": 164,
+        "endChar": 168
+      },
+      {
+        "word": "فيه",
+        "startMs": 54413,
+        "endMs": 55701,
+        "startChar": 169,
+        "endChar": 172
+      },
+      {
+        "word": "التطبيق",
+        "startMs": 55701,
+        "endMs": 58277,
+        "startChar": 173,
+        "endChar": 180
+      },
+      {
+        "word": "بنتيجة",
+        "startMs": 58277,
+        "endMs": 60530,
+        "startChar": 181,
+        "endChar": 187
+      },
+      {
+        "word": "غير",
+        "startMs": 60530,
+        "endMs": 61818,
+        "startChar": 188,
+        "endChar": 191
+      },
+      {
+        "word": "مضبوطة،",
+        "startMs": 61818,
+        "endMs": 64394,
+        "startChar": 192,
+        "endChar": 199
+      },
+      {
+        "word": "أو",
+        "startMs": 64394,
+        "endMs": 65360,
+        "startChar": 200,
+        "endChar": 202
+      },
+      {
+        "word": "خطأ",
+        "startMs": 65360,
+        "endMs": 66648,
+        "startChar": 203,
+        "endChar": 206
+      },
+      {
+        "word": "ترجمة،",
+        "startMs": 66648,
+        "endMs": 68902,
+        "startChar": 207,
+        "endChar": 213
+      },
+      {
+        "word": "أو",
+        "startMs": 68902,
+        "endMs": 69867,
+        "startChar": 214,
+        "endChar": 216
+      },
+      {
+        "word": "خطأ",
+        "startMs": 69867,
+        "endMs": 71155,
+        "startChar": 217,
+        "endChar": 220
+      },
+      {
+        "word": "وقت",
+        "startMs": 71155,
+        "endMs": 72443,
+        "startChar": 221,
+        "endChar": 224
+      },
+      {
+        "word": "تشغيل",
+        "startMs": 72443,
+        "endMs": 74375,
+        "startChar": 225,
+        "endChar": 230
+      },
+      {
+        "word": "ينهار",
+        "startMs": 74375,
+        "endMs": 76307,
+        "startChar": 231,
+        "endChar": 236
+      },
+      {
+        "word": "فيه",
+        "startMs": 76307,
+        "endMs": 77595,
+        "startChar": 237,
+        "endChar": 240
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 77595,
+        "endMs": 80492,
+        "startChar": 241,
+        "endChar": 249
+      },
+      {
+        "word": "في",
+        "startMs": 80492,
+        "endMs": 81458,
+        "startChar": 250,
+        "endChar": 252
+      },
+      {
+        "word": "موضع",
+        "startMs": 81458,
+        "endMs": 83068,
+        "startChar": 253,
+        "endChar": 257
+      },
+      {
+        "word": "معين.",
+        "startMs": 83068,
+        "endMs": 85000,
+        "startChar": 258,
+        "endChar": 263
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

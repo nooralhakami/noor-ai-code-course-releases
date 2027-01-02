@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-09",
+  "order": 9,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 9",
+  "title": "ما هي الخوارزمية؟",
+  "subtitle": "خطوات واضحة مرتبة لحل مشكلة",
+  "goal": "فهم الخوارزمية كخطوات دقيقة مرتبة لحل مشكلة، وأن الحاسوب ينفذها حرفيًا، وأننا نفكر في الحل أولًا ثم نكتب الكود.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 3,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما هي الخوارزمية",
+      "paragraphs": [
+        "الخوارزمية خطوات واضحة مرتبة لحل مشكلة كمثال كوب الشاي، والحاسوب ينفذ حرفيًا فيجب أن تكون كل خطوة دقيقة غير غامضة، ونفس الخطوات تنفذ بالورقة والقلم أو بالكود وتصل إلى النتيجة نفسها كمكعب روبيك، وهي طريقة التفكير والحل والبرنامج ترجمتها إلى كود فنفكر في الحل أولًا ثم نكتب الكود."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الخوارزمية خطوات واضحة مرتبة لحل مشكلة، كمثال خطوات عمل كوب الشاي.",
+        "الحاسوب ينفذ حرفيًا، فيجب أن تكون كل خطوة دقيقة غير غامضة.",
+        "نفس الخطوات تنفذ بالورقة والقلم أو بالكود وتصل إلى النتيجة نفسها.",
+        "الخوارزمية طريقة التفكير والحل، والبرنامج ترجمتها إلى كود."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما هي الخوارزمية؟",
+      "options": [
+        "خطوات واضحة مرتبة لحل مشكلة.",
+        "برنامج جاهز للتنفيذ مباشرة.",
+        "لغة برمجة جديدة."
+      ],
+      "correctIndex": 0,
+      "explanation": "الخوارزمية خطوات واضحة مرتبة لحل مشكلة."
+    },
+    {
+      "id": 2,
+      "question": "لماذا يجب أن تكون خطوات الخوارزمية دقيقة غير غامضة؟",
+      "options": [
+        "لأن الحاسوب ينفذ حرفيًا ولا يخمن القصد.",
+        "لأن الخطوات الغامضة أسرع دائمًا.",
+        "لأن الكود لا يحتاج ترتيبًا."
+      ],
+      "correctIndex": 0,
+      "explanation": "الحاسوب ينفذ حرفيًا فيجب أن تكون كل خطوة دقيقة غير غامضة."
+    },
+    {
+      "id": 3,
+      "question": "ما ترتيب العمل الصحيح؟",
+      "options": [
+        "نفكر في الحل أولًا ثم نكتب الكود.",
+        "نكتب الكود أولًا ثم نفكر في الحل.",
+        "نترك الحاسوب يخمن الحل."
+      ],
+      "correctIndex": 0,
+      "explanation": "نفكر في الحل أولًا ثم نكتب الكود، فالبرنامج ترجمة الخوارزمية إلى كود."
+    }
+  ],
+  "video": {
+    "title": "ما هي الخوارزمية؟",
+    "url": "https://drive.google.com/uc?export=download&id=1XuHI3VMUi0ZfAWNPTSU07qY1SYxa64q8",
+    "sha256": "681cdfed6a1fe27d0071bd7647f1453ec4bf01201c9d0467db335b9d02dbc3fb",
+    "sizeBytes": 24272499,
+    "durationSeconds": 133,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 9 (133 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الخوارزمية",
+        "startMs": 0,
+        "endMs": 5244,
+        "startChar": 0,
+        "endChar": 10
+      },
+      {
+        "word": "خطوات",
+        "startMs": 5244,
+        "endMs": 8104,
+        "startChar": 11,
+        "endChar": 16
+      },
+      {
+        "word": "واضحة",
+        "startMs": 8104,
+        "endMs": 10964,
+        "startChar": 17,
+        "endChar": 22
+      },
+      {
+        "word": "مرتبة",
+        "startMs": 10964,
+        "endMs": 13824,
+        "startChar": 23,
+        "endChar": 28
+      },
+      {
+        "word": "لحل",
+        "startMs": 13824,
+        "endMs": 15731,
+        "startChar": 29,
+        "endChar": 32
+      },
+      {
+        "word": "مشكلة",
+        "startMs": 15731,
+        "endMs": 18591,
+        "startChar": 33,
+        "endChar": 38
+      },
+      {
+        "word": "كمثال",
+        "startMs": 18591,
+        "endMs": 21452,
+        "startChar": 39,
+        "endChar": 44
+      },
+      {
+        "word": "كوب",
+        "startMs": 21452,
+        "endMs": 23358,
+        "startChar": 45,
+        "endChar": 48
+      },
+      {
+        "word": "الشاي،",
+        "startMs": 23358,
+        "endMs": 26695,
+        "startChar": 49,
+        "endChar": 55
+      },
+      {
+        "word": "والحاسوب",
+        "startMs": 26695,
+        "endMs": 30986,
+        "startChar": 56,
+        "endChar": 64
+      },
+      {
+        "word": "ينفذ",
+        "startMs": 30986,
+        "endMs": 33369,
+        "startChar": 65,
+        "endChar": 69
+      },
+      {
+        "word": "حرفيًا",
+        "startMs": 33369,
+        "endMs": 36706,
+        "startChar": 70,
+        "endChar": 76
+      },
+      {
+        "word": "فيجب",
+        "startMs": 36706,
+        "endMs": 39090,
+        "startChar": 77,
+        "endChar": 81
+      },
+      {
+        "word": "أن",
+        "startMs": 39090,
+        "endMs": 40520,
+        "startChar": 82,
+        "endChar": 84
+      },
+      {
+        "word": "تكون",
+        "startMs": 40520,
+        "endMs": 42903,
+        "startChar": 85,
+        "endChar": 89
+      },
+      {
+        "word": "كل",
+        "startMs": 42903,
+        "endMs": 44333,
+        "startChar": 90,
+        "endChar": 92
+      },
+      {
+        "word": "خطوة",
+        "startMs": 44333,
+        "endMs": 46717,
+        "startChar": 93,
+        "endChar": 97
+      },
+      {
+        "word": "دقيقة",
+        "startMs": 46717,
+        "endMs": 49577,
+        "startChar": 98,
+        "endChar": 103
+      },
+      {
+        "word": "غير",
+        "startMs": 49577,
+        "endMs": 51484,
+        "startChar": 104,
+        "endChar": 107
+      },
+      {
+        "word": "غامضة،",
+        "startMs": 51484,
+        "endMs": 54821,
+        "startChar": 108,
+        "endChar": 114
+      },
+      {
+        "word": "ونفس",
+        "startMs": 54821,
+        "endMs": 57204,
+        "startChar": 115,
+        "endChar": 119
+      },
+      {
+        "word": "الخطوات",
+        "startMs": 57204,
+        "endMs": 61018,
+        "startChar": 120,
+        "endChar": 127
+      },
+      {
+        "word": "تنفذ",
+        "startMs": 61018,
+        "endMs": 63401,
+        "startChar": 128,
+        "endChar": 132
+      },
+      {
+        "word": "بالورقة",
+        "startMs": 63401,
+        "endMs": 67215,
+        "startChar": 133,
+        "endChar": 140
+      },
+      {
+        "word": "والقلم",
+        "startMs": 67215,
+        "endMs": 70552,
+        "startChar": 141,
+        "endChar": 147
+      },
+      {
+        "word": "أو",
+        "startMs": 70552,
+        "endMs": 71982,
+        "startChar": 148,
+        "endChar": 150
+      },
+      {
+        "word": "بالكود",
+        "startMs": 71982,
+        "endMs": 75319,
+        "startChar": 151,
+        "endChar": 157
+      },
+      {
+        "word": "وتصل",
+        "startMs": 75319,
+        "endMs": 77703,
+        "startChar": 158,
+        "endChar": 162
+      },
+      {
+        "word": "إلى",
+        "startMs": 77703,
+        "endMs": 79609,
+        "startChar": 163,
+        "endChar": 166
+      },
+      {
+        "word": "النتيجة",
+        "startMs": 79609,
+        "endMs": 83423,
+        "startChar": 167,
+        "endChar": 174
+      },
+      {
+        "word": "نفسها",
+        "startMs": 83423,
+        "endMs": 86283,
+        "startChar": 175,
+        "endChar": 180
+      },
+      {
+        "word": "كمكعب",
+        "startMs": 86283,
+        "endMs": 89143,
+        "startChar": 181,
+        "endChar": 186
+      },
+      {
+        "word": "روبيك،",
+        "startMs": 89143,
+        "endMs": 92480,
+        "startChar": 187,
+        "endChar": 193
+      },
+      {
+        "word": "وهي",
+        "startMs": 92480,
+        "endMs": 94387,
+        "startChar": 194,
+        "endChar": 197
+      },
+      {
+        "word": "طريقة",
+        "startMs": 94387,
+        "endMs": 97247,
+        "startChar": 198,
+        "endChar": 203
+      },
+      {
+        "word": "التفكير",
+        "startMs": 97247,
+        "endMs": 101061,
+        "startChar": 204,
+        "endChar": 211
+      },
+      {
+        "word": "والحل",
+        "startMs": 101061,
+        "endMs": 103921,
+        "startChar": 212,
+        "endChar": 217
+      },
+      {
+        "word": "والبرنامج",
+        "startMs": 103921,
+        "endMs": 108688,
+        "startChar": 218,
+        "endChar": 227
+      },
+      {
+        "word": "ترجمتها",
+        "startMs": 108688,
+        "endMs": 112502,
+        "startChar": 228,
+        "endChar": 235
+      },
+      {
+        "word": "إلى",
+        "startMs": 112502,
+        "endMs": 114409,
+        "startChar": 236,
+        "endChar": 239
+      },
+      {
+        "word": "كود",
+        "startMs": 114409,
+        "endMs": 116315,
+        "startChar": 240,
+        "endChar": 243
+      },
+      {
+        "word": "فنفكر",
+        "startMs": 116315,
+        "endMs": 119176,
+        "startChar": 244,
+        "endChar": 249
+      },
+      {
+        "word": "في",
+        "startMs": 119176,
+        "endMs": 120606,
+        "startChar": 250,
+        "endChar": 252
+      },
+      {
+        "word": "الحل",
+        "startMs": 120606,
+        "endMs": 122989,
+        "startChar": 253,
+        "endChar": 257
+      },
+      {
+        "word": "أولًا",
+        "startMs": 122989,
+        "endMs": 125849,
+        "startChar": 258,
+        "endChar": 263
+      },
+      {
+        "word": "ثم",
+        "startMs": 125849,
+        "endMs": 127280,
+        "startChar": 264,
+        "endChar": 266
+      },
+      {
+        "word": "نكتب",
+        "startMs": 127280,
+        "endMs": 129663,
+        "startChar": 267,
+        "endChar": 271
+      },
+      {
+        "word": "الكود.",
+        "startMs": 129663,
+        "endMs": 133000,
+        "startChar": 272,
+        "endChar": 278
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

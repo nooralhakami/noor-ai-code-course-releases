@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-10",
+  "order": 10,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 10",
+  "title": "ما هو الكود الزائف (Pseudocode)؟",
+  "subtitle": "كتابة خطوات الحل بلغة بسيطة منظمة",
+  "goal": "فهم الكود الزائف كطريقة لتمثيل خطوات الحل بتعليمات بسيطة تشبه الكود دون التزام بلغة برمجة معينة.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 3,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما هو الكود الزائف (Pseudocode)",
+      "paragraphs": [
+        "الكود الزائف كود وهمي ليس حقيقيًا، طريقة كتابة خطوات الحل بتعليمات بسيطة منظمة تشبه الكود دون التزام بلغة برمجة معينة وبكلمات واضحة، فتركز على منطق الحل بدل قواعد اللغة، كمثال جمع رقمين من البداية إلى عرض النتيجة، وتمثل به المشكلة قبل كتابة الكود فيسهل عليك الكتابة بعد ذلك."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الكود الزائف كود وهمي ليس حقيقيًا ولا ينفذ مباشرة.",
+        "يكتب بتعليمات بسيطة منظمة تشبه الكود وبكلمات واضحة.",
+        "لا يلتزم بقواعد لغة برمجة معينة، فتركز على منطق الحل.",
+        "يمثل به المشكلة قبل كتابة الكود فيسهل عليك الكتابة بعد ذلك."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما هو الكود الزائف (Pseudocode)؟",
+      "options": [
+        "طريقة كتابة خطوات الحل بتعليمات بسيطة منظمة تشبه الكود.",
+        "لغة برمجة تنفذ مباشرة على الحاسوب.",
+        "كود آلة بالصفر والواحد."
+      ],
+      "correctIndex": 0,
+      "explanation": "الكود الزائف طريقة كتابة خطوات الحل دون التزام بلغة معينة."
+    },
+    {
+      "id": 2,
+      "question": "ما فائدة الكود الزائف قبل كتابة الكود الحقيقي؟",
+      "options": [
+        "التركيز على منطق الحل بدل قواعد اللغة.",
+        "تشغيل البرنامج دون حاسوب.",
+        "إلغاء الحاجة إلى التفكير في الحل."
+      ],
+      "correctIndex": 0,
+      "explanation": "به تركز على منطق الحل بدل قواعد اللغة."
+    },
+    {
+      "id": 3,
+      "question": "هل يلتزم الكود الزائف بلغة برمجة معينة؟",
+      "options": [
+        "لا، يكتب بكلمات واضحة دون التزام بلغة معينة.",
+        "نعم، بلغة واحدة فقط دائمًا.",
+        "نعم، بلغة الآلة فقط."
+      ],
+      "correctIndex": 0,
+      "explanation": "الكود الزائف لا يلتزم بلغة برمجة معينة."
+    }
+  ],
+  "video": {
+    "title": "ما هو الكود الزائف (Pseudocode)؟",
+    "url": "https://drive.google.com/uc?export=download&id=1LdxpaOZgJXt05K6CPrDWEQH48ttfA9lt",
+    "sha256": "9d00be187cfc5eeb4667e63af6beea1224e3720f5c0f0deb7f1821874e9c60e4",
+    "sizeBytes": 14236587,
+    "durationSeconds": 144,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 10 (144 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الكود",
+        "startMs": 0,
+        "endMs": 3142,
+        "startChar": 0,
+        "endChar": 5
+      },
+      {
+        "word": "الزائف",
+        "startMs": 3142,
+        "endMs": 6807,
+        "startChar": 6,
+        "endChar": 12
+      },
+      {
+        "word": "كود",
+        "startMs": 6807,
+        "endMs": 8902,
+        "startChar": 13,
+        "endChar": 16
+      },
+      {
+        "word": "وهمي",
+        "startMs": 8902,
+        "endMs": 11520,
+        "startChar": 17,
+        "endChar": 21
+      },
+      {
+        "word": "ليس",
+        "startMs": 11520,
+        "endMs": 13615,
+        "startChar": 22,
+        "endChar": 25
+      },
+      {
+        "word": "حقيقيًا،",
+        "startMs": 13615,
+        "endMs": 18327,
+        "startChar": 26,
+        "endChar": 34
+      },
+      {
+        "word": "طريقة",
+        "startMs": 18327,
+        "endMs": 21469,
+        "startChar": 35,
+        "endChar": 40
+      },
+      {
+        "word": "كتابة",
+        "startMs": 21469,
+        "endMs": 24611,
+        "startChar": 41,
+        "endChar": 46
+      },
+      {
+        "word": "خطوات",
+        "startMs": 24611,
+        "endMs": 27753,
+        "startChar": 47,
+        "endChar": 52
+      },
+      {
+        "word": "الحل",
+        "startMs": 27753,
+        "endMs": 30371,
+        "startChar": 53,
+        "endChar": 57
+      },
+      {
+        "word": "بتعليمات",
+        "startMs": 30371,
+        "endMs": 35084,
+        "startChar": 58,
+        "endChar": 66
+      },
+      {
+        "word": "بسيطة",
+        "startMs": 35084,
+        "endMs": 38225,
+        "startChar": 67,
+        "endChar": 72
+      },
+      {
+        "word": "منظمة",
+        "startMs": 38225,
+        "endMs": 41367,
+        "startChar": 73,
+        "endChar": 78
+      },
+      {
+        "word": "تشبه",
+        "startMs": 41367,
+        "endMs": 43985,
+        "startChar": 79,
+        "endChar": 83
+      },
+      {
+        "word": "الكود",
+        "startMs": 43985,
+        "endMs": 47127,
+        "startChar": 84,
+        "endChar": 89
+      },
+      {
+        "word": "دون",
+        "startMs": 47127,
+        "endMs": 49222,
+        "startChar": 90,
+        "endChar": 93
+      },
+      {
+        "word": "التزام",
+        "startMs": 49222,
+        "endMs": 52887,
+        "startChar": 94,
+        "endChar": 100
+      },
+      {
+        "word": "بلغة",
+        "startMs": 52887,
+        "endMs": 55505,
+        "startChar": 101,
+        "endChar": 105
+      },
+      {
+        "word": "برمجة",
+        "startMs": 55505,
+        "endMs": 58647,
+        "startChar": 106,
+        "endChar": 111
+      },
+      {
+        "word": "معينة",
+        "startMs": 58647,
+        "endMs": 61789,
+        "startChar": 112,
+        "endChar": 117
+      },
+      {
+        "word": "وبكلمات",
+        "startMs": 61789,
+        "endMs": 65978,
+        "startChar": 118,
+        "endChar": 125
+      },
+      {
+        "word": "واضحة،",
+        "startMs": 65978,
+        "endMs": 69644,
+        "startChar": 126,
+        "endChar": 132
+      },
+      {
+        "word": "فتركز",
+        "startMs": 69644,
+        "endMs": 72785,
+        "startChar": 133,
+        "endChar": 138
+      },
+      {
+        "word": "على",
+        "startMs": 72785,
+        "endMs": 74880,
+        "startChar": 139,
+        "endChar": 142
+      },
+      {
+        "word": "منطق",
+        "startMs": 74880,
+        "endMs": 77498,
+        "startChar": 143,
+        "endChar": 147
+      },
+      {
+        "word": "الحل",
+        "startMs": 77498,
+        "endMs": 80116,
+        "startChar": 148,
+        "endChar": 152
+      },
+      {
+        "word": "بدل",
+        "startMs": 80116,
+        "endMs": 82211,
+        "startChar": 153,
+        "endChar": 156
+      },
+      {
+        "word": "قواعد",
+        "startMs": 82211,
+        "endMs": 85353,
+        "startChar": 157,
+        "endChar": 162
+      },
+      {
+        "word": "اللغة،",
+        "startMs": 85353,
+        "endMs": 89018,
+        "startChar": 163,
+        "endChar": 169
+      },
+      {
+        "word": "كمثال",
+        "startMs": 89018,
+        "endMs": 92160,
+        "startChar": 170,
+        "endChar": 175
+      },
+      {
+        "word": "جمع",
+        "startMs": 92160,
+        "endMs": 94255,
+        "startChar": 176,
+        "endChar": 179
+      },
+      {
+        "word": "رقمين",
+        "startMs": 94255,
+        "endMs": 97396,
+        "startChar": 180,
+        "endChar": 185
+      },
+      {
+        "word": "من",
+        "startMs": 97396,
+        "endMs": 98967,
+        "startChar": 186,
+        "endChar": 188
+      },
+      {
+        "word": "البداية",
+        "startMs": 98967,
+        "endMs": 103156,
+        "startChar": 189,
+        "endChar": 196
+      },
+      {
+        "word": "إلى",
+        "startMs": 103156,
+        "endMs": 105251,
+        "startChar": 197,
+        "endChar": 200
+      },
+      {
+        "word": "عرض",
+        "startMs": 105251,
+        "endMs": 107345,
+        "startChar": 201,
+        "endChar": 204
+      },
+      {
+        "word": "النتيجة،",
+        "startMs": 107345,
+        "endMs": 112058,
+        "startChar": 205,
+        "endChar": 213
+      },
+      {
+        "word": "وتمثل",
+        "startMs": 112058,
+        "endMs": 115200,
+        "startChar": 214,
+        "endChar": 219
+      },
+      {
+        "word": "به",
+        "startMs": 115200,
+        "endMs": 116771,
+        "startChar": 220,
+        "endChar": 222
+      },
+      {
+        "word": "المشكلة",
+        "startMs": 116771,
+        "endMs": 120960,
+        "startChar": 223,
+        "endChar": 230
+      },
+      {
+        "word": "قبل",
+        "startMs": 120960,
+        "endMs": 123055,
+        "startChar": 231,
+        "endChar": 234
+      },
+      {
+        "word": "كتابة",
+        "startMs": 123055,
+        "endMs": 126196,
+        "startChar": 235,
+        "endChar": 240
+      },
+      {
+        "word": "الكود",
+        "startMs": 126196,
+        "endMs": 129338,
+        "startChar": 241,
+        "endChar": 246
+      },
+      {
+        "word": "فيسهل",
+        "startMs": 129338,
+        "endMs": 132480,
+        "startChar": 247,
+        "endChar": 252
+      },
+      {
+        "word": "عليك",
+        "startMs": 132480,
+        "endMs": 135098,
+        "startChar": 253,
+        "endChar": 257
+      },
+      {
+        "word": "الكتابة",
+        "startMs": 135098,
+        "endMs": 139287,
+        "startChar": 258,
+        "endChar": 265
+      },
+      {
+        "word": "بعد",
+        "startMs": 139287,
+        "endMs": 141382,
+        "startChar": 266,
+        "endChar": 269
+      },
+      {
+        "word": "ذلك.",
+        "startMs": 141382,
+        "endMs": 144000,
+        "startChar": 270,
+        "endChar": 274
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}
