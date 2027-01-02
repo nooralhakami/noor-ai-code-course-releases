@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 22,
+  "contentVersion": 23,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -350,6 +350,31 @@
         "sizeBytes": 6153136,
         "durationSeconds": 98,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 14 (98 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-15",
+      "order": 15,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما هو محرر الأكواد (Code Editor)؟",
+      "subtitle": "برنامج يساعدك على كتابة الكود وتحريره وفهمه",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-15.json",
+      "sha256": "0cbc1671a570b75f28b7cfcf6cdc64c190f3ad9694b65db601c99c0005bab106",
+      "sizeBytes": 14328,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 9284691,
+      "video": {
+        "title": "ما هو محرر الأكواد (Code Editor)؟",
+        "url": "https://drive.google.com/uc?export=download&id=1by25J0teh-emU1Dh6eqODaAEMZuG_qDH",
+        "sha256": "0b5c0e02fd016adb7dcdb02a935700f58936e9a2f7a37504fd72a684beb4ac7f",
+        "sizeBytes": 9284691,
+        "durationSeconds": 90,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 15 (90 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }

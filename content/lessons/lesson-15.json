@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-15",
+  "order": 15,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 15",
+  "title": "ما هو محرر الأكواد (Code Editor)؟",
+  "subtitle": "برنامج يساعدك على كتابة الكود وتحريره وفهمه",
+  "goal": "فهم محرر الأكواد (Code Editor): برنامج لكتابة الكود وتحريره في ملفات، يلون الكلمات ويفهم لغة البرمجة ويكمل أجزاء من الكود وينبه على بعض الأخطاء أثناء الكتابة.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما هو محرر الأكواد (Code Editor)",
+      "paragraphs": [
+        "محرر الأكواد برنامج يساعد المبرمجين على كتابة الكود البرمجي وتحريره ويسهل كتابته وفهمه بتحديد الأخطاء وتلوين النص وأدوات التعديل والتصحيح، ومحررات النصوص البرمجية تسمح بإنشاء وتحرير العديد من الملفات وتكتب فيها الكود وتنزل إضافات تلون الخط وتعمل المسافات البادئة، والمحرر يعمل لك مساحة تكتب فيها الكود ويفهم لغة البرمجة فيلون كلمات معينة ويجعل الكود سهل القراءة ويكمل لك أجزاء منه ويكتشف بعض الأخطاء أثناء الكتابة وينبهك عليها."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "محرر الأكواد برنامج يساعد المبرمجين على كتابة الكود البرمجي وتحريره.",
+        "يسهل كتابة الكود وفهمه بتحديد الأخطاء وتلوين النص وأدوات التعديل والتصحيح.",
+        "محررات النصوص البرمجية تسمح بإنشاء وتحرير العديد من الملفات، وبإضافات تلون الخط وتعمل المسافات البادئة.",
+        "المحرر يعمل لك مساحة للكتابة، ويفهم لغة البرمجة فيلون كلمات معينة ويكمل أجزاء من الكود وينبهك على بعض الأخطاء."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما هو محرر الأكواد (Code Editor)؟",
+      "options": [
+        "برنامج يساعد المبرمجين على كتابة الكود وتحريره.",
+        "نظام تشغيل يشغل الجهاز.",
+        "قطعة مادية في الحاسوب."
+      ],
+      "correctIndex": 0,
+      "explanation": "محرر الأكواد برنامج لكتابة الكود البرمجي وتحريره."
+    },
+    {
+      "id": 2,
+      "question": "كيف يسهل المحرر فهم الكود؟",
+      "options": [
+        "بتلوين كلمات معينة وتحديد الأخطاء.",
+        "بإخفاء الكود كله.",
+        "بتحويله إلى صورة."
+      ],
+      "correctIndex": 0,
+      "explanation": "يلون المحرر كلمات معينة ويحدد الأخطاء فيسهل قراءة الكود وفهمه."
+    },
+    {
+      "id": 3,
+      "question": "ماذا يفعل المحرر أثناء الكتابة؟",
+      "options": [
+        "يكمل أجزاء من الكود وينبهك على بعض الأخطاء.",
+        "يخمن قصدك وينفذ وحده.",
+        "يمسح الملفات."
+      ],
+      "correctIndex": 0,
+      "explanation": "يكمل المحرر أجزاء من الكود ويكتشف بعض الأخطاء وينبهك عليها."
+    }
+  ],
+  "video": {
+    "title": "ما هو محرر الأكواد (Code Editor)؟",
+    "url": "https://drive.google.com/uc?export=download&id=1by25J0teh-emU1Dh6eqODaAEMZuG_qDH",
+    "sha256": "0b5c0e02fd016adb7dcdb02a935700f58936e9a2f7a37504fd72a684beb4ac7f",
+    "sizeBytes": 9284691,
+    "durationSeconds": 90,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 15 (90 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "محرر",
+        "startMs": 0,
+        "endMs": 997,
+        "startChar": 0,
+        "endChar": 4
+      },
+      {
+        "word": "الأكواد",
+        "startMs": 997,
+        "endMs": 2742,
+        "startChar": 5,
+        "endChar": 12
+      },
+      {
+        "word": "برنامج",
+        "startMs": 2742,
+        "endMs": 4238,
+        "startChar": 13,
+        "endChar": 19
+      },
+      {
+        "word": "يساعد",
+        "startMs": 4238,
+        "endMs": 5485,
+        "startChar": 20,
+        "endChar": 25
+      },
+      {
+        "word": "المبرمجين",
+        "startMs": 5485,
+        "endMs": 7729,
+        "startChar": 26,
+        "endChar": 35
+      },
+      {
+        "word": "على",
+        "startMs": 7729,
+        "endMs": 8476,
+        "startChar": 36,
+        "endChar": 39
+      },
+      {
+        "word": "كتابة",
+        "startMs": 8476,
+        "endMs": 9723,
+        "startChar": 40,
+        "endChar": 45
+      },
+      {
+        "word": "الكود",
+        "startMs": 9723,
+        "endMs": 10970,
+        "startChar": 46,
+        "endChar": 51
+      },
+      {
+        "word": "البرمجي",
+        "startMs": 10970,
+        "endMs": 12715,
+        "startChar": 52,
+        "endChar": 59
+      },
+      {
+        "word": "وتحريره",
+        "startMs": 12715,
+        "endMs": 14460,
+        "startChar": 60,
+        "endChar": 67
+      },
+      {
+        "word": "ويسهل",
+        "startMs": 14460,
+        "endMs": 15706,
+        "startChar": 68,
+        "endChar": 73
+      },
+      {
+        "word": "كتابته",
+        "startMs": 15706,
+        "endMs": 17202,
+        "startChar": 74,
+        "endChar": 80
+      },
+      {
+        "word": "وفهمه",
+        "startMs": 17202,
+        "endMs": 18449,
+        "startChar": 81,
+        "endChar": 86
+      },
+      {
+        "word": "بتحديد",
+        "startMs": 18449,
+        "endMs": 19945,
+        "startChar": 87,
+        "endChar": 93
+      },
+      {
+        "word": "الأخطاء",
+        "startMs": 19945,
+        "endMs": 21690,
+        "startChar": 94,
+        "endChar": 101
+      },
+      {
+        "word": "وتلوين",
+        "startMs": 21690,
+        "endMs": 23186,
+        "startChar": 102,
+        "endChar": 108
+      },
+      {
+        "word": "النص",
+        "startMs": 23186,
+        "endMs": 24183,
+        "startChar": 109,
+        "endChar": 113
+      },
+      {
+        "word": "وأدوات",
+        "startMs": 24183,
+        "endMs": 25679,
+        "startChar": 114,
+        "endChar": 120
+      },
+      {
+        "word": "التعديل",
+        "startMs": 25679,
+        "endMs": 27424,
+        "startChar": 121,
+        "endChar": 128
+      },
+      {
+        "word": "والتصحيح،",
+        "startMs": 27424,
+        "endMs": 29668,
+        "startChar": 129,
+        "endChar": 138
+      },
+      {
+        "word": "ومحررات",
+        "startMs": 29668,
+        "endMs": 31413,
+        "startChar": 139,
+        "endChar": 146
+      },
+      {
+        "word": "النصوص",
+        "startMs": 31413,
+        "endMs": 32909,
+        "startChar": 147,
+        "endChar": 153
+      },
+      {
+        "word": "البرمجية",
+        "startMs": 32909,
+        "endMs": 34903,
+        "startChar": 154,
+        "endChar": 162
+      },
+      {
+        "word": "تسمح",
+        "startMs": 34903,
+        "endMs": 35900,
+        "startChar": 163,
+        "endChar": 167
+      },
+      {
+        "word": "بإنشاء",
+        "startMs": 35900,
+        "endMs": 37396,
+        "startChar": 168,
+        "endChar": 174
+      },
+      {
+        "word": "وتحرير",
+        "startMs": 37396,
+        "endMs": 38892,
+        "startChar": 175,
+        "endChar": 181
+      },
+      {
+        "word": "العديد",
+        "startMs": 38892,
+        "endMs": 40388,
+        "startChar": 182,
+        "endChar": 188
+      },
+      {
+        "word": "من",
+        "startMs": 40388,
+        "endMs": 40886,
+        "startChar": 189,
+        "endChar": 191
+      },
+      {
+        "word": "الملفات",
+        "startMs": 40886,
+        "endMs": 42632,
+        "startChar": 192,
+        "endChar": 199
+      },
+      {
+        "word": "وتكتب",
+        "startMs": 42632,
+        "endMs": 43878,
+        "startChar": 200,
+        "endChar": 205
+      },
+      {
+        "word": "فيها",
+        "startMs": 43878,
+        "endMs": 44875,
+        "startChar": 206,
+        "endChar": 210
+      },
+      {
+        "word": "الكود",
+        "startMs": 44875,
+        "endMs": 46122,
+        "startChar": 211,
+        "endChar": 216
+      },
+      {
+        "word": "وتنزل",
+        "startMs": 46122,
+        "endMs": 47368,
+        "startChar": 217,
+        "endChar": 222
+      },
+      {
+        "word": "إضافات",
+        "startMs": 47368,
+        "endMs": 48864,
+        "startChar": 223,
+        "endChar": 229
+      },
+      {
+        "word": "تلون",
+        "startMs": 48864,
+        "endMs": 49861,
+        "startChar": 230,
+        "endChar": 234
+      },
+      {
+        "word": "الخط",
+        "startMs": 49861,
+        "endMs": 50859,
+        "startChar": 235,
+        "endChar": 239
+      },
+      {
+        "word": "وتعمل",
+        "startMs": 50859,
+        "endMs": 52105,
+        "startChar": 240,
+        "endChar": 245
+      },
+      {
+        "word": "المسافات",
+        "startMs": 52105,
+        "endMs": 54100,
+        "startChar": 246,
+        "endChar": 254
+      },
+      {
+        "word": "البادئة،",
+        "startMs": 54100,
+        "endMs": 56094,
+        "startChar": 255,
+        "endChar": 263
+      },
+      {
+        "word": "والمحرر",
+        "startMs": 56094,
+        "endMs": 57839,
+        "startChar": 264,
+        "endChar": 271
+      },
+      {
+        "word": "يعمل",
+        "startMs": 57839,
+        "endMs": 58837,
+        "startChar": 272,
+        "endChar": 276
+      },
+      {
+        "word": "لك",
+        "startMs": 58837,
+        "endMs": 59335,
+        "startChar": 277,
+        "endChar": 279
+      },
+      {
+        "word": "مساحة",
+        "startMs": 59335,
+        "endMs": 60582,
+        "startChar": 280,
+        "endChar": 285
+      },
+      {
+        "word": "تكتب",
+        "startMs": 60582,
+        "endMs": 61579,
+        "startChar": 286,
+        "endChar": 290
+      },
+      {
+        "word": "فيها",
+        "startMs": 61579,
+        "endMs": 62576,
+        "startChar": 291,
+        "endChar": 295
+      },
+      {
+        "word": "الكود",
+        "startMs": 62576,
+        "endMs": 63823,
+        "startChar": 296,
+        "endChar": 301
+      },
+      {
+        "word": "ويفهم",
+        "startMs": 63823,
+        "endMs": 65069,
+        "startChar": 302,
+        "endChar": 307
+      },
+      {
+        "word": "لغة",
+        "startMs": 65069,
+        "endMs": 65817,
+        "startChar": 308,
+        "endChar": 311
+      },
+      {
+        "word": "البرمجة",
+        "startMs": 65817,
+        "endMs": 67562,
+        "startChar": 312,
+        "endChar": 319
+      },
+      {
+        "word": "فيلون",
+        "startMs": 67562,
+        "endMs": 68809,
+        "startChar": 320,
+        "endChar": 325
+      },
+      {
+        "word": "كلمات",
+        "startMs": 68809,
+        "endMs": 70055,
+        "startChar": 326,
+        "endChar": 331
+      },
+      {
+        "word": "معينة",
+        "startMs": 70055,
+        "endMs": 71302,
+        "startChar": 332,
+        "endChar": 337
+      },
+      {
+        "word": "ويجعل",
+        "startMs": 71302,
+        "endMs": 72548,
+        "startChar": 338,
+        "endChar": 343
+      },
+      {
+        "word": "الكود",
+        "startMs": 72548,
+        "endMs": 73795,
+        "startChar": 344,
+        "endChar": 349
+      },
+      {
+        "word": "سهل",
+        "startMs": 73795,
+        "endMs": 74543,
+        "startChar": 350,
+        "endChar": 353
+      },
+      {
+        "word": "القراءة",
+        "startMs": 74543,
+        "endMs": 76288,
+        "startChar": 354,
+        "endChar": 361
+      },
+      {
+        "word": "ويكمل",
+        "startMs": 76288,
+        "endMs": 77535,
+        "startChar": 362,
+        "endChar": 367
+      },
+      {
+        "word": "لك",
+        "startMs": 77535,
+        "endMs": 78033,
+        "startChar": 368,
+        "endChar": 370
+      },
+      {
+        "word": "أجزاء",
+        "startMs": 78033,
+        "endMs": 79280,
+        "startChar": 371,
+        "endChar": 376
+      },
+      {
+        "word": "منه",
+        "startMs": 79280,
+        "endMs": 80028,
+        "startChar": 377,
+        "endChar": 380
+      },
+      {
+        "word": "ويكتشف",
+        "startMs": 80028,
+        "endMs": 81524,
+        "startChar": 381,
+        "endChar": 387
+      },
+      {
+        "word": "بعض",
+        "startMs": 81524,
+        "endMs": 82271,
+        "startChar": 388,
+        "endChar": 391
+      },
+      {
+        "word": "الأخطاء",
+        "startMs": 82271,
+        "endMs": 84017,
+        "startChar": 392,
+        "endChar": 399
+      },
+      {
+        "word": "أثناء",
+        "startMs": 84017,
+        "endMs": 85263,
+        "startChar": 400,
+        "endChar": 405
+      },
+      {
+        "word": "الكتابة",
+        "startMs": 85263,
+        "endMs": 87008,
+        "startChar": 406,
+        "endChar": 413
+      },
+      {
+        "word": "وينبهك",
+        "startMs": 87008,
+        "endMs": 88504,
+        "startChar": 414,
+        "endChar": 420
+      },
+      {
+        "word": "عليها.",
+        "startMs": 88504,
+        "endMs": 90000,
+        "startChar": 421,
+        "endChar": 427
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

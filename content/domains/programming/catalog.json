@@ -1,10 +1,10 @@
 {
- "contentVersion": 22,
+ "contentVersion": 23,
  "updatedAt": "2027-01-02",
  "title": "كورس الكود وAI — الدروس الصغيرة",
  "totalStages": 14,
  "totalLessons": 567,
- "availableLessons": 14,
+ "availableLessons": 15,
  "stages": [
   {
    "stage": 1,
@@ -280,7 +280,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما هو محرر الأكواد (Code Editor)؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-15.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1by25J0teh-emU1Dh6eqODaAEMZuG_qDH",
+   "sizeBytes": 9284691,
+   "durationSec": 90,
+   "summary": "محرر الأكواد برنامج يساعد المبرمجين على كتابة الكود البرمجي وتحريره ويسهل كتابته وفهمه بتحديد الأخطاء وتلوين النص وأدوات التعديل والتصحيح، ومحررات النصوص البرمجية تسمح بإنشاء وتحرير العديد من الملفات وتكتب فيها الكود وتنزل إضافات تلون الخط وتعمل المسافات البادئة، والمحرر يعمل لك مساحة تكتب فيها الكود ويفهم لغة البرمجة فيلون كلمات معينة ويجعل الكود سهل القراءة ويكمل لك أجزاء منه ويكتشف بعض الأخطاء أثناء الكتابة وينبهك عليها.",
+   "sha256": "0b5c0e02fd016adb7dcdb02a935700f58936e9a2f7a37504fd72a684beb4ac7f"
   },
   {
    "id": "lesson-016",
