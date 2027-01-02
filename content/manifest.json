@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 21,
+  "contentVersion": 22,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -325,6 +325,31 @@
         "sizeBytes": 24878014,
         "durationSeconds": 85,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 13 (85 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-14",
+      "order": 14,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما الفرق بين النظام (OS) والبرنامج (Application)؟",
+      "subtitle": "النظام يشغل الجهاز ويديره، والبرنامج ينفذ مهمة تختارها",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-14.json",
+      "sha256": "403134e57ea102251f5a17667dcc79fa762db8319cd36ba2df0b491a09f1babe",
+      "sizeBytes": 13798,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 6153136,
+      "video": {
+        "title": "ما الفرق بين النظام (OS) والبرنامج (Application)؟",
+        "url": "https://drive.google.com/uc?export=download&id=1wl6dxvQnKm5tGsYvtgIUH2TiNeOBeQ-9",
+        "sha256": "83e90b6b5c9e732e00ef9f9fcfcb304831b60ec65babbcecdf5d59cae6bbb76e",
+        "sizeBytes": 6153136,
+        "durationSeconds": 98,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 14 (98 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }

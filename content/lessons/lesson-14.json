@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-14",
+  "order": 14,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 14",
+  "title": "ما الفرق بين النظام (OS) والبرنامج (Application)؟",
+  "subtitle": "النظام يشغل الجهاز ويديره، والبرنامج ينفذ مهمة تختارها",
+  "goal": "التمييز بين نظام التشغيل (OS) الذي يشغل الجهاز ويدير موارده ويوفر بيئة العمل، والبرنامج (Application) الذي يعمل داخل هذه البيئة لينفذ مهمة معينة.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما الفرق بين النظام (OS) والبرنامج (Application)",
+      "paragraphs": [
+        "برمجيات النظام مسؤولة عن تشغيل الجهاز وإدارته وبدونها لا يعمل، أما البرمجيات التطبيقية فتستخدم لتنفيذ مهمة معينة يختارها المستخدم، ونظام التشغيل كمدير الجهاز يوزع المهام من المعالج إلى الذاكرة بتناغم ومتدخل في كل شيء من أبسط نقرة فأرة إلى فتح برنامج معقد وهو الوسيط الخفي الذي يجعل كل شيء ممكنًا، وهو مجموعة برمجيات تدير موارد الحاسوب وأجزاءه ويوفر البيئة التي تعمل فيها البرامج والتطبيقات."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "برمجيات النظام مسؤولة عن تشغيل الجهاز وإدارته، وبدونها لا يعمل.",
+        "البرمجيات التطبيقية تستخدم لتنفيذ مهمة معينة يختارها المستخدم.",
+        "نظام التشغيل كمدير الجهاز يوزع المهام من المعالج إلى الذاكرة بتناغم، وهو الوسيط الخفي في كل شيء من نقرة الفأرة إلى فتح برنامج معقد.",
+        "نظام التشغيل يوفر البيئة التي تعمل فيها البرامج والتطبيقات."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما وظيفة نظام التشغيل (OS)؟",
+      "options": [
+        "تشغيل الجهاز وإدارة موارده وتوفير بيئة تعمل فيها البرامج.",
+        "تنفيذ مهمة واحدة يختارها المستخدم كالكتابة.",
+        "قطعة مادية داخل الجهاز."
+      ],
+      "correctIndex": 0,
+      "explanation": "النظام يشغل الجهاز ويديره ويوفر بيئة العمل للبرامج."
+    },
+    {
+      "id": 2,
+      "question": "ما البرنامج (Application)؟",
+      "options": [
+        "مدير موارد الجهاز كله.",
+        "برمجية تستخدم لتنفيذ مهمة معينة يختارها المستخدم.",
+        "بدونها لا يعمل الجهاز أصلًا."
+      ],
+      "correctIndex": 1,
+      "explanation": "البرنامج التطبيقي ينفذ مهمة معينة داخل بيئة النظام."
+    },
+    {
+      "id": 3,
+      "question": "ماذا يحدث بدون برمجيات النظام؟",
+      "options": [
+        "يعمل الجهاز أسرع.",
+        "لا يعمل الجهاز.",
+        "تعمل البرامج وحدها."
+      ],
+      "correctIndex": 1,
+      "explanation": "برمجيات النظام هي الأساس، وبدونها لا يعمل الجهاز."
+    }
+  ],
+  "video": {
+    "title": "ما الفرق بين النظام (OS) والبرنامج (Application)؟",
+    "url": "https://drive.google.com/uc?export=download&id=1wl6dxvQnKm5tGsYvtgIUH2TiNeOBeQ-9",
+    "sha256": "83e90b6b5c9e732e00ef9f9fcfcb304831b60ec65babbcecdf5d59cae6bbb76e",
+    "sizeBytes": 6153136,
+    "durationSeconds": 98,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 14 (98 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "برمجيات",
+        "startMs": 0,
+        "endMs": 2098,
+        "startChar": 0,
+        "endChar": 7
+      },
+      {
+        "word": "النظام",
+        "startMs": 2098,
+        "endMs": 3896,
+        "startChar": 8,
+        "endChar": 14
+      },
+      {
+        "word": "مسؤولة",
+        "startMs": 3896,
+        "endMs": 5694,
+        "startChar": 15,
+        "endChar": 21
+      },
+      {
+        "word": "عن",
+        "startMs": 5694,
+        "endMs": 6294,
+        "startChar": 22,
+        "endChar": 24
+      },
+      {
+        "word": "تشغيل",
+        "startMs": 6294,
+        "endMs": 7792,
+        "startChar": 25,
+        "endChar": 30
+      },
+      {
+        "word": "الجهاز",
+        "startMs": 7792,
+        "endMs": 9590,
+        "startChar": 31,
+        "endChar": 37
+      },
+      {
+        "word": "وإدارته",
+        "startMs": 9590,
+        "endMs": 11688,
+        "startChar": 38,
+        "endChar": 45
+      },
+      {
+        "word": "وبدونها",
+        "startMs": 11688,
+        "endMs": 13786,
+        "startChar": 46,
+        "endChar": 53
+      },
+      {
+        "word": "لا",
+        "startMs": 13786,
+        "endMs": 14385,
+        "startChar": 54,
+        "endChar": 56
+      },
+      {
+        "word": "يعمل،",
+        "startMs": 14385,
+        "endMs": 15884,
+        "startChar": 57,
+        "endChar": 62
+      },
+      {
+        "word": "أما",
+        "startMs": 15884,
+        "endMs": 16783,
+        "startChar": 63,
+        "endChar": 66
+      },
+      {
+        "word": "البرمجيات",
+        "startMs": 16783,
+        "endMs": 19480,
+        "startChar": 67,
+        "endChar": 76
+      },
+      {
+        "word": "التطبيقية",
+        "startMs": 19480,
+        "endMs": 22177,
+        "startChar": 77,
+        "endChar": 86
+      },
+      {
+        "word": "فتستخدم",
+        "startMs": 22177,
+        "endMs": 24275,
+        "startChar": 87,
+        "endChar": 94
+      },
+      {
+        "word": "لتنفيذ",
+        "startMs": 24275,
+        "endMs": 26073,
+        "startChar": 95,
+        "endChar": 101
+      },
+      {
+        "word": "مهمة",
+        "startMs": 26073,
+        "endMs": 27272,
+        "startChar": 102,
+        "endChar": 106
+      },
+      {
+        "word": "معينة",
+        "startMs": 27272,
+        "endMs": 28771,
+        "startChar": 107,
+        "endChar": 112
+      },
+      {
+        "word": "يختارها",
+        "startMs": 28771,
+        "endMs": 30869,
+        "startChar": 113,
+        "endChar": 120
+      },
+      {
+        "word": "المستخدم،",
+        "startMs": 30869,
+        "endMs": 33566,
+        "startChar": 121,
+        "endChar": 130
+      },
+      {
+        "word": "ونظام",
+        "startMs": 33566,
+        "endMs": 35064,
+        "startChar": 131,
+        "endChar": 136
+      },
+      {
+        "word": "التشغيل",
+        "startMs": 35064,
+        "endMs": 37162,
+        "startChar": 137,
+        "endChar": 144
+      },
+      {
+        "word": "كمدير",
+        "startMs": 37162,
+        "endMs": 38661,
+        "startChar": 145,
+        "endChar": 150
+      },
+      {
+        "word": "الجهاز",
+        "startMs": 38661,
+        "endMs": 40459,
+        "startChar": 151,
+        "endChar": 157
+      },
+      {
+        "word": "يوزع",
+        "startMs": 40459,
+        "endMs": 41657,
+        "startChar": 158,
+        "endChar": 162
+      },
+      {
+        "word": "المهام",
+        "startMs": 41657,
+        "endMs": 43456,
+        "startChar": 163,
+        "endChar": 169
+      },
+      {
+        "word": "من",
+        "startMs": 43456,
+        "endMs": 44055,
+        "startChar": 170,
+        "endChar": 172
+      },
+      {
+        "word": "المعالج",
+        "startMs": 44055,
+        "endMs": 46153,
+        "startChar": 173,
+        "endChar": 180
+      },
+      {
+        "word": "إلى",
+        "startMs": 46153,
+        "endMs": 47052,
+        "startChar": 181,
+        "endChar": 184
+      },
+      {
+        "word": "الذاكرة",
+        "startMs": 47052,
+        "endMs": 49150,
+        "startChar": 185,
+        "endChar": 192
+      },
+      {
+        "word": "بتناغم",
+        "startMs": 49150,
+        "endMs": 50948,
+        "startChar": 193,
+        "endChar": 199
+      },
+      {
+        "word": "ومتدخل",
+        "startMs": 50948,
+        "endMs": 52746,
+        "startChar": 200,
+        "endChar": 206
+      },
+      {
+        "word": "في",
+        "startMs": 52746,
+        "endMs": 53346,
+        "startChar": 207,
+        "endChar": 209
+      },
+      {
+        "word": "كل",
+        "startMs": 53346,
+        "endMs": 53945,
+        "startChar": 210,
+        "endChar": 212
+      },
+      {
+        "word": "شيء",
+        "startMs": 53945,
+        "endMs": 54844,
+        "startChar": 213,
+        "endChar": 216
+      },
+      {
+        "word": "من",
+        "startMs": 54844,
+        "endMs": 55443,
+        "startChar": 217,
+        "endChar": 219
+      },
+      {
+        "word": "أبسط",
+        "startMs": 55443,
+        "endMs": 56642,
+        "startChar": 220,
+        "endChar": 224
+      },
+      {
+        "word": "نقرة",
+        "startMs": 56642,
+        "endMs": 57841,
+        "startChar": 225,
+        "endChar": 229
+      },
+      {
+        "word": "فأرة",
+        "startMs": 57841,
+        "endMs": 59040,
+        "startChar": 230,
+        "endChar": 234
+      },
+      {
+        "word": "إلى",
+        "startMs": 59040,
+        "endMs": 59939,
+        "startChar": 235,
+        "endChar": 238
+      },
+      {
+        "word": "فتح",
+        "startMs": 59939,
+        "endMs": 60838,
+        "startChar": 239,
+        "endChar": 242
+      },
+      {
+        "word": "برنامج",
+        "startMs": 60838,
+        "endMs": 62636,
+        "startChar": 243,
+        "endChar": 249
+      },
+      {
+        "word": "معقد",
+        "startMs": 62636,
+        "endMs": 63835,
+        "startChar": 250,
+        "endChar": 254
+      },
+      {
+        "word": "وهو",
+        "startMs": 63835,
+        "endMs": 64734,
+        "startChar": 255,
+        "endChar": 258
+      },
+      {
+        "word": "الوسيط",
+        "startMs": 64734,
+        "endMs": 66532,
+        "startChar": 259,
+        "endChar": 265
+      },
+      {
+        "word": "الخفي",
+        "startMs": 66532,
+        "endMs": 68031,
+        "startChar": 266,
+        "endChar": 271
+      },
+      {
+        "word": "الذي",
+        "startMs": 68031,
+        "endMs": 69229,
+        "startChar": 272,
+        "endChar": 276
+      },
+      {
+        "word": "يجعل",
+        "startMs": 69229,
+        "endMs": 70428,
+        "startChar": 277,
+        "endChar": 281
+      },
+      {
+        "word": "كل",
+        "startMs": 70428,
+        "endMs": 71028,
+        "startChar": 282,
+        "endChar": 284
+      },
+      {
+        "word": "شيء",
+        "startMs": 71028,
+        "endMs": 71927,
+        "startChar": 285,
+        "endChar": 288
+      },
+      {
+        "word": "ممكنًا،",
+        "startMs": 71927,
+        "endMs": 74024,
+        "startChar": 289,
+        "endChar": 296
+      },
+      {
+        "word": "وهو",
+        "startMs": 74024,
+        "endMs": 74924,
+        "startChar": 297,
+        "endChar": 300
+      },
+      {
+        "word": "مجموعة",
+        "startMs": 74924,
+        "endMs": 76722,
+        "startChar": 301,
+        "endChar": 307
+      },
+      {
+        "word": "برمجيات",
+        "startMs": 76722,
+        "endMs": 78820,
+        "startChar": 308,
+        "endChar": 315
+      },
+      {
+        "word": "تدير",
+        "startMs": 78820,
+        "endMs": 80018,
+        "startChar": 316,
+        "endChar": 320
+      },
+      {
+        "word": "موارد",
+        "startMs": 80018,
+        "endMs": 81517,
+        "startChar": 321,
+        "endChar": 326
+      },
+      {
+        "word": "الحاسوب",
+        "startMs": 81517,
+        "endMs": 83615,
+        "startChar": 327,
+        "endChar": 334
+      },
+      {
+        "word": "وأجزاءه",
+        "startMs": 83615,
+        "endMs": 85713,
+        "startChar": 335,
+        "endChar": 342
+      },
+      {
+        "word": "ويوفر",
+        "startMs": 85713,
+        "endMs": 87211,
+        "startChar": 343,
+        "endChar": 348
+      },
+      {
+        "word": "البيئة",
+        "startMs": 87211,
+        "endMs": 89009,
+        "startChar": 349,
+        "endChar": 355
+      },
+      {
+        "word": "التي",
+        "startMs": 89009,
+        "endMs": 90208,
+        "startChar": 356,
+        "endChar": 360
+      },
+      {
+        "word": "تعمل",
+        "startMs": 90208,
+        "endMs": 91407,
+        "startChar": 361,
+        "endChar": 365
+      },
+      {
+        "word": "فيها",
+        "startMs": 91407,
+        "endMs": 92606,
+        "startChar": 366,
+        "endChar": 370
+      },
+      {
+        "word": "البرامج",
+        "startMs": 92606,
+        "endMs": 94703,
+        "startChar": 371,
+        "endChar": 378
+      },
+      {
+        "word": "والتطبيقات.",
+        "startMs": 94703,
+        "endMs": 98000,
+        "startChar": 379,
+        "endChar": 390
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}
