@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-19",
+  "order": 19,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 19",
+  "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)؟",
+  "subtitle": "العتاد أجزاء ملموسة نمسكها، والبرمجيات برامج تتحكم فيه ولا تلمس",
+  "goal": "فهم ما الفرق بين العتاد (Hardware) والبرمجيات (Software): العتاد هو الأجزاء الملموسة في الحاسوب التي نمسكها بأيدينا كالشاشة ولوحة المفاتيح والفأرة والطابعة، والبرمجيات هي البرامج التي تتحكم في العتاد ولا نلمسها كنظام التشغيل والتطبيقات والألعاب، ولا يعمل الجهاز إلا بهما معًا.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)",
+      "paragraphs": [
+        "هاتف كل أجزائه الصلبة سليمة لكنه خال من البرمجيات لا يشتغل، فالمعلوماتية ترتكز على أساسين هما العتاد والبرمجيات، والعتاد هو الأجزاء الملموسة في الحاسوب التي نمسكها بأيدينا كالشاشة ولوحة المفاتيح والفأرة والطابعة وما داخل الصندوق، أما البرمجيات فهي البرامج التي تتحكم في العتاد كنظام التشغيل والبرامج والألعاب، فالعتاد كالجسم والبرمجيات كالعقل والاثنان لازم يكونا معًا ليعمل الجهاز."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "هاتف كل أجزائه الصلبة سليمة لكنه خال من البرمجيات لا يشتغل، فالمعلوماتية ترتكز على أساسين: العتاد والبرمجيات.",
+        "العتاد هو الأجزاء الملموسة في الحاسوب، أي شيء نقدر نمسكه بأيدينا: الشاشة ولوحة المفاتيح والفأرة والماسح والطابعة وما داخل الصندوق.",
+        "البرمجيات هي البرامج التي تتحكم في العتاد، ومن غيرها لا يعرف الحاسوب أن يشتغل أو يعمل أي شيء.",
+        "من أمثلة البرمجيات نظام التشغيل والبرامج والألعاب، فالعتاد كالجسم والبرمجيات كالعقل، والاثنان لازم يكونا معًا ليعمل الجهاز."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما العتاد؟",
+      "options": [
+        "الأجزاء الملموسة في الحاسوب التي نمسكها بأيدينا.",
+        "البرامج التي تتحكم في الحاسوب.",
+        "نظام التشغيل فقط."
+      ],
+      "correctIndex": 0,
+      "explanation": "العتاد هو الأجزاء الملموسة كالشاشة ولوحة المفاتيح والفأرة والطابعة."
+    },
+    {
+      "id": 2,
+      "question": "ما البرمجيات؟",
+      "options": [
+        "قطع داخل الصندوق نمسكها باليد.",
+        "البرامج التي تتحكم في العتاد ولا نلمسها.",
+        "الشاشة والطابعة."
+      ],
+      "correctIndex": 1,
+      "explanation": "البرمجيات برامج تتحكم في العتاد كنظام التشغيل والتطبيقات والألعاب."
+    },
+    {
+      "id": 3,
+      "question": "ماذا يحدث لجهاز سليم الأجزاء لكنه خال من البرمجيات؟",
+      "options": [
+        "يشتغل كالمعتاد.",
+        "لا يشتغل، فالجهاز يحتاج العتاد والبرمجيات معًا.",
+        "يتحول إلى برنامج."
+      ],
+      "correctIndex": 1,
+      "explanation": "من غير برمجيات لا يعرف الحاسوب أن يشتغل، فالاثنان لازم يكونا معًا."
+    }
+  ],
+  "video": {
+    "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)؟",
+    "url": "https://drive.google.com/uc?export=download&id=1dYvzvuEoaW_FVRYqFbuAkYL-xc0R9Oqv",
+    "sha256": "670a81a8be53c4f97efef7c990e0a12f745790b1507687d1cc3f0ba7382f9547",
+    "sizeBytes": 30835478,
+    "durationSeconds": 131,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 19 (131 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "هاتف",
+        "startMs": 0,
+        "endMs": 1612,
+        "startChar": 0,
+        "endChar": 4
+      },
+      {
+        "word": "كل",
+        "startMs": 1612,
+        "endMs": 2418,
+        "startChar": 5,
+        "endChar": 7
+      },
+      {
+        "word": "أجزائه",
+        "startMs": 2418,
+        "endMs": 4837,
+        "startChar": 8,
+        "endChar": 14
+      },
+      {
+        "word": "الصلبة",
+        "startMs": 4837,
+        "endMs": 7255,
+        "startChar": 15,
+        "endChar": 21
+      },
+      {
+        "word": "سليمة",
+        "startMs": 7255,
+        "endMs": 9271,
+        "startChar": 22,
+        "endChar": 27
+      },
+      {
+        "word": "لكنه",
+        "startMs": 9271,
+        "endMs": 10883,
+        "startChar": 28,
+        "endChar": 32
+      },
+      {
+        "word": "خال",
+        "startMs": 10883,
+        "endMs": 12092,
+        "startChar": 33,
+        "endChar": 36
+      },
+      {
+        "word": "من",
+        "startMs": 12092,
+        "endMs": 12898,
+        "startChar": 37,
+        "endChar": 39
+      },
+      {
+        "word": "البرمجيات",
+        "startMs": 12898,
+        "endMs": 16526,
+        "startChar": 40,
+        "endChar": 49
+      },
+      {
+        "word": "لا",
+        "startMs": 16526,
+        "endMs": 17332,
+        "startChar": 50,
+        "endChar": 52
+      },
+      {
+        "word": "يشتغل،",
+        "startMs": 17332,
+        "endMs": 19751,
+        "startChar": 53,
+        "endChar": 59
+      },
+      {
+        "word": "فالمعلوماتية",
+        "startMs": 19751,
+        "endMs": 24588,
+        "startChar": 60,
+        "endChar": 72
+      },
+      {
+        "word": "ترتكز",
+        "startMs": 24588,
+        "endMs": 26603,
+        "startChar": 73,
+        "endChar": 78
+      },
+      {
+        "word": "على",
+        "startMs": 26603,
+        "endMs": 27812,
+        "startChar": 79,
+        "endChar": 82
+      },
+      {
+        "word": "أساسين",
+        "startMs": 27812,
+        "endMs": 30231,
+        "startChar": 83,
+        "endChar": 89
+      },
+      {
+        "word": "هما",
+        "startMs": 30231,
+        "endMs": 31440,
+        "startChar": 90,
+        "endChar": 93
+      },
+      {
+        "word": "العتاد",
+        "startMs": 31440,
+        "endMs": 33858,
+        "startChar": 94,
+        "endChar": 100
+      },
+      {
+        "word": "والبرمجيات،",
+        "startMs": 33858,
+        "endMs": 38292,
+        "startChar": 101,
+        "endChar": 112
+      },
+      {
+        "word": "والعتاد",
+        "startMs": 38292,
+        "endMs": 41114,
+        "startChar": 113,
+        "endChar": 120
+      },
+      {
+        "word": "هو",
+        "startMs": 41114,
+        "endMs": 41920,
+        "startChar": 121,
+        "endChar": 123
+      },
+      {
+        "word": "الأجزاء",
+        "startMs": 41920,
+        "endMs": 44742,
+        "startChar": 124,
+        "endChar": 131
+      },
+      {
+        "word": "الملموسة",
+        "startMs": 44742,
+        "endMs": 47966,
+        "startChar": 132,
+        "endChar": 140
+      },
+      {
+        "word": "في",
+        "startMs": 47966,
+        "endMs": 48772,
+        "startChar": 141,
+        "endChar": 143
+      },
+      {
+        "word": "الحاسوب",
+        "startMs": 48772,
+        "endMs": 51594,
+        "startChar": 144,
+        "endChar": 151
+      },
+      {
+        "word": "التي",
+        "startMs": 51594,
+        "endMs": 53206,
+        "startChar": 152,
+        "endChar": 156
+      },
+      {
+        "word": "نمسكها",
+        "startMs": 53206,
+        "endMs": 55625,
+        "startChar": 157,
+        "endChar": 163
+      },
+      {
+        "word": "بأيدينا",
+        "startMs": 55625,
+        "endMs": 58446,
+        "startChar": 164,
+        "endChar": 171
+      },
+      {
+        "word": "كالشاشة",
+        "startMs": 58446,
+        "endMs": 61268,
+        "startChar": 172,
+        "endChar": 179
+      },
+      {
+        "word": "ولوحة",
+        "startMs": 61268,
+        "endMs": 63283,
+        "startChar": 180,
+        "endChar": 185
+      },
+      {
+        "word": "المفاتيح",
+        "startMs": 63283,
+        "endMs": 66508,
+        "startChar": 186,
+        "endChar": 194
+      },
+      {
+        "word": "والفأرة",
+        "startMs": 66508,
+        "endMs": 69329,
+        "startChar": 195,
+        "endChar": 202
+      },
+      {
+        "word": "والطابعة",
+        "startMs": 69329,
+        "endMs": 72554,
+        "startChar": 203,
+        "endChar": 211
+      },
+      {
+        "word": "وما",
+        "startMs": 72554,
+        "endMs": 73763,
+        "startChar": 212,
+        "endChar": 215
+      },
+      {
+        "word": "داخل",
+        "startMs": 73763,
+        "endMs": 75375,
+        "startChar": 216,
+        "endChar": 220
+      },
+      {
+        "word": "الصندوق،",
+        "startMs": 75375,
+        "endMs": 78600,
+        "startChar": 221,
+        "endChar": 229
+      },
+      {
+        "word": "أما",
+        "startMs": 78600,
+        "endMs": 79809,
+        "startChar": 230,
+        "endChar": 233
+      },
+      {
+        "word": "البرمجيات",
+        "startMs": 79809,
+        "endMs": 83437,
+        "startChar": 234,
+        "endChar": 243
+      },
+      {
+        "word": "فهي",
+        "startMs": 83437,
+        "endMs": 84646,
+        "startChar": 244,
+        "endChar": 247
+      },
+      {
+        "word": "البرامج",
+        "startMs": 84646,
+        "endMs": 87468,
+        "startChar": 248,
+        "endChar": 255
+      },
+      {
+        "word": "التي",
+        "startMs": 87468,
+        "endMs": 89080,
+        "startChar": 256,
+        "endChar": 260
+      },
+      {
+        "word": "تتحكم",
+        "startMs": 89080,
+        "endMs": 91095,
+        "startChar": 261,
+        "endChar": 266
+      },
+      {
+        "word": "في",
+        "startMs": 91095,
+        "endMs": 91902,
+        "startChar": 267,
+        "endChar": 269
+      },
+      {
+        "word": "العتاد",
+        "startMs": 91902,
+        "endMs": 94320,
+        "startChar": 270,
+        "endChar": 276
+      },
+      {
+        "word": "كنظام",
+        "startMs": 94320,
+        "endMs": 96335,
+        "startChar": 277,
+        "endChar": 282
+      },
+      {
+        "word": "التشغيل",
+        "startMs": 96335,
+        "endMs": 99157,
+        "startChar": 283,
+        "endChar": 290
+      },
+      {
+        "word": "والبرامج",
+        "startMs": 99157,
+        "endMs": 102382,
+        "startChar": 291,
+        "endChar": 299
+      },
+      {
+        "word": "والألعاب،",
+        "startMs": 102382,
+        "endMs": 106009,
+        "startChar": 300,
+        "endChar": 309
+      },
+      {
+        "word": "فالعتاد",
+        "startMs": 106009,
+        "endMs": 108831,
+        "startChar": 310,
+        "endChar": 317
+      },
+      {
+        "word": "كالجسم",
+        "startMs": 108831,
+        "endMs": 111249,
+        "startChar": 318,
+        "endChar": 324
+      },
+      {
+        "word": "والبرمجيات",
+        "startMs": 111249,
+        "endMs": 115280,
+        "startChar": 325,
+        "endChar": 335
+      },
+      {
+        "word": "كالعقل",
+        "startMs": 115280,
+        "endMs": 117698,
+        "startChar": 336,
+        "endChar": 342
+      },
+      {
+        "word": "والاثنان",
+        "startMs": 117698,
+        "endMs": 120923,
+        "startChar": 343,
+        "endChar": 351
+      },
+      {
+        "word": "لازم",
+        "startMs": 120923,
+        "endMs": 122535,
+        "startChar": 352,
+        "endChar": 356
+      },
+      {
+        "word": "يكونا",
+        "startMs": 122535,
+        "endMs": 124551,
+        "startChar": 357,
+        "endChar": 362
+      },
+      {
+        "word": "معًا",
+        "startMs": 124551,
+        "endMs": 126163,
+        "startChar": 363,
+        "endChar": 367
+      },
+      {
+        "word": "ليعمل",
+        "startMs": 126163,
+        "endMs": 128178,
+        "startChar": 368,
+        "endChar": 373
+      },
+      {
+        "word": "الجهاز.",
+        "startMs": 128178,
+        "endMs": 131000,
+        "startChar": 374,
+        "endChar": 381
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

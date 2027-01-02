@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 26,
+  "contentVersion": 27,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -450,6 +450,31 @@
         "sizeBytes": 26704721,
         "durationSeconds": 94,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 18 (94 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-19",
+      "order": 19,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)؟",
+      "subtitle": "العتاد أجزاء ملموسة نمسكها، والبرمجيات برامج تتحكم فيه ولا تلمس",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-19.json",
+      "sha256": "f20f03f60d4ba371d79b77855cb569dc252638ff69c0fd786855f106ef2da34b",
+      "sizeBytes": 13447,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 30835478,
+      "video": {
+        "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)؟",
+        "url": "https://drive.google.com/uc?export=download&id=1dYvzvuEoaW_FVRYqFbuAkYL-xc0R9Oqv",
+        "sha256": "670a81a8be53c4f97efef7c990e0a12f745790b1507687d1cc3f0ba7382f9547",
+        "sizeBytes": 30835478,
+        "durationSeconds": 131,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 19 (131 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }

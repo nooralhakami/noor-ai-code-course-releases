@@ -1,10 +1,10 @@
 {
- "contentVersion": 26,
+ "contentVersion": 27,
  "updatedAt": "2027-01-02",
  "title": "كورس الكود وAI — الدروس الصغيرة",
  "totalStages": 14,
  "totalLessons": 567,
- "availableLessons": 18,
+ "availableLessons": 19,
  "stages": [
   {
    "stage": 1,
@@ -336,7 +336,13 @@
    "stage": 1,
    "stageTitle": "التفكير الحاسوبي وما قبل الكود",
    "title": "ما الفرق بين العتاد (Hardware) والبرمجيات (Software)؟",
-   "status": "planned"
+   "status": "available",
+   "videoFile": "lesson-19.mp4",
+   "videoUrl": "https://drive.google.com/uc?export=download&id=1dYvzvuEoaW_FVRYqFbuAkYL-xc0R9Oqv",
+   "sizeBytes": 30835478,
+   "durationSec": 131,
+   "summary": "هاتف كل أجزائه الصلبة سليمة لكنه خال من البرمجيات لا يشتغل، فالمعلوماتية ترتكز على أساسين هما العتاد والبرمجيات، والعتاد هو الأجزاء الملموسة في الحاسوب التي نمسكها بأيدينا كالشاشة ولوحة المفاتيح والفأرة والطابعة وما داخل الصندوق، أما البرمجيات فهي البرامج التي تتحكم في العتاد كنظام التشغيل والبرامج والألعاب، فالعتاد كالجسم والبرمجيات كالعقل والاثنان لازم يكونا معًا ليعمل الجهاز.",
+   "sha256": "670a81a8be53c4f97efef7c990e0a12f745790b1507687d1cc3f0ba7382f9547"
   },
   {
    "id": "lesson-020",
