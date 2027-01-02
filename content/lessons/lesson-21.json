@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-21",
+  "order": 21,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 21",
+  "title": "ما الفرق بين الذاكرة المؤقتة والتخزين الدائم؟",
+  "subtitle": "المؤقتة مكتب سريع يفرغ، والدائم مخزن يحفظ ملفاتك",
+  "goal": "فهم ما الفرق بين الذاكرة المؤقتة والتخزين الدائم: المؤقتة كالمكتب سريعة جدًا وتعيش طول فترة حياة البرنامج وتفرغ عند إغلاقه أو إطفاء الجهاز، والدائم كالمخزن يحفظ بيانات المستخدم وملفاته ويبقى كما هو بعد الإغلاق لكنه أبطأ في الحفظ والوصول.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما الفرق بين الذاكرة المؤقتة والتخزين الدائم",
+      "paragraphs": [
+        "الذاكرة المؤقتة كالمكتب في غرفة العمل تضع عليها الأوراق التي تعمل عليها الآن وكلما كانت أوسع فتحت ملفات أكثر دون أن تتكدس، وهي سريعة جدًا في الوصول إليها لكنها قصيرة العمر تعيش طول فترة حياة البرنامج فقط فإذا أغلقت البرنامج نزل استهلاكه منها وتجد المكتب فارغًا، أما التخزين الدائم فهو كالمخزن رفوف تحتفظ فيها بكل ملفاتك حتى بعد إغلاق الغرفة وتجده كما تركته، وهو الذي يحفظ بيانات المستخدم فلو أغلقت لعبة وفتحتها ثانية وجدت نتيجتك كما هي، لكنه أبطأ في حفظ البيانات والوصول إليها من الذاكرة المؤقتة السريعة جدًا."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الذاكرة المؤقتة كالمكتب: تضع عليها ما تعمل عليه الآن، وكلما كانت أوسع فتحت ملفات وبرامج أكثر معًا.",
+        "الذاكرة المؤقتة سريعة جدًا في الوصول إليها، لكنها قصيرة العمر تعيش طول فترة حياة البرنامج فقط وتفرغ عند إغلاقه.",
+        "التخزين الدائم كالمخزن: رفوف تحتفظ فيها بكل ملفاتك حتى بعد إغلاق الغرفة، فتجد المكتب فارغًا والمخزن كما تركته.",
+        "التخزين الدائم يحفظ بيانات المستخدم فيبقى موجودًا دائمًا، لكنه أبطأ في حفظ البيانات والوصول إليها من الذاكرة المؤقتة."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "correctIndex": 0,
+      "explanation": "المؤقتة كالمكتب سريعة وقصيرة العمر، تعيش فترة حياة البرنامج فقط.",
+      "options": [
+        "ذاكرة سريعة تعيش طول فترة حياة البرنامج وتفرغ عند إغلاقه.",
+        "مخزن يحفظ الملفات بعد إطفاء الجهاز.",
+        "رفوف تحتفظ بكل الملفات دائمًا."
+      ],
+      "question": "ما الذاكرة المؤقتة؟"
+    },
+    {
+      "id": 2,
+      "correctIndex": 1,
+      "explanation": "الدائم كالمخزن يحفظ البيانات ويبقى كما تركته، لكنه أبطأ من المؤقتة.",
+      "options": [
+        "ذاكرة تفرغ عند إغلاق البرنامج.",
+        "حفظ لبيانات المستخدم وملفاته يبقى موجودًا بعد الإغلاق.",
+        "أسرع من الذاكرة المؤقتة دائمًا."
+      ],
+      "question": "ما التخزين الدائم؟"
+    },
+    {
+      "id": 3,
+      "correctIndex": 1,
+      "explanation": "بقاء النتيجة بعد إغلاق اللعبة وفتحها ثانية من عمل التخزين الدائم.",
+      "options": [
+        "في الذاكرة المؤقتة.",
+        "في التخزين الدائم.",
+        "على المكتب."
+      ],
+      "question": "أغلقت لعبة ثم فتحتها فوجدت نتيجتك كما هي، أين حفظت؟"
+    }
+  ],
+  "video": {
+    "title": "ما الفرق بين الذاكرة المؤقتة والتخزين الدائم؟",
+    "url": "https://drive.google.com/uc?export=download&id=18Yj_BbZpW_zDVGHZdjQk_0zRXEiZUBRw",
+    "sha256": "008e56191082096d09318d05142f72376612b059138f3b6e9227465819109ed7",
+    "sizeBytes": 10422314,
+    "durationSeconds": 127,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 21 (127 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الذاكرة",
+        "startMs": 0,
+        "endMs": 2112,
+        "startChar": 0,
+        "endChar": 7
+      },
+      {
+        "word": "المؤقتة",
+        "startMs": 2112,
+        "endMs": 4223,
+        "startChar": 8,
+        "endChar": 15
+      },
+      {
+        "word": "كالمكتب",
+        "startMs": 4223,
+        "endMs": 6335,
+        "startChar": 16,
+        "endChar": 23
+      },
+      {
+        "word": "في",
+        "startMs": 6335,
+        "endMs": 6938,
+        "startChar": 24,
+        "endChar": 26
+      },
+      {
+        "word": "غرفة",
+        "startMs": 6938,
+        "endMs": 8145,
+        "startChar": 27,
+        "endChar": 31
+      },
+      {
+        "word": "العمل",
+        "startMs": 8145,
+        "endMs": 9653,
+        "startChar": 32,
+        "endChar": 37
+      },
+      {
+        "word": "تضع",
+        "startMs": 9653,
+        "endMs": 10558,
+        "startChar": 38,
+        "endChar": 41
+      },
+      {
+        "word": "عليها",
+        "startMs": 10558,
+        "endMs": 12067,
+        "startChar": 42,
+        "endChar": 47
+      },
+      {
+        "word": "الأوراق",
+        "startMs": 12067,
+        "endMs": 14178,
+        "startChar": 48,
+        "endChar": 55
+      },
+      {
+        "word": "التي",
+        "startMs": 14178,
+        "endMs": 15385,
+        "startChar": 56,
+        "endChar": 60
+      },
+      {
+        "word": "تعمل",
+        "startMs": 15385,
+        "endMs": 16591,
+        "startChar": 61,
+        "endChar": 65
+      },
+      {
+        "word": "عليها",
+        "startMs": 16591,
+        "endMs": 18100,
+        "startChar": 66,
+        "endChar": 71
+      },
+      {
+        "word": "الآن",
+        "startMs": 18100,
+        "endMs": 19306,
+        "startChar": 72,
+        "endChar": 76
+      },
+      {
+        "word": "وكلما",
+        "startMs": 19306,
+        "endMs": 20815,
+        "startChar": 77,
+        "endChar": 82
+      },
+      {
+        "word": "كانت",
+        "startMs": 20815,
+        "endMs": 22021,
+        "startChar": 83,
+        "endChar": 87
+      },
+      {
+        "word": "أوسع",
+        "startMs": 22021,
+        "endMs": 23228,
+        "startChar": 88,
+        "endChar": 92
+      },
+      {
+        "word": "فتحت",
+        "startMs": 23228,
+        "endMs": 24435,
+        "startChar": 93,
+        "endChar": 97
+      },
+      {
+        "word": "ملفات",
+        "startMs": 24435,
+        "endMs": 25943,
+        "startChar": 98,
+        "endChar": 103
+      },
+      {
+        "word": "أكثر",
+        "startMs": 25943,
+        "endMs": 27150,
+        "startChar": 104,
+        "endChar": 108
+      },
+      {
+        "word": "دون",
+        "startMs": 27150,
+        "endMs": 28055,
+        "startChar": 109,
+        "endChar": 112
+      },
+      {
+        "word": "أن",
+        "startMs": 28055,
+        "endMs": 28658,
+        "startChar": 113,
+        "endChar": 115
+      },
+      {
+        "word": "تتكدس،",
+        "startMs": 28658,
+        "endMs": 30468,
+        "startChar": 116,
+        "endChar": 122
+      },
+      {
+        "word": "وهي",
+        "startMs": 30468,
+        "endMs": 31373,
+        "startChar": 123,
+        "endChar": 126
+      },
+      {
+        "word": "سريعة",
+        "startMs": 31373,
+        "endMs": 32881,
+        "startChar": 127,
+        "endChar": 132
+      },
+      {
+        "word": "جدًا",
+        "startMs": 32881,
+        "endMs": 34088,
+        "startChar": 133,
+        "endChar": 137
+      },
+      {
+        "word": "في",
+        "startMs": 34088,
+        "endMs": 34691,
+        "startChar": 138,
+        "endChar": 140
+      },
+      {
+        "word": "الوصول",
+        "startMs": 34691,
+        "endMs": 36501,
+        "startChar": 141,
+        "endChar": 147
+      },
+      {
+        "word": "إليها",
+        "startMs": 36501,
+        "endMs": 38010,
+        "startChar": 148,
+        "endChar": 153
+      },
+      {
+        "word": "لكنها",
+        "startMs": 38010,
+        "endMs": 39518,
+        "startChar": 154,
+        "endChar": 159
+      },
+      {
+        "word": "قصيرة",
+        "startMs": 39518,
+        "endMs": 41026,
+        "startChar": 160,
+        "endChar": 165
+      },
+      {
+        "word": "العمر",
+        "startMs": 41026,
+        "endMs": 42534,
+        "startChar": 166,
+        "endChar": 171
+      },
+      {
+        "word": "تعيش",
+        "startMs": 42534,
+        "endMs": 43741,
+        "startChar": 172,
+        "endChar": 176
+      },
+      {
+        "word": "طول",
+        "startMs": 43741,
+        "endMs": 44646,
+        "startChar": 177,
+        "endChar": 180
+      },
+      {
+        "word": "فترة",
+        "startMs": 44646,
+        "endMs": 45853,
+        "startChar": 181,
+        "endChar": 185
+      },
+      {
+        "word": "حياة",
+        "startMs": 45853,
+        "endMs": 47059,
+        "startChar": 186,
+        "endChar": 190
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 47059,
+        "endMs": 49473,
+        "startChar": 191,
+        "endChar": 199
+      },
+      {
+        "word": "فقط",
+        "startMs": 49473,
+        "endMs": 50378,
+        "startChar": 200,
+        "endChar": 203
+      },
+      {
+        "word": "فإذا",
+        "startMs": 50378,
+        "endMs": 51584,
+        "startChar": 204,
+        "endChar": 208
+      },
+      {
+        "word": "أغلقت",
+        "startMs": 51584,
+        "endMs": 53093,
+        "startChar": 209,
+        "endChar": 214
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 53093,
+        "endMs": 55506,
+        "startChar": 215,
+        "endChar": 223
+      },
+      {
+        "word": "نزل",
+        "startMs": 55506,
+        "endMs": 56411,
+        "startChar": 224,
+        "endChar": 227
+      },
+      {
+        "word": "استهلاكه",
+        "startMs": 56411,
+        "endMs": 58824,
+        "startChar": 228,
+        "endChar": 236
+      },
+      {
+        "word": "منها",
+        "startMs": 58824,
+        "endMs": 60031,
+        "startChar": 237,
+        "endChar": 241
+      },
+      {
+        "word": "وتجد",
+        "startMs": 60031,
+        "endMs": 61238,
+        "startChar": 242,
+        "endChar": 246
+      },
+      {
+        "word": "المكتب",
+        "startMs": 61238,
+        "endMs": 63048,
+        "startChar": 247,
+        "endChar": 253
+      },
+      {
+        "word": "فارغًا،",
+        "startMs": 63048,
+        "endMs": 65159,
+        "startChar": 254,
+        "endChar": 261
+      },
+      {
+        "word": "أما",
+        "startMs": 65159,
+        "endMs": 66064,
+        "startChar": 262,
+        "endChar": 265
+      },
+      {
+        "word": "التخزين",
+        "startMs": 66064,
+        "endMs": 68176,
+        "startChar": 266,
+        "endChar": 273
+      },
+      {
+        "word": "الدائم",
+        "startMs": 68176,
+        "endMs": 69986,
+        "startChar": 274,
+        "endChar": 280
+      },
+      {
+        "word": "فهو",
+        "startMs": 69986,
+        "endMs": 70891,
+        "startChar": 281,
+        "endChar": 284
+      },
+      {
+        "word": "كالمخزن",
+        "startMs": 70891,
+        "endMs": 73002,
+        "startChar": 285,
+        "endChar": 292
+      },
+      {
+        "word": "رفوف",
+        "startMs": 73002,
+        "endMs": 74209,
+        "startChar": 293,
+        "endChar": 297
+      },
+      {
+        "word": "تحتفظ",
+        "startMs": 74209,
+        "endMs": 75717,
+        "startChar": 298,
+        "endChar": 303
+      },
+      {
+        "word": "فيها",
+        "startMs": 75717,
+        "endMs": 76924,
+        "startChar": 304,
+        "endChar": 308
+      },
+      {
+        "word": "بكل",
+        "startMs": 76924,
+        "endMs": 77829,
+        "startChar": 309,
+        "endChar": 312
+      },
+      {
+        "word": "ملفاتك",
+        "startMs": 77829,
+        "endMs": 79639,
+        "startChar": 313,
+        "endChar": 319
+      },
+      {
+        "word": "حتى",
+        "startMs": 79639,
+        "endMs": 80544,
+        "startChar": 320,
+        "endChar": 323
+      },
+      {
+        "word": "بعد",
+        "startMs": 80544,
+        "endMs": 81449,
+        "startChar": 324,
+        "endChar": 327
+      },
+      {
+        "word": "إغلاق",
+        "startMs": 81449,
+        "endMs": 82957,
+        "startChar": 328,
+        "endChar": 333
+      },
+      {
+        "word": "الغرفة",
+        "startMs": 82957,
+        "endMs": 84767,
+        "startChar": 334,
+        "endChar": 340
+      },
+      {
+        "word": "وتجده",
+        "startMs": 84767,
+        "endMs": 86276,
+        "startChar": 341,
+        "endChar": 346
+      },
+      {
+        "word": "كما",
+        "startMs": 86276,
+        "endMs": 87181,
+        "startChar": 347,
+        "endChar": 350
+      },
+      {
+        "word": "تركته،",
+        "startMs": 87181,
+        "endMs": 88990,
+        "startChar": 351,
+        "endChar": 357
+      },
+      {
+        "word": "وهو",
+        "startMs": 88990,
+        "endMs": 89895,
+        "startChar": 358,
+        "endChar": 361
+      },
+      {
+        "word": "الذي",
+        "startMs": 89895,
+        "endMs": 91102,
+        "startChar": 362,
+        "endChar": 366
+      },
+      {
+        "word": "يحفظ",
+        "startMs": 91102,
+        "endMs": 92309,
+        "startChar": 367,
+        "endChar": 371
+      },
+      {
+        "word": "بيانات",
+        "startMs": 92309,
+        "endMs": 94119,
+        "startChar": 372,
+        "endChar": 378
+      },
+      {
+        "word": "المستخدم",
+        "startMs": 94119,
+        "endMs": 96532,
+        "startChar": 379,
+        "endChar": 387
+      },
+      {
+        "word": "فلو",
+        "startMs": 96532,
+        "endMs": 97437,
+        "startChar": 388,
+        "endChar": 391
+      },
+      {
+        "word": "أغلقت",
+        "startMs": 97437,
+        "endMs": 98945,
+        "startChar": 392,
+        "endChar": 397
+      },
+      {
+        "word": "لعبة",
+        "startMs": 98945,
+        "endMs": 100152,
+        "startChar": 398,
+        "endChar": 402
+      },
+      {
+        "word": "وفتحتها",
+        "startMs": 100152,
+        "endMs": 102264,
+        "startChar": 403,
+        "endChar": 410
+      },
+      {
+        "word": "ثانية",
+        "startMs": 102264,
+        "endMs": 103772,
+        "startChar": 411,
+        "endChar": 416
+      },
+      {
+        "word": "وجدت",
+        "startMs": 103772,
+        "endMs": 104979,
+        "startChar": 417,
+        "endChar": 421
+      },
+      {
+        "word": "نتيجتك",
+        "startMs": 104979,
+        "endMs": 106789,
+        "startChar": 422,
+        "endChar": 428
+      },
+      {
+        "word": "كما",
+        "startMs": 106789,
+        "endMs": 107694,
+        "startChar": 429,
+        "endChar": 432
+      },
+      {
+        "word": "هي،",
+        "startMs": 107694,
+        "endMs": 108599,
+        "startChar": 433,
+        "endChar": 436
+      },
+      {
+        "word": "لكنه",
+        "startMs": 108599,
+        "endMs": 109805,
+        "startChar": 437,
+        "endChar": 441
+      },
+      {
+        "word": "أبطأ",
+        "startMs": 109805,
+        "endMs": 111012,
+        "startChar": 442,
+        "endChar": 446
+      },
+      {
+        "word": "في",
+        "startMs": 111012,
+        "endMs": 111615,
+        "startChar": 447,
+        "endChar": 449
+      },
+      {
+        "word": "حفظ",
+        "startMs": 111615,
+        "endMs": 112520,
+        "startChar": 450,
+        "endChar": 453
+      },
+      {
+        "word": "البيانات",
+        "startMs": 112520,
+        "endMs": 114933,
+        "startChar": 454,
+        "endChar": 462
+      },
+      {
+        "word": "والوصول",
+        "startMs": 114933,
+        "endMs": 117045,
+        "startChar": 463,
+        "endChar": 470
+      },
+      {
+        "word": "إليها",
+        "startMs": 117045,
+        "endMs": 118553,
+        "startChar": 471,
+        "endChar": 476
+      },
+      {
+        "word": "من",
+        "startMs": 118553,
+        "endMs": 119157,
+        "startChar": 477,
+        "endChar": 479
+      },
+      {
+        "word": "الذاكرة",
+        "startMs": 119157,
+        "endMs": 121268,
+        "startChar": 480,
+        "endChar": 487
+      },
+      {
+        "word": "المؤقتة",
+        "startMs": 121268,
+        "endMs": 123380,
+        "startChar": 488,
+        "endChar": 495
+      },
+      {
+        "word": "السريعة",
+        "startMs": 123380,
+        "endMs": 125492,
+        "startChar": 496,
+        "endChar": 503
+      },
+      {
+        "word": "جدًا.",
+        "startMs": 125492,
+        "endMs": 127000,
+        "startChar": 504,
+        "endChar": 509
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

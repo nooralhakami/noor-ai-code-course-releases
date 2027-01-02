@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 28,
+  "contentVersion": 29,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -500,6 +500,31 @@
         "sizeBytes": 24122581,
         "durationSeconds": 117,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 20 (117 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-21",
+      "order": 21,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما الفرق بين الذاكرة المؤقتة والتخزين الدائم؟",
+      "subtitle": "المؤقتة مكتب سريع يفرغ، والدائم مخزن يحفظ ملفاتك",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-21.json",
+      "sha256": "3de8df286777a776b0f1c5beeaab0791273ca00646cad667e301ec754f65bf93",
+      "sizeBytes": 18178,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 10422314,
+      "video": {
+        "title": "ما الفرق بين الذاكرة المؤقتة والتخزين الدائم؟",
+        "url": "https://drive.google.com/uc?export=download&id=18Yj_BbZpW_zDVGHZdjQk_0zRXEiZUBRw",
+        "sha256": "008e56191082096d09318d05142f72376612b059138f3b6e9227465819109ed7",
+        "sizeBytes": 10422314,
+        "durationSeconds": 127,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 21 (127 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }
