@@ -1,0 +1,831 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-24",
+  "order": 24,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 24",
+  "title": "ما امتداد الملف؟ ولماذا يهم؟",
+  "subtitle": "الجزء بعد النقطة يدل على النوع والبرنامج",
+  "goal": "فهم ما امتداد الملف ولماذا يهم: هو الجزء الذي يأتي بعد النقطة في اسم الملف ويخبر نظام التشغيل بنوع البيانات داخله فيفتح بالبرنامج المناسب، وتغييره يدويًا قد يجعل الملف غير قابل للفتح، وتنظم الامتدادات في فئات كمستندات وصور وصوت وفيديو.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "ما امتداد الملف ولماذا يهم",
+      "paragraphs": [
+        "امتداد الملف هو الجزء الذي يأتي بعد النقطة في اسم الملف، وهو يخبر نظام التشغيل بنوع البيانات التي يحتويها الملف، ونحتاجه لفتح الملفات بالبرنامج المناسب ولمعرفة نوع الملف بسرعة صورة أو فيديو أو مستند ولتجنب فتح الملفات ببرامج غير متوافقة، وتغيير الامتداد يدويًا قد يجعل الملف غير قابل للفتح لأن البرنامج لن يتعرف عليه بالشكل الصحيح فلا تغير الامتداد عشوائيًا، والامتداد يعرفنا كمستخدمين نوعية البيانات الموجودة داخل الملف والبرامج التي نستخدمها لفتحه فالنصي داخله نص والفيديو داخله فيديو وكل نوع يفتح ببرنامجه المناسب، وتنظم الامتدادات في فئات مختلفة بناء على نوع المحتوى: مستندات وصور وصوت وفيديو، وكل فئة تخدم غرضًا محددًا في تخزين المحتوى الرقمي والوصول إليه."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "امتداد الملف هو الجزء الذي يأتي بعد النقطة في اسم الملف، ويخبر نظام التشغيل بنوع البيانات التي يحتويها.",
+        "نحتاج الامتداد لفتح الملف بالبرنامج المناسب، ولمعرفة نوعه بسرعة، ولتجنب فتحه ببرامج غير متوافقة.",
+        "تغيير الامتداد يدويًا قد يجعل الملف غير قابل للفتح، لأن البرنامج لن يتعرف عليه بالشكل الصحيح، فلا تغيره عشوائيًا.",
+        "تنظم الامتدادات في فئات بناء على نوع المحتوى: مستندات وصور وصوت وفيديو، وكل فئة لها غرض محدد."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "question": "ما امتداد الملف؟",
+      "options": [
+        "الجزء الذي يأتي بعد النقطة في اسم الملف ويدل على نوع البيانات.",
+        "اسم المجلد الذي يوجد داخله الملف.",
+        "حجم الملف على قرص التخزين."
+      ],
+      "correctIndex": 0,
+      "explanation": "الامتداد بعد النقطة في اسم الملف، ويخبر نظام التشغيل بنوع البيانات داخله."
+    },
+    {
+      "id": 2,
+      "question": "لماذا يهم امتداد الملف؟",
+      "options": [
+        "ليغير محتوى الملف تلقائيًا.",
+        "ليفتح الملف بالبرنامج المناسب ويعرف نوعه بسرعة.",
+        "ليخفي الملف عن نظام التشغيل."
+      ],
+      "correctIndex": 1,
+      "explanation": "الامتداد يساعد على فتح الملف بالبرنامج المناسب ومعرفة نوعه وتجنب البرامج غير المتوافقة."
+    },
+    {
+      "id": 3,
+      "question": "ماذا قد يحدث إذا غيرت الامتداد يدويًا؟",
+      "options": [
+        "يتحول المحتوى فورًا إلى النوع الجديد.",
+        "يكبر حجم الملف دائمًا.",
+        "قد يصبح الملف غير قابل للفتح لأن البرنامج لن يتعرف عليه."
+      ],
+      "correctIndex": 2,
+      "explanation": "تغيير الامتداد عشوائيًا قد يجعل الملف غير قابل للفتح، فاستخدم البرنامج المناسب لكل نوع."
+    }
+  ],
+  "video": {
+    "title": "ما امتداد الملف؟ ولماذا يهم؟",
+    "url": "https://drive.google.com/uc?export=download&id=1Usl3EQpI7C0ZcVNAKVN8nxhSfynRtGCx",
+    "sha256": "c830688856158a1680c5b3f53156403b05a073e5383a7ea644f902b2bc342f94",
+    "sizeBytes": 8806954,
+    "durationSeconds": 129,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 24 (129 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "امتداد",
+        "startMs": 0,
+        "endMs": 1395,
+        "startChar": 0,
+        "endChar": 6
+      },
+      {
+        "word": "الملف",
+        "startMs": 1395,
+        "endMs": 2557,
+        "startChar": 7,
+        "endChar": 12
+      },
+      {
+        "word": "هو",
+        "startMs": 2557,
+        "endMs": 3022,
+        "startChar": 13,
+        "endChar": 15
+      },
+      {
+        "word": "الجزء",
+        "startMs": 3022,
+        "endMs": 4184,
+        "startChar": 16,
+        "endChar": 21
+      },
+      {
+        "word": "الذي",
+        "startMs": 4184,
+        "endMs": 5114,
+        "startChar": 22,
+        "endChar": 26
+      },
+      {
+        "word": "يأتي",
+        "startMs": 5114,
+        "endMs": 6043,
+        "startChar": 27,
+        "endChar": 31
+      },
+      {
+        "word": "بعد",
+        "startMs": 6043,
+        "endMs": 6741,
+        "startChar": 32,
+        "endChar": 35
+      },
+      {
+        "word": "النقطة",
+        "startMs": 6741,
+        "endMs": 8135,
+        "startChar": 36,
+        "endChar": 42
+      },
+      {
+        "word": "في",
+        "startMs": 8135,
+        "endMs": 8600,
+        "startChar": 43,
+        "endChar": 45
+      },
+      {
+        "word": "اسم",
+        "startMs": 8600,
+        "endMs": 9297,
+        "startChar": 46,
+        "endChar": 49
+      },
+      {
+        "word": "الملف،",
+        "startMs": 9297,
+        "endMs": 10692,
+        "startChar": 50,
+        "endChar": 56
+      },
+      {
+        "word": "وهو",
+        "startMs": 10692,
+        "endMs": 11389,
+        "startChar": 57,
+        "endChar": 60
+      },
+      {
+        "word": "يخبر",
+        "startMs": 11389,
+        "endMs": 12319,
+        "startChar": 61,
+        "endChar": 65
+      },
+      {
+        "word": "نظام",
+        "startMs": 12319,
+        "endMs": 13249,
+        "startChar": 66,
+        "endChar": 70
+      },
+      {
+        "word": "التشغيل",
+        "startMs": 13249,
+        "endMs": 14876,
+        "startChar": 71,
+        "endChar": 78
+      },
+      {
+        "word": "بنوع",
+        "startMs": 14876,
+        "endMs": 15805,
+        "startChar": 79,
+        "endChar": 83
+      },
+      {
+        "word": "البيانات",
+        "startMs": 15805,
+        "endMs": 17665,
+        "startChar": 84,
+        "endChar": 92
+      },
+      {
+        "word": "التي",
+        "startMs": 17665,
+        "endMs": 18595,
+        "startChar": 93,
+        "endChar": 97
+      },
+      {
+        "word": "يحتويها",
+        "startMs": 18595,
+        "endMs": 20222,
+        "startChar": 98,
+        "endChar": 105
+      },
+      {
+        "word": "الملف،",
+        "startMs": 20222,
+        "endMs": 21616,
+        "startChar": 106,
+        "endChar": 112
+      },
+      {
+        "word": "ونحتاجه",
+        "startMs": 21616,
+        "endMs": 23243,
+        "startChar": 113,
+        "endChar": 120
+      },
+      {
+        "word": "لفتح",
+        "startMs": 23243,
+        "endMs": 24173,
+        "startChar": 121,
+        "endChar": 125
+      },
+      {
+        "word": "الملفات",
+        "startMs": 24173,
+        "endMs": 25800,
+        "startChar": 126,
+        "endChar": 133
+      },
+      {
+        "word": "بالبرنامج",
+        "startMs": 25800,
+        "endMs": 27892,
+        "startChar": 134,
+        "endChar": 143
+      },
+      {
+        "word": "المناسب",
+        "startMs": 27892,
+        "endMs": 29519,
+        "startChar": 144,
+        "endChar": 151
+      },
+      {
+        "word": "ولمعرفة",
+        "startMs": 29519,
+        "endMs": 31146,
+        "startChar": 152,
+        "endChar": 159
+      },
+      {
+        "word": "نوع",
+        "startMs": 31146,
+        "endMs": 31843,
+        "startChar": 160,
+        "endChar": 163
+      },
+      {
+        "word": "الملف",
+        "startMs": 31843,
+        "endMs": 33005,
+        "startChar": 164,
+        "endChar": 169
+      },
+      {
+        "word": "بسرعة",
+        "startMs": 33005,
+        "endMs": 34168,
+        "startChar": 170,
+        "endChar": 175
+      },
+      {
+        "word": "صورة",
+        "startMs": 34168,
+        "endMs": 35097,
+        "startChar": 176,
+        "endChar": 180
+      },
+      {
+        "word": "أو",
+        "startMs": 35097,
+        "endMs": 35562,
+        "startChar": 181,
+        "endChar": 183
+      },
+      {
+        "word": "فيديو",
+        "startMs": 35562,
+        "endMs": 36724,
+        "startChar": 184,
+        "endChar": 189
+      },
+      {
+        "word": "أو",
+        "startMs": 36724,
+        "endMs": 37189,
+        "startChar": 190,
+        "endChar": 192
+      },
+      {
+        "word": "مستند",
+        "startMs": 37189,
+        "endMs": 38351,
+        "startChar": 193,
+        "endChar": 198
+      },
+      {
+        "word": "ولتجنب",
+        "startMs": 38351,
+        "endMs": 39746,
+        "startChar": 199,
+        "endChar": 205
+      },
+      {
+        "word": "فتح",
+        "startMs": 39746,
+        "endMs": 40443,
+        "startChar": 206,
+        "endChar": 209
+      },
+      {
+        "word": "الملفات",
+        "startMs": 40443,
+        "endMs": 42070,
+        "startChar": 210,
+        "endChar": 217
+      },
+      {
+        "word": "ببرامج",
+        "startMs": 42070,
+        "endMs": 43465,
+        "startChar": 218,
+        "endChar": 224
+      },
+      {
+        "word": "غير",
+        "startMs": 43465,
+        "endMs": 44162,
+        "startChar": 225,
+        "endChar": 228
+      },
+      {
+        "word": "متوافقة،",
+        "startMs": 44162,
+        "endMs": 46022,
+        "startChar": 229,
+        "endChar": 237
+      },
+      {
+        "word": "وتغيير",
+        "startMs": 46022,
+        "endMs": 47416,
+        "startChar": 238,
+        "endChar": 244
+      },
+      {
+        "word": "الامتداد",
+        "startMs": 47416,
+        "endMs": 49276,
+        "startChar": 245,
+        "endChar": 253
+      },
+      {
+        "word": "يدويًا",
+        "startMs": 49276,
+        "endMs": 50670,
+        "startChar": 254,
+        "endChar": 260
+      },
+      {
+        "word": "قد",
+        "startMs": 50670,
+        "endMs": 51135,
+        "startChar": 261,
+        "endChar": 263
+      },
+      {
+        "word": "يجعل",
+        "startMs": 51135,
+        "endMs": 52065,
+        "startChar": 264,
+        "endChar": 268
+      },
+      {
+        "word": "الملف",
+        "startMs": 52065,
+        "endMs": 53227,
+        "startChar": 269,
+        "endChar": 274
+      },
+      {
+        "word": "غير",
+        "startMs": 53227,
+        "endMs": 53924,
+        "startChar": 275,
+        "endChar": 278
+      },
+      {
+        "word": "قابل",
+        "startMs": 53924,
+        "endMs": 54854,
+        "startChar": 279,
+        "endChar": 283
+      },
+      {
+        "word": "للفتح",
+        "startMs": 54854,
+        "endMs": 56016,
+        "startChar": 284,
+        "endChar": 289
+      },
+      {
+        "word": "لأن",
+        "startMs": 56016,
+        "endMs": 56714,
+        "startChar": 290,
+        "endChar": 293
+      },
+      {
+        "word": "البرنامج",
+        "startMs": 56714,
+        "endMs": 58573,
+        "startChar": 294,
+        "endChar": 302
+      },
+      {
+        "word": "لن",
+        "startMs": 58573,
+        "endMs": 59038,
+        "startChar": 303,
+        "endChar": 305
+      },
+      {
+        "word": "يتعرف",
+        "startMs": 59038,
+        "endMs": 60200,
+        "startChar": 306,
+        "endChar": 311
+      },
+      {
+        "word": "عليه",
+        "startMs": 60200,
+        "endMs": 61130,
+        "startChar": 312,
+        "endChar": 316
+      },
+      {
+        "word": "بالشكل",
+        "startMs": 61130,
+        "endMs": 62524,
+        "startChar": 317,
+        "endChar": 323
+      },
+      {
+        "word": "الصحيح",
+        "startMs": 62524,
+        "endMs": 63919,
+        "startChar": 324,
+        "endChar": 330
+      },
+      {
+        "word": "فلا",
+        "startMs": 63919,
+        "endMs": 64616,
+        "startChar": 331,
+        "endChar": 334
+      },
+      {
+        "word": "تغير",
+        "startMs": 64616,
+        "endMs": 65546,
+        "startChar": 335,
+        "endChar": 339
+      },
+      {
+        "word": "الامتداد",
+        "startMs": 65546,
+        "endMs": 67405,
+        "startChar": 340,
+        "endChar": 348
+      },
+      {
+        "word": "عشوائيًا،",
+        "startMs": 67405,
+        "endMs": 69497,
+        "startChar": 349,
+        "endChar": 358
+      },
+      {
+        "word": "والامتداد",
+        "startMs": 69497,
+        "endMs": 71589,
+        "startChar": 359,
+        "endChar": 368
+      },
+      {
+        "word": "يعرفنا",
+        "startMs": 71589,
+        "endMs": 72984,
+        "startChar": 369,
+        "endChar": 375
+      },
+      {
+        "word": "كمستخدمين",
+        "startMs": 72984,
+        "endMs": 75076,
+        "startChar": 376,
+        "endChar": 385
+      },
+      {
+        "word": "نوعية",
+        "startMs": 75076,
+        "endMs": 76238,
+        "startChar": 386,
+        "endChar": 391
+      },
+      {
+        "word": "البيانات",
+        "startMs": 76238,
+        "endMs": 78097,
+        "startChar": 392,
+        "endChar": 400
+      },
+      {
+        "word": "الموجودة",
+        "startMs": 78097,
+        "endMs": 79957,
+        "startChar": 401,
+        "endChar": 409
+      },
+      {
+        "word": "داخل",
+        "startMs": 79957,
+        "endMs": 80886,
+        "startChar": 410,
+        "endChar": 414
+      },
+      {
+        "word": "الملف",
+        "startMs": 80886,
+        "endMs": 82049,
+        "startChar": 415,
+        "endChar": 420
+      },
+      {
+        "word": "والبرامج",
+        "startMs": 82049,
+        "endMs": 83908,
+        "startChar": 421,
+        "endChar": 429
+      },
+      {
+        "word": "التي",
+        "startMs": 83908,
+        "endMs": 84838,
+        "startChar": 430,
+        "endChar": 434
+      },
+      {
+        "word": "نستخدمها",
+        "startMs": 84838,
+        "endMs": 86697,
+        "startChar": 435,
+        "endChar": 443
+      },
+      {
+        "word": "لفتحه",
+        "startMs": 86697,
+        "endMs": 87859,
+        "startChar": 444,
+        "endChar": 449
+      },
+      {
+        "word": "فالنصي",
+        "startMs": 87859,
+        "endMs": 89254,
+        "startChar": 450,
+        "endChar": 456
+      },
+      {
+        "word": "داخله",
+        "startMs": 89254,
+        "endMs": 90416,
+        "startChar": 457,
+        "endChar": 462
+      },
+      {
+        "word": "نص",
+        "startMs": 90416,
+        "endMs": 90881,
+        "startChar": 463,
+        "endChar": 465
+      },
+      {
+        "word": "والفيديو",
+        "startMs": 90881,
+        "endMs": 92741,
+        "startChar": 466,
+        "endChar": 474
+      },
+      {
+        "word": "داخله",
+        "startMs": 92741,
+        "endMs": 93903,
+        "startChar": 475,
+        "endChar": 480
+      },
+      {
+        "word": "فيديو",
+        "startMs": 93903,
+        "endMs": 95065,
+        "startChar": 481,
+        "endChar": 486
+      },
+      {
+        "word": "وكل",
+        "startMs": 95065,
+        "endMs": 95762,
+        "startChar": 487,
+        "endChar": 490
+      },
+      {
+        "word": "نوع",
+        "startMs": 95762,
+        "endMs": 96459,
+        "startChar": 491,
+        "endChar": 494
+      },
+      {
+        "word": "يفتح",
+        "startMs": 96459,
+        "endMs": 97389,
+        "startChar": 495,
+        "endChar": 499
+      },
+      {
+        "word": "ببرنامجه",
+        "startMs": 97389,
+        "endMs": 99249,
+        "startChar": 500,
+        "endChar": 508
+      },
+      {
+        "word": "المناسب،",
+        "startMs": 99249,
+        "endMs": 101108,
+        "startChar": 509,
+        "endChar": 517
+      },
+      {
+        "word": "وتنظم",
+        "startMs": 101108,
+        "endMs": 102270,
+        "startChar": 518,
+        "endChar": 523
+      },
+      {
+        "word": "الامتدادات",
+        "startMs": 102270,
+        "endMs": 104595,
+        "startChar": 524,
+        "endChar": 534
+      },
+      {
+        "word": "في",
+        "startMs": 104595,
+        "endMs": 105059,
+        "startChar": 535,
+        "endChar": 537
+      },
+      {
+        "word": "فئات",
+        "startMs": 105059,
+        "endMs": 105989,
+        "startChar": 538,
+        "endChar": 542
+      },
+      {
+        "word": "مختلفة",
+        "startMs": 105989,
+        "endMs": 107384,
+        "startChar": 543,
+        "endChar": 549
+      },
+      {
+        "word": "بناء",
+        "startMs": 107384,
+        "endMs": 108314,
+        "startChar": 550,
+        "endChar": 554
+      },
+      {
+        "word": "على",
+        "startMs": 108314,
+        "endMs": 109011,
+        "startChar": 555,
+        "endChar": 558
+      },
+      {
+        "word": "نوع",
+        "startMs": 109011,
+        "endMs": 109708,
+        "startChar": 559,
+        "endChar": 562
+      },
+      {
+        "word": "المحتوى:",
+        "startMs": 109708,
+        "endMs": 111568,
+        "startChar": 563,
+        "endChar": 571
+      },
+      {
+        "word": "مستندات",
+        "startMs": 111568,
+        "endMs": 113195,
+        "startChar": 572,
+        "endChar": 579
+      },
+      {
+        "word": "وصور",
+        "startMs": 113195,
+        "endMs": 114124,
+        "startChar": 580,
+        "endChar": 584
+      },
+      {
+        "word": "وصوت",
+        "startMs": 114124,
+        "endMs": 115054,
+        "startChar": 585,
+        "endChar": 589
+      },
+      {
+        "word": "وفيديو،",
+        "startMs": 115054,
+        "endMs": 116681,
+        "startChar": 590,
+        "endChar": 597
+      },
+      {
+        "word": "وكل",
+        "startMs": 116681,
+        "endMs": 117378,
+        "startChar": 598,
+        "endChar": 601
+      },
+      {
+        "word": "فئة",
+        "startMs": 117378,
+        "endMs": 118076,
+        "startChar": 602,
+        "endChar": 605
+      },
+      {
+        "word": "تخدم",
+        "startMs": 118076,
+        "endMs": 119005,
+        "startChar": 606,
+        "endChar": 610
+      },
+      {
+        "word": "غرضًا",
+        "startMs": 119005,
+        "endMs": 120168,
+        "startChar": 611,
+        "endChar": 616
+      },
+      {
+        "word": "محددًا",
+        "startMs": 120168,
+        "endMs": 121562,
+        "startChar": 617,
+        "endChar": 623
+      },
+      {
+        "word": "في",
+        "startMs": 121562,
+        "endMs": 122027,
+        "startChar": 624,
+        "endChar": 626
+      },
+      {
+        "word": "تخزين",
+        "startMs": 122027,
+        "endMs": 123189,
+        "startChar": 627,
+        "endChar": 632
+      },
+      {
+        "word": "المحتوى",
+        "startMs": 123189,
+        "endMs": 124816,
+        "startChar": 633,
+        "endChar": 640
+      },
+      {
+        "word": "الرقمي",
+        "startMs": 124816,
+        "endMs": 126211,
+        "startChar": 641,
+        "endChar": 647
+      },
+      {
+        "word": "والوصول",
+        "startMs": 126211,
+        "endMs": 127838,
+        "startChar": 648,
+        "endChar": 655
+      },
+      {
+        "word": "إليه.",
+        "startMs": 127838,
+        "endMs": 129000,
+        "startChar": 656,
+        "endChar": 661
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}

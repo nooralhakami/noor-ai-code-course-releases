@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 31,
+  "contentVersion": 32,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -575,6 +575,31 @@
         "sizeBytes": 16504753,
         "durationSeconds": 135,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 23 (135 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-24",
+      "order": 24,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "ما امتداد الملف؟ ولماذا يهم؟",
+      "subtitle": "الجزء بعد النقطة يدل على النوع والبرنامج",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-24.json",
+      "sha256": "05c7cde0b659c025a4281c9bf10670cbf6b1d5c66a6532efdf595cbfaea39d16",
+      "sizeBytes": 21172,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 8806954,
+      "video": {
+        "title": "ما امتداد الملف؟ ولماذا يهم؟",
+        "url": "https://drive.google.com/uc?export=download&id=1Usl3EQpI7C0ZcVNAKVN8nxhSfynRtGCx",
+        "sha256": "c830688856158a1680c5b3f53156403b05a073e5383a7ea644f902b2bc342f94",
+        "sizeBytes": 8806954,
+        "durationSeconds": 129,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 24 (129 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }
