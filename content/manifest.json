@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 27,
+  "contentVersion": 28,
   "updatedAt": "2027-01-02",
   "lessons": [
     {
@@ -475,6 +475,31 @@
         "sizeBytes": 30835478,
         "durationSeconds": 131,
         "note": "الفيديو الأفقي المجمّع الذري للدرس 19 (131 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+        "sources": []
+      }
+    },
+    {
+      "id": "lesson-20",
+      "order": 20,
+      "stageNumber": 1,
+      "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+      "title": "كيف يخزن الحاسوب المعلومات في الذاكرة؟",
+      "subtitle": "كل معلومة تتحول إلى صفر وواحد تخزنها بلايين الترانزستورات",
+      "durationMinutes": 2,
+      "url": "https://raw.githubusercontent.com/nooralhakami/noor-ai-code-course-releases/main/content/lessons/lesson-20.json",
+      "sha256": "a92a181821f8ef1fa47e378d9e783288b902f94e6d5a9e4a94ee0b55be0da490",
+      "sizeBytes": 18259,
+      "updatedAt": "2027-01-02",
+      "clipCount": 0,
+      "audioCount": 0,
+      "videoSizeBytes": 24122581,
+      "video": {
+        "title": "كيف يخزن الحاسوب المعلومات في الذاكرة؟",
+        "url": "https://drive.google.com/uc?export=download&id=13V08EhwBEimmLHKFVCDdXfE7b5UwNvMT",
+        "sha256": "eb5581862f79dd0289ffeb11101e0048a263dd19016cfad6274ee20212a6cfe6",
+        "sizeBytes": 24122581,
+        "durationSeconds": 117,
+        "note": "الفيديو الأفقي المجمّع الذري للدرس 20 (117 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
         "sources": []
       }
     }

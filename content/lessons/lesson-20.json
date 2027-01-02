@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 3,
+  "id": "lesson-20",
+  "order": 20,
+  "stageNumber": 1,
+  "stageTitle": "التفكير الحاسوبي وما قبل الكود",
+  "badge": "الدرس 20",
+  "title": "كيف يخزن الحاسوب المعلومات في الذاكرة؟",
+  "subtitle": "كل معلومة تتحول إلى صفر وواحد تخزنها بلايين الترانزستورات",
+  "goal": "فهم كيف يخزن الحاسوب المعلومات في الذاكرة: كل معلومة من حروف وأرقام وصور وفيديوهات تتحول إلى مجموعات من الصفر والواحد، وتخزن في بلايين الترانزستورات الصغيرة وكل ترانزستور يخزن رمزًا واحدًا، وكل حرف يعبر عنه برقم بالنظام الثنائي والكلمة أرقام حروفها متجاورة.",
+  "updatedAt": "2027-01-02",
+  "durationMinutes": 2,
+  "sections": [
+    {
+      "type": "text",
+      "title": "كيف يخزن الحاسوب المعلومات في الذاكرة",
+      "paragraphs": [
+        "الصور ورسائل النص والفيديوهات والأصوات نراها نحن بشكلها الطبيعي، لكن الحاسوب من الداخل لا يراها هكذا ولا يفهم أشكالها، فتترجم كل حاجة إلى اللغة الوحيدة التي يفهمها وهي لغة الصفر والواحد، أي التمثيل الثنائي، فأي صورة أو فيديو داخل الجهاز عبارة عن بحر كبير من الأصفار والآحاد، والمعلومات تخزن في جزء من الذاكرة يحتوي على بلايين الترانزستورات الصغيرة والواحد منها في حالة من حالتين صفر أو واحد وكل ترانزستور يخزن رمزًا واحدًا، أما الكلمات والحروف فتخزن بأن يعبر عن كل حرف برقم بالنظام الثنائي والكلمة هي أرقام حروفها متجاورة."
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "النقاط الأساسية",
+      "items": [
+        "الصور والرسائل والفيديوهات والأصوات نراها بشكلها الطبيعي، لكن الحاسوب لا يراها هكذا، فتترجم كل حاجة إلى لغة الصفر والواحد وهي التمثيل الثنائي.",
+        "المعلومات تخزن في جزء من الذاكرة يحتوي على بلايين الترانزستورات الصغيرة، والواحد منها في حالة من حالتين: صفر أو واحد.",
+        "كل المعلومات من حروف وأرقام وصور وفيديوهات يحولها الجهاز إلى مجموعات من رمزين صفر وواحد، وكل ترانزستور يخزن رمزًا من هذه الرموز.",
+        "الكلمات والحروف تخزن بأن يعبر عن كل حرف برقم بالنظام الثنائي، والكلمة هي أرقام حروفها متجاورة."
+      ]
+    }
+  ],
+  "exercise": null,
+  "quiz": [
+    {
+      "id": 1,
+      "correctIndex": 0,
+      "explanation": "كل معلومة تترجم إلى لغة الصفر والواحد وتخزن رموزها في الترانزستورات.",
+      "options": [
+        "يحولها إلى مجموعات من الصفر والواحد تخزن في الترانزستورات.",
+        "يحفظها بشكلها الطبيعي كما نراها.",
+        "يرسمها على الشاشة فقط."
+      ],
+      "question": "كيف يخزن الحاسوب المعلومات في الذاكرة؟"
+    },
+    {
+      "id": 2,
+      "correctIndex": 0,
+      "explanation": "الترانزستور الواحد في حالة من حالتين، وكل ترانزستور يخزن رمزًا واحدًا.",
+      "options": [
+        "رمزًا واحدًا: صفر أو واحد.",
+        "كلمة كاملة.",
+        "صورة كاملة."
+      ],
+      "question": "كم رمزًا يخزن الترانزستور الواحد؟"
+    },
+    {
+      "id": 3,
+      "correctIndex": 0,
+      "explanation": "كل حرف يعبر عنه برقم بالنظام الثنائي، والكلمة أرقام حروفها جنب بعض.",
+      "options": [
+        "أرقام حروفها متجاورة بالنظام الثنائي.",
+        "كصورة مرسومة فقط.",
+        "لا تخزن أبدًا."
+      ],
+      "question": "كيف تخزن الكلمة داخل الحاسوب؟"
+    }
+  ],
+  "video": {
+    "title": "كيف يخزن الحاسوب المعلومات في الذاكرة؟",
+    "url": "https://drive.google.com/uc?export=download&id=13V08EhwBEimmLHKFVCDdXfE7b5UwNvMT",
+    "sha256": "eb5581862f79dd0289ffeb11101e0048a263dd19016cfad6274ee20212a6cfe6",
+    "sizeBytes": 24122581,
+    "durationSeconds": 117,
+    "note": "الفيديو الأفقي المجمّع الذري للدرس 20 (117 ثانية) — مطابق حرفيًا لعنوان الدرس ونصه. فيديو الموشن العمودي 1080×1920 غير مرفوع بعد لهذا الدرس.",
+    "wordTimings": [
+      {
+        "word": "الصور",
+        "startMs": 0,
+        "endMs": 1348,
+        "startChar": 0,
+        "endChar": 5
+      },
+      {
+        "word": "ورسائل",
+        "startMs": 1348,
+        "endMs": 2965,
+        "startChar": 6,
+        "endChar": 12
+      },
+      {
+        "word": "النص",
+        "startMs": 2965,
+        "endMs": 4044,
+        "startChar": 13,
+        "endChar": 17
+      },
+      {
+        "word": "والفيديوهات",
+        "startMs": 4044,
+        "endMs": 7009,
+        "startChar": 18,
+        "endChar": 29
+      },
+      {
+        "word": "والأصوات",
+        "startMs": 7009,
+        "endMs": 9166,
+        "startChar": 30,
+        "endChar": 38
+      },
+      {
+        "word": "نراها",
+        "startMs": 9166,
+        "endMs": 10514,
+        "startChar": 39,
+        "endChar": 44
+      },
+      {
+        "word": "نحن",
+        "startMs": 10514,
+        "endMs": 11323,
+        "startChar": 45,
+        "endChar": 48
+      },
+      {
+        "word": "بشكلها",
+        "startMs": 11323,
+        "endMs": 12940,
+        "startChar": 49,
+        "endChar": 55
+      },
+      {
+        "word": "الطبيعي،",
+        "startMs": 12940,
+        "endMs": 15097,
+        "startChar": 56,
+        "endChar": 64
+      },
+      {
+        "word": "لكن",
+        "startMs": 15097,
+        "endMs": 15906,
+        "startChar": 65,
+        "endChar": 68
+      },
+      {
+        "word": "الحاسوب",
+        "startMs": 15906,
+        "endMs": 17793,
+        "startChar": 69,
+        "endChar": 76
+      },
+      {
+        "word": "من",
+        "startMs": 17793,
+        "endMs": 18332,
+        "startChar": 77,
+        "endChar": 79
+      },
+      {
+        "word": "الداخل",
+        "startMs": 18332,
+        "endMs": 19949,
+        "startChar": 80,
+        "endChar": 86
+      },
+      {
+        "word": "لا",
+        "startMs": 19949,
+        "endMs": 20488,
+        "startChar": 87,
+        "endChar": 89
+      },
+      {
+        "word": "يراها",
+        "startMs": 20488,
+        "endMs": 21836,
+        "startChar": 90,
+        "endChar": 95
+      },
+      {
+        "word": "هكذا",
+        "startMs": 21836,
+        "endMs": 22915,
+        "startChar": 96,
+        "endChar": 100
+      },
+      {
+        "word": "ولا",
+        "startMs": 22915,
+        "endMs": 23724,
+        "startChar": 101,
+        "endChar": 104
+      },
+      {
+        "word": "يفهم",
+        "startMs": 23724,
+        "endMs": 24802,
+        "startChar": 105,
+        "endChar": 109
+      },
+      {
+        "word": "أشكالها،",
+        "startMs": 24802,
+        "endMs": 26959,
+        "startChar": 110,
+        "endChar": 118
+      },
+      {
+        "word": "فتترجم",
+        "startMs": 26959,
+        "endMs": 28576,
+        "startChar": 119,
+        "endChar": 125
+      },
+      {
+        "word": "كل",
+        "startMs": 28576,
+        "endMs": 29115,
+        "startChar": 126,
+        "endChar": 128
+      },
+      {
+        "word": "حاجة",
+        "startMs": 29115,
+        "endMs": 30194,
+        "startChar": 129,
+        "endChar": 133
+      },
+      {
+        "word": "إلى",
+        "startMs": 30194,
+        "endMs": 31002,
+        "startChar": 134,
+        "endChar": 137
+      },
+      {
+        "word": "اللغة",
+        "startMs": 31002,
+        "endMs": 32350,
+        "startChar": 138,
+        "endChar": 143
+      },
+      {
+        "word": "الوحيدة",
+        "startMs": 32350,
+        "endMs": 34237,
+        "startChar": 144,
+        "endChar": 151
+      },
+      {
+        "word": "التي",
+        "startMs": 34237,
+        "endMs": 35316,
+        "startChar": 152,
+        "endChar": 156
+      },
+      {
+        "word": "يفهمها",
+        "startMs": 35316,
+        "endMs": 36933,
+        "startChar": 157,
+        "endChar": 163
+      },
+      {
+        "word": "وهي",
+        "startMs": 36933,
+        "endMs": 37742,
+        "startChar": 164,
+        "endChar": 167
+      },
+      {
+        "word": "لغة",
+        "startMs": 37742,
+        "endMs": 38551,
+        "startChar": 168,
+        "endChar": 171
+      },
+      {
+        "word": "الصفر",
+        "startMs": 38551,
+        "endMs": 39899,
+        "startChar": 172,
+        "endChar": 177
+      },
+      {
+        "word": "والواحد،",
+        "startMs": 39899,
+        "endMs": 42055,
+        "startChar": 178,
+        "endChar": 186
+      },
+      {
+        "word": "أي",
+        "startMs": 42055,
+        "endMs": 42594,
+        "startChar": 187,
+        "endChar": 189
+      },
+      {
+        "word": "التمثيل",
+        "startMs": 42594,
+        "endMs": 44482,
+        "startChar": 190,
+        "endChar": 197
+      },
+      {
+        "word": "الثنائي،",
+        "startMs": 44482,
+        "endMs": 46638,
+        "startChar": 198,
+        "endChar": 206
+      },
+      {
+        "word": "فأي",
+        "startMs": 46638,
+        "endMs": 47447,
+        "startChar": 207,
+        "endChar": 210
+      },
+      {
+        "word": "صورة",
+        "startMs": 47447,
+        "endMs": 48525,
+        "startChar": 211,
+        "endChar": 215
+      },
+      {
+        "word": "أو",
+        "startMs": 48525,
+        "endMs": 49065,
+        "startChar": 216,
+        "endChar": 218
+      },
+      {
+        "word": "فيديو",
+        "startMs": 49065,
+        "endMs": 50412,
+        "startChar": 219,
+        "endChar": 224
+      },
+      {
+        "word": "داخل",
+        "startMs": 50412,
+        "endMs": 51491,
+        "startChar": 225,
+        "endChar": 229
+      },
+      {
+        "word": "الجهاز",
+        "startMs": 51491,
+        "endMs": 53108,
+        "startChar": 230,
+        "endChar": 236
+      },
+      {
+        "word": "عبارة",
+        "startMs": 53108,
+        "endMs": 54456,
+        "startChar": 237,
+        "endChar": 242
+      },
+      {
+        "word": "عن",
+        "startMs": 54456,
+        "endMs": 54995,
+        "startChar": 243,
+        "endChar": 245
+      },
+      {
+        "word": "بحر",
+        "startMs": 54995,
+        "endMs": 55804,
+        "startChar": 246,
+        "endChar": 249
+      },
+      {
+        "word": "كبير",
+        "startMs": 55804,
+        "endMs": 56882,
+        "startChar": 250,
+        "endChar": 254
+      },
+      {
+        "word": "من",
+        "startMs": 56882,
+        "endMs": 57422,
+        "startChar": 255,
+        "endChar": 257
+      },
+      {
+        "word": "الأصفار",
+        "startMs": 57422,
+        "endMs": 59309,
+        "startChar": 258,
+        "endChar": 265
+      },
+      {
+        "word": "والآحاد،",
+        "startMs": 59309,
+        "endMs": 61465,
+        "startChar": 266,
+        "endChar": 274
+      },
+      {
+        "word": "والمعلومات",
+        "startMs": 61465,
+        "endMs": 64161,
+        "startChar": 275,
+        "endChar": 285
+      },
+      {
+        "word": "تخزن",
+        "startMs": 64161,
+        "endMs": 65240,
+        "startChar": 286,
+        "endChar": 290
+      },
+      {
+        "word": "في",
+        "startMs": 65240,
+        "endMs": 65779,
+        "startChar": 291,
+        "endChar": 293
+      },
+      {
+        "word": "جزء",
+        "startMs": 65779,
+        "endMs": 66588,
+        "startChar": 294,
+        "endChar": 297
+      },
+      {
+        "word": "من",
+        "startMs": 66588,
+        "endMs": 67127,
+        "startChar": 298,
+        "endChar": 300
+      },
+      {
+        "word": "الذاكرة",
+        "startMs": 67127,
+        "endMs": 69014,
+        "startChar": 301,
+        "endChar": 308
+      },
+      {
+        "word": "يحتوي",
+        "startMs": 69014,
+        "endMs": 70362,
+        "startChar": 309,
+        "endChar": 314
+      },
+      {
+        "word": "على",
+        "startMs": 70362,
+        "endMs": 71171,
+        "startChar": 315,
+        "endChar": 318
+      },
+      {
+        "word": "بلايين",
+        "startMs": 71171,
+        "endMs": 72788,
+        "startChar": 319,
+        "endChar": 325
+      },
+      {
+        "word": "الترانزستورات",
+        "startMs": 72788,
+        "endMs": 76293,
+        "startChar": 326,
+        "endChar": 339
+      },
+      {
+        "word": "الصغيرة",
+        "startMs": 76293,
+        "endMs": 78180,
+        "startChar": 340,
+        "endChar": 347
+      },
+      {
+        "word": "والواحد",
+        "startMs": 78180,
+        "endMs": 80067,
+        "startChar": 348,
+        "endChar": 355
+      },
+      {
+        "word": "منها",
+        "startMs": 80067,
+        "endMs": 81145,
+        "startChar": 356,
+        "endChar": 360
+      },
+      {
+        "word": "في",
+        "startMs": 81145,
+        "endMs": 81684,
+        "startChar": 361,
+        "endChar": 363
+      },
+      {
+        "word": "حالة",
+        "startMs": 81684,
+        "endMs": 82763,
+        "startChar": 364,
+        "endChar": 368
+      },
+      {
+        "word": "من",
+        "startMs": 82763,
+        "endMs": 83302,
+        "startChar": 369,
+        "endChar": 371
+      },
+      {
+        "word": "حالتين",
+        "startMs": 83302,
+        "endMs": 84919,
+        "startChar": 372,
+        "endChar": 378
+      },
+      {
+        "word": "صفر",
+        "startMs": 84919,
+        "endMs": 85728,
+        "startChar": 379,
+        "endChar": 382
+      },
+      {
+        "word": "أو",
+        "startMs": 85728,
+        "endMs": 86267,
+        "startChar": 383,
+        "endChar": 385
+      },
+      {
+        "word": "واحد",
+        "startMs": 86267,
+        "endMs": 87346,
+        "startChar": 386,
+        "endChar": 390
+      },
+      {
+        "word": "وكل",
+        "startMs": 87346,
+        "endMs": 88154,
+        "startChar": 391,
+        "endChar": 394
+      },
+      {
+        "word": "ترانزستور",
+        "startMs": 88154,
+        "endMs": 90581,
+        "startChar": 395,
+        "endChar": 404
+      },
+      {
+        "word": "يخزن",
+        "startMs": 90581,
+        "endMs": 91659,
+        "startChar": 405,
+        "endChar": 409
+      },
+      {
+        "word": "رمزًا",
+        "startMs": 91659,
+        "endMs": 93007,
+        "startChar": 410,
+        "endChar": 415
+      },
+      {
+        "word": "واحدًا،",
+        "startMs": 93007,
+        "endMs": 94894,
+        "startChar": 416,
+        "endChar": 423
+      },
+      {
+        "word": "أما",
+        "startMs": 94894,
+        "endMs": 95703,
+        "startChar": 424,
+        "endChar": 427
+      },
+      {
+        "word": "الكلمات",
+        "startMs": 95703,
+        "endMs": 97590,
+        "startChar": 428,
+        "endChar": 435
+      },
+      {
+        "word": "والحروف",
+        "startMs": 97590,
+        "endMs": 99477,
+        "startChar": 436,
+        "endChar": 443
+      },
+      {
+        "word": "فتخزن",
+        "startMs": 99477,
+        "endMs": 100825,
+        "startChar": 444,
+        "endChar": 449
+      },
+      {
+        "word": "بأن",
+        "startMs": 100825,
+        "endMs": 101634,
+        "startChar": 450,
+        "endChar": 453
+      },
+      {
+        "word": "يعبر",
+        "startMs": 101634,
+        "endMs": 102712,
+        "startChar": 454,
+        "endChar": 458
+      },
+      {
+        "word": "عن",
+        "startMs": 102712,
+        "endMs": 103251,
+        "startChar": 459,
+        "endChar": 461
+      },
+      {
+        "word": "كل",
+        "startMs": 103251,
+        "endMs": 103790,
+        "startChar": 462,
+        "endChar": 464
+      },
+      {
+        "word": "حرف",
+        "startMs": 103790,
+        "endMs": 104599,
+        "startChar": 465,
+        "endChar": 468
+      },
+      {
+        "word": "برقم",
+        "startMs": 104599,
+        "endMs": 105677,
+        "startChar": 469,
+        "endChar": 473
+      },
+      {
+        "word": "بالنظام",
+        "startMs": 105677,
+        "endMs": 107565,
+        "startChar": 474,
+        "endChar": 481
+      },
+      {
+        "word": "الثنائي",
+        "startMs": 107565,
+        "endMs": 109452,
+        "startChar": 482,
+        "endChar": 489
+      },
+      {
+        "word": "والكلمة",
+        "startMs": 109452,
+        "endMs": 111339,
+        "startChar": 490,
+        "endChar": 497
+      },
+      {
+        "word": "هي",
+        "startMs": 111339,
+        "endMs": 111878,
+        "startChar": 498,
+        "endChar": 500
+      },
+      {
+        "word": "أرقام",
+        "startMs": 111878,
+        "endMs": 113226,
+        "startChar": 501,
+        "endChar": 506
+      },
+      {
+        "word": "حروفها",
+        "startMs": 113226,
+        "endMs": 114843,
+        "startChar": 507,
+        "endChar": 513
+      },
+      {
+        "word": "متجاورة.",
+        "startMs": 114843,
+        "endMs": 117000,
+        "startChar": 514,
+        "endChar": 522
+      }
+    ],
+    "sources": []
+  },
+  "clips": [],
+  "audioCards": [],
+  "reading": null
+}
